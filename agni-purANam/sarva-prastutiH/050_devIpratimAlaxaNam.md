@@ -94,13 +94,15 @@ title = "०५० देवीप्रतिमालक्षणम्"
 शक्त्या दाक्षिणहस्तेषु षट्सु वामे करे तथा   ॥०२९॥  
 शिखिपिच्छन्धनुः खेटं पताकाभयकुक्कुटे ।  
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३० कपालकर्तरीशूल</summary>
 
 कपाल-कर्तरी-शूल-  
 पाश-भृद् याम्य-सौम्ययोः ॥०३०॥  
 गज-चर्म-भृद् ऊर्ध्वास्य-  
 पादा स्यात् **रुद्रचर्चिका** ।  
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
@@ -109,13 +111,23 @@ Rudracarcikā \[is depicted\] holding a skull, battle scissors, trident, lasso t
 +++(४ हस्ता एवात्र। (८-भुजरूपम् अग्रे वक्ष्यते। ) तेन wears elephant hide. Foot raised up (presumably seated -so on a thigh).)+++
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+peacock feathers, a bow, shield, flag, fearlessness gesture, and a rooster.  
+Bearing a skull-bowl, scissors, trident, and noose in the right and left [hands],
+
+wearing an elephant skin, with feet raised upward, Rudracarcikā should be.  
+That very goddess has eight arms, endowed with a severed head and hand-drum;
+</details>
+
 <details><summary>मूलम्</summary>
 
 कपालकर्तरीशूलपाशभृद्याम्यसौम्ययोः ॥०३०॥  
 गजचर्मभृदूर्ध्वास्यपादा स्यात् रुद्रचर्चिका ।  
 </details>
+</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३१ सैव चाष्टभुजा</summary>
 
 सैव चाष्टभुजा देवी  
 शिरो-डमरुकान्विता ॥०३१॥  
@@ -123,21 +135,28 @@ Rudracarcikā \[is depicted\] holding a skull, battle scissors, trident, lasso t
 नाटेश्वर्य् अथ नृत्यती ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Rudracāmuṇḍā is verily the eight-handed goddess holding a severed head and a ḍamaru. She is shown dancing as the goddess of the dance (c.f. the above verse of Bhavabhūti).
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
 
+therefore she is Rudracāmuṇḍā; and as Nāṭeśvarī, she dances.  
+This very Mahālakṣmī is seated and four-faced,
+</details>
 
 <details><summary>मूलम्</summary>
 
 सैव चाष्टभुजा देवी शिरोडमरुकान्विता ॥०३१॥  
 तेन सा रुद्रचामुण्डा नाटेश्वर्यथ नृत्यती ।  
 </details>
+</details>
 
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३२ इयम् एव</summary>
 
 इयम् एव **महा-लक्ष्मी-**  
 रुप-विष्टा चतुर्मुखी ॥०३२॥  
@@ -145,9 +164,17 @@ Rudracāmuṇḍā is verily the eight-handed goddess holding a severed head and
 खादन्ती च करे स्थितान् ।  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The goddess Mahālakṣmī is indeed shown in a four-faced form. She \[is depicted\] eating a man, horse, buffalo, and elephant held in her hands.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+devouring men, horses, buffaloes, and elephants held in her hands,  
+having ten arms, three eyes, holding a weapon, sword, and three hand-drums
 </details>
 
 <details><summary>मूलम्</summary>
@@ -155,8 +182,9 @@ The goddess Mahālakṣmī is indeed shown in a four-faced form. She \[is depict
 इयमेव महालक्ष्मीरुपविष्टा चतुर्मुखी ॥०३२॥  
 नृवाजिमहिषेभांश् च खादन्ती च करे स्थितान् ।  
 </details>
+</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३४ दशबाहुस्</summary>
 
 दश-बाहुस् त्रिनेत्रा च  
 शस्त्रासि-डमरु-त्रिकं ॥०३३॥  
@@ -166,9 +194,17 @@ The goddess Mahālakṣmī is indeed shown in a four-faced form. She \[is depict
 **सिद्ध-चामुण्डकाह्वया**   ॥०३४॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Siddha-cāmuṇḍakā is depicted, with ten arms and three eyes, bearing a weapon, a sword, a ḍamaru, a trident, in her right arms; a bell, a shield, a skull-topped brand and a trident in her left arms.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+in her right hands, and in the left a bell, shield,  
+khaṭvāṅga, and trident, named Siddhacāmuṇḍakā,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -178,9 +214,10 @@ Siddha-cāmuṇḍakā is depicted, with ten arms and three eyes, bearing a weap
 खट्वाङ्गं च त्रिशूलञ्च सिद्धचामुण्डकाह्वया   ॥०३४॥  
 
 </details>
+</details>
 
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३५ सिद्धयोगेश्वरी</summary>
 
 **सिद्ध-योगेश्वरी** देवी  
 सर्व-सिद्ध-प्रदायिका ।  
@@ -188,9 +225,17 @@ Siddha-cāmuṇḍakā is depicted, with ten arms and three eyes, bearing a weap
 पाशाङ्कुश-युतारुणा ॥०३५॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The goddess Siddhayogeśvarī (the goddess of the kaula Pūrvāmnāya = Trika), who bestows all accomplishments, is shown with another form, crimson in color, holding a lasso and a hook.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the goddess Siddhayogeśvarī, granter of all perfections.  
+Another may be of this form, endowed with a noose and goad, reddish,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -199,8 +244,9 @@ The goddess Siddhayogeśvarī (the goddess of the kaula Pūrvāmnāya = Trika), 
 एतद्रूपा भवेदन्या पाशाङ्कुशयुतारुणा ॥०३५॥  
 
 </details>
+</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३६ भैरवी रूपविद्या</summary>
 
 **भैरवी** रूप-विद्या तु  
 भुजैर् द्वादशभिर् युता ।  
@@ -208,11 +254,19 @@ The goddess Siddhayogeśvarī (the goddess of the kaula Pūrvāmnāya = Trika), 
 **अम्बाष्टकम्** इदं[^०३६१] स्मृतं   ॥०३६॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Bhairavī, the beautiful wisdom goddess, is shown with 12 arms.  
 
 These raudra \[goddesses\] of the cremation ground are known as the cluster of eight-mothers.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bhairavī, having twelve arms, an embodiment of sacred knowledge.  
+These born in the cremation ground are fierce; this is remembered as the group of eight Mothers.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -222,6 +276,7 @@ These raudra \[goddesses\] of the cremation ground are known as the cluster of e
 
 [^०३६१]: आद्याष्टकमिदमिति ख, ग, घ, चिह्नितपुस्तकत्रयपाठः
 </details>
+</details>
 
 
     
@@ -230,7 +285,7 @@ These raudra \[goddesses\] of the cremation ground are known as the cluster of e
 
 [[१४४]]
     
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३७ क्षमा शिवावृता</summary>
 
 **क्षमा** शिवावृता[^०३७१] वृद्धा  
 द्विभुजा विवृतानना   ।  
@@ -238,10 +293,18 @@ These raudra \[goddesses\] of the cremation ground are known as the cluster of e
 भूमौ जानुकरा स्थिता ॥०३७॥  
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Kṣamā is shown surrounded by jackals as an old female with two arms and a gaping mouth.  
 The fanged Kṣemakarī is shown \[seated\] on the ground with her hands on her knees.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Kṣamā is surrounded by jackals, aged, two-armed, with an open mouth,  
+protruding teeth, being Kṣemakarī, standing with hands upon her knees on the ground.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -251,10 +314,10 @@ The fanged Kṣemakarī is shown \[seated\] on the ground with her hands on her 
 
 </details>
 
-
 <details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
 
 These Ambāṣṭaka goddesses, Rudracarcikā, Rudracāmuṇḍā, Mahālakṣmī, Siddha-cāmuṇḍā, Siddhayogeśvarī, Bhairavī, Kṣamā and Kṣemakarī are likely associated with the 8 mahāsmaśāna-s of the tāntrika tradition. This is supported by the presence of Mahālakṣmī in the list, who is associated with the mahāsmaśāna of Kollagiri or Lakṣmīvana (modern Kolhapur). In the list, we find two explicitly named Cāmuṇḍā-s, which hearkens back to the mega-Skandapurāṇa Navadurgā-s, where Cāmuṇḍā is followed by Muṇḍamardhinī, who on etymological grounds could be seen as the second Cāmuṇḍā. A third goddess of the Ambāṣṭaka, Kṣamā, is depicted as an old female with jackals — again, iconographically similar to Cāmuṇḍā. The ogdoad also features Rudracarcikā, another ectype of Cāmuṇḍā (see below). Thus, we have at least four goddesses in the Ambāṣṭaka group, who can be described as conforming to the Cāmuṇḍā type. This multiplicity hints at Cāmuṇḍā being worshiped as the primary goddess at several of the mahāsmaśāna-s.
+</details>
 </details>
 
 

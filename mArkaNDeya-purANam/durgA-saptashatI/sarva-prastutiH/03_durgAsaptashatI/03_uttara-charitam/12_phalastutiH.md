@@ -2,6 +2,12 @@
 title = "१२ द्वादशोऽध्यायः"
 
 +++
+
+<details><summary>Pargiter - विषयः</summary>
+
+The goddess descants on the merits of this poem and the beneficent results of reading and listening to it.—The gods regained their rights and the Daityas departed to Pātāla.—Her attributes and beneficence are extolled.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/12-phalastutiH.mp3"></div>
 
 
@@ -17,6 +23,13 @@ title = "१२ द्वादशोऽध्यायः"
 बिभ्राणामनलात्मिकां शशिधरां दुर्गां त्रिनेत्रां भजे॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 1–2)</summary>
+
+The goddess spoke: And whoever with mind composed shall praise me constantly with these hymns, I will quiet down every trouble for him assuredly.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ॐ विद्युद्दामसमप्रभां मृगपतिस्कन्धस्थितां भीषणां  
@@ -29,12 +42,16 @@ title = "१२ द्वादशोऽध्यायः"
 
 मैं तीन नेत्रोंवाली दुर्गादेवीका ध्यान करता हूँ, उनके श्रीअंगोंकी प्रभा बिजलीके समान है। वे सिंहके कंधेपर बैठी हुई भयंकर प्रतीत होती हैं। हाथोंमें तलवार और ढाल लिये अनेक कन्याएँ उनकी सेवामें खड़ी हैं। वे अपने हाथोंमें चक्र, गदा, तलवार, ढाल, बाण, धनुष, पाश और तर्जनी मुद्रा धारण किये हुए हैं। उनका स्वरूप अग्निमय है तथा वे माथेपर चन्द्रमाका मुकुट धारण करती हैं।
 </details>
+</details>
 
 ## फलस्तुतिः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’  
 देव्युवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -44,6 +61,8 @@ title = "१२ द्वादशोऽध्यायः"
 तस्याहं सकलां बाधां  
 नाशयिष्याम्य् असंशयम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -62,11 +81,23 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २)  
 देवी बोलीं—॥ १॥ देवताओ! जो एकाग्रचित्त होकर प्रतिदिन इन स्तुतियोंसे मेरा स्तवन करेगा, उसकी सारी बाधा मैं निश्चय ही दूर कर दूँगी॥ २॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मधुकैटभनाशं च महिषासुरघातनम्।  
 कीर्तयिष्यन्ति ये तद्वद् वधं शुम्भनिशुम्भयोः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 3–5)</summary>
+
+And those who shall celebrate the destruction of Madhu and Kaiṭabha, the slaughter of the Asura Mahiṣa, and the slaying of Śumbha and Niśumbha likewise; and those also who shall listen[^parg_92_n1] in faith to this poem of my sublime majesty on the eighth day of the lunar fortnight, on the fourteenth and on the ninth, with intent mind, to them shall happen no wrong-doing whatever, nor calamities that arise from wrong-doing, nor poverty, nor indeed deprivation of their desires.[^parg_92_n2]
+
+[^parg_92_n1]: The Bombay edition reads stoṣyanti, “shall celebrate in song.”
+
+[^parg_92_n2]: Iṣṭa-viyojana; or “separation from loved ones.” Viyojana is not in the dictionary.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -80,12 +111,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३)  
 जो मधुकैटभका नाश, महिषासुरका वध तथा शुम्भ-निशुम्भके संहारके प्रसंगका पाठ करेंगे॥ ३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टम्यां च चतुर्दश्यां नवम्यां चैकचेतसः।  
 श्रोष्यन्ति चैव ये भक्त्या मम माहात्म्यमुत्तमम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -98,12 +132,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ४)  
 तथा अष्टमी, चतुर्दशी और नवमीको भी जो एकाग्रचित्त हो भक्तिपूर्वक मेरे उत्तम माहात्म्यका श्रवण करेंगे॥ ४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तेषां दुष्कृतं किञ्चिद् दुष्कृतोत्था न चापदः।  
 भविष्यति न दारिद्र्यं न चैवेष्टवियोजनम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -116,6 +153,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ५)  
 उन्हें कोई पाप नहीं छू सकेगा। उनपर पापजनित आपत्तियाँ भी नहीं आयेंगी। उनके घरमें कभी दरिद्रता नहीं होगी तथा उनको कभी प्रेमीजनोंके विछोहका कष्ट भी नहीं भोगना पड़ेगा॥ ५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -125,10 +163,22 @@ title = "१२ द्वादशोऽध्यायः"
 कदाचित् सम्भविष्यति॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Never shall he experience fear from enemies, from robbers, nor from kings, nor from weapon or fire or water-flood.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शत्रुतो न भयं तस्य दस्युतो वा न राजतः।  
 न शस्त्रानलतोयौघात्कदाचित्सम्भविष्यति॥
+</details>
+
+<details><summary>Pargiter</summary>
+
+Hence this poem of my majesty must be read by men of composed minds and listened to by them always with faith, for it is the supreme course of blessings.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -142,6 +192,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ६)  
 इतना ही नहीं, उन्हें शत्रुसे, लुटेरोंसे, राजासे, शस्त्रसे, अग्निसे तथा जलकी राशिसे भी कभी भय नहीं होगा॥ ६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -149,6 +200,15 @@ title = "१२ द्वादशोऽध्यायः"
 पठितव्यं समाहितैः।  
 श्रोतव्यं च सदा भक्त्या  
 परं स्वस्त्य्-अयनं हि तत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Now may this poem of my majesty quell all kinds of calamities, which arise from grievous pestilence,[^parg_92_n3] and the three-fold portent.
+
+[^parg_92_n3]: Mahā-mārī ; or “cholera.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -168,11 +228,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ७)  
 इसलिये सबको एकाग्रचित्त होकर भक्तिपूर्वक मेरे इस माहात्म्यको सदा पढ़ना और सुनना चाहिये। यह परम कल्याणकारक है॥ ७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपसर्गानशेषांस्तु महामारीसमुद्भवान्।  
 तथा त्रिविधमुत्पातं माहात्म्यं शमयेन्मम॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Where this poem is duly read constantly at my sanctuary, I will never forsake that place, and there my presence is fixed.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -186,11 +254,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ८)  
 मेरा माहात्म्य महामारीजनित समस्त उपद्रवों तथा आध्यात्मिक आदि तीनों प्रकारके उत्पातोंको शान्त करनेवाला है॥ ८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्रैतत्पठ्यते सम्यङ्‍ नित्यमायतने मम।  
 सदा न तद्विमोक्ष्यामि सांनिध्यं तत्र मे स्थितम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+At the offering of the bali, and during worship, in the ceremonies with fire, and at a great festival, all this story of my exploits must verily be proclaimed and listened to.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -204,6 +280,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ९)  
 मेरे जिस मन्दिरमें प्रतिदिन विधिपूर्वक मेरे इस माहात्म्यका पाठ किया जाता है, उस स्थानको मैं कभी नहीं छोड़ती। वहाँ सदा ही मेरा सन्निधान बना रहता है॥ ९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -213,10 +290,22 @@ title = "१२ द्वादशोऽध्यायः"
 उच्चार्यं श्राव्यमेव च॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+I will accept with kindliness both the bali worship that is paid, and the oblation by fire that is offered, by him who understands or him who understands not.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बलिप्रदाने पूजायामग्निकार्ये महोत्सवे।  
 सर्वं ममैतच्चरितमुच्चार्यं श्राव्यमेव च॥
+</details>
+
+<details><summary>Pargiter</summary>
+
+And at the great annual worship that is performed in autumn time, the man, who listens filled with faith to this poem of my majesty, shall assuredly through my favour be delivered from every trouble, and be blessed with riches, grain and children.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -230,6 +319,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १०)  
 बलिदान, पूजा, होम तथा महोत्सवके अवसरोंपर मेरे इस चरित्रका पूरा-पूरा पाठ और श्रवण करना चाहिये॥ १०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -237,6 +327,15 @@ title = "१२ द्वादशोऽध्यायः"
 बलिपूजां तथा कृताम्।  
 प्रतीच्छिष्याम्य् अहं प्रीत्या  
 वह्निहोमं तथा कृतम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+From listening to this poem of my majesty moreover come splendid issues and prowess in battles, and a man becomes fearless.[^parg_92_n4]
+
+[^parg_92_n4]: The text as it stands is incorrect, for parākrama is masc., and parākra-mam, acc., has no verb. I have read therefore parākramaś ca for parākra-mam ca. The Bombay edition reads tathotpattīḥ pṛthak śubhāḥ parākra-māṃś ca, and the commentary translates the verse thus—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -256,11 +355,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ११)  
 ऐसा करनेपर मनुष्य विधिको जानकर या बिना जाने भी मेरे लिये जो बलि, पूजा या होम आदि करेगा, उसे मैं बड़ी प्रसन्नताके साथ ग्रहण करूँगी॥ ११॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरत्काले महापूजा क्रियते या च वार्षिकी।  
 तस्यां ममैतन्माहात्म्यं श्रुत्वा भक्तिसमन्वितः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When men listen to this poem of my majesty, enemies pass to destruction, and prosperity acorues and their family rejoices.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -273,6 +380,7 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। १२)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +388,13 @@ title = "१२ द्वादशोऽध्यायः"
 धन-धान्य-सुतान्वितः।  
 मनुष्यो मत्प्रसादेन  
 भविष्यति न संशयः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Let a man listen to this poem of my majesty everywhere, at a ceremony for securing tranquillity, and after seeing an ill-dream and when planets are greatly eclipsed.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -299,11 +414,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १३)  
 शरत्कालमें जो वार्षिक महापूजा की जाती है, उस अवसरपर जो मेरे इस माहात्म्यको भक्तिपूर्वक सुनेगा, वह मनुष्य मेरे प्रसादसे सब बाधाओंसे मुक्त तथा धन, धान्य एवं पुत्रसे सम्पन्न होगा—इसमें तनिक भी संदेह नहीं है॥ १२-१३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा ममैतन्माहात्म्यं तथा चोत्पत्तयः शुभाः।  
 पराक्रमं च युद्धेषु जायते निर्भयः पुमान्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 16–18)</summary>
+
+Thereby portents turn into calm, and also dreadful eclipses of the planets, and also an ill-dream which men have seen; and a sweet dream appears.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -317,12 +440,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १४)  
 मेरे इस माहात्म्य, मेरे प्रादुर्भावकी सुन्दर कथाएँ तथा युद्धमें किये हुए मेरे पराक्रम सुननेसे मनुष्य निर्भय हो जाता है॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रिपवः संक्षयं यान्ति कल्याणं चोपपद्यते।  
 नन्दते च कुलं पुंसां माहात्म्यं मम शृण्वताम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -335,12 +461,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १५)  
 मेरे माहात्म्यका श्रवण करनेवाले पुरुषोंके शत्रु नष्ट हो जाते हैं, उन्हें कल्याणकी प्राप्ति होती तथा उनका कुल आनन्दित रहता है॥ १५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शान्तिकर्मणि सर्वत्र तथा दुःस्वप्नदर्शने।  
 ग्रहपीडासु चोग्रासु माहात्म्यं शृणुयान्मम॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -353,11 +482,21 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १६)  
 सर्वत्र शान्ति-कर्ममें, बुरे स्वप्न दिखायी देनेपर तथा ग्रहजनित भयंकर पीड़ा उपस्थित होनेपर मेरा माहात्म्य श्रवण करना चाहिये॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपसर्गाः शमं यान्ति ग्रहपीडाश्च दारुणाः।  
 दुःस्वप्नं च नृभिर्दृष्टं सुस्वप्नमुपजायते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+It produces peacefulness in children who have been possessed by the demon that seizes children,[^parg_92_n5] and it is the best promoter of friendship among men when union is dissolved; it is the most potent diminisher of the power of all men of ill livelihood; verily through reading it, comes the destruction of Rākṣasas, goblins and Piśācas.
+
+[^parg_92_n5]: Bāla-graha; see canto li.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -371,11 +510,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १७)  
 इससे सब विघ्न तथा भयंकर ग्रह-पीड़ाएँ शान्त हो जाती हैं और मनुष्योंद्वारा देखा हुआ दुःस्वप्न शुभ स्वप्नमें परिवर्तित हो जाता है॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बालग्रहाभिभूतानां बालानां शान्तिकारकम्।  
 संघातभेदे च नृणां मैत्रीकरणमुत्तमम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 20–21)</summary>
+
+All this poem of my majesty brings aman near unto me.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -389,12 +536,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२।१८)  
 बालग्रहोंसे आक्रान्त हुए बालकोंके लिये यह माहात्म्य शान्तिकारक है तथा मनुष्योंके संगठनमें फूट होनेपर यह अच्छी प्रकार मित्रता करानेवाला होता है॥ १८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्वृत्तानामशेषाणां बलहानिकरं परम्।  
 रक्षोभूतपिशाचानां पठनादेव नाशनम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -407,11 +557,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। १९)  
 यह माहात्म्य समस्त दुराचारियोंके बलका नाश करानेवाला है। इसके पाठमात्रसे राक्षसों, भूतों और पिशाचोंका नाश हो जाता है॥ १९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वं ममैतन्माहात्म्यं मम सन्निधिकारकम्।  
 पशुपुष्पार्घ्यधूपैश्च गन्धदीपैस्तथोत्तमैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And by means of cattle, flowers, arghya offerings and incenses, and by the finest perfumes and lamps, by feasts given to brāhmans, by oblations, by sprinkled water day and night, and by various other objects of enjoyment, by gifts yearly— the favour which comes by such means, such favour is won from me when this story of my noble exploits is once heard.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -424,11 +582,19 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। २०)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विप्राणां भोजनैर्होमैः प्रोक्षणीयैरहर्निशम्।  
 अन्यैश्च विविधैर्भोगैः प्रदानैर्वत्सरेण या॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When heard it takes away sins and confers perfect health.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -441,6 +607,7 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। २१)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -448,6 +615,13 @@ title = "१२ द्वादशोऽध्यायः"
 सकृत् सुचरिते श्रुते।  
 श्रुतं हरति पापानि  
 तथाऽऽरोग्यं प्रयच्छति॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+This celebration of me preserves created beings from future births, even this story of my exploits in battles, the annihilation of the wicked Daityas.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -467,11 +641,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २२)  
 मेरा यह सब माहात्म्य मेरे सामीप्यकी प्राप्ति करानेवाला है। पशु, पुष्प, अर्घ्य, धूप, दीप, गन्ध आदि उत्तम सामग्रियोंद्वारा पूजन करनेसे, ब्राह्मणोंको भोजन करानेसे, होम करनेसे, प्रतिदिन अभिषेक करनेसे, नाना प्रकारके अन्य भोगोंका अर्पण करनेसे तथा दान देने आदिसे एक वर्षतक जो मेरी आराधना की जाती है और उससे मुझे जितनी प्रसन्नता होती है, उतनी प्रसन्नता मेरे इस उत्तम चरित्रका एक बार श्रवण करनेमात्रसे हो जाती है। यह माहात्म्य श्रवण करनेपर पापोंको हर लेता और आरोग्य प्रदान करता है॥ २०—२२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्षां करोति भूतेभ्यो जन्मनां कीर्तनं मम।  
 युद्धेषु चरितं यन्मे दुष्टदैत्यनिबर्हणम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When it is heard, no fear, that is caused by enmity, springs up among men.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,11 +667,21 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २३)  
 मेरे प्रादुर्भावका कीर्तन समस्त भूतोंसे रक्षा करता है तथा मेरा युद्धविषयक चरित्र दुष्ट दैत्योंका संहार करनेवाला है॥ २३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिञ्छ्रुते वैरिकृतं भयं पुंसां न जायते।  
 युष्माभिः स्तुतयो याश्च याश्च ब्रह्मर्षिभिः कृताः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 26–28)</summary>
+
+And the hymns which ye have composed, and those composed by brāhman ṛṣis, and those composed by Brahmā bestow a splendid mind.[^parg_92_n6]
+
+[^parg_92_n6]: Or gatim, “course” or “issue.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -503,6 +695,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २४)  
 इसके श्रवण करनेपर मनुष्योंको शत्रुका भय नहीं रहता। देवताओ! तुमने और ब्रह्मर्षियोंने जो मेरी स्तुतियाँ की हैं॥ २४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -511,6 +704,8 @@ title = "१२ द्वादशोऽध्यायः"
 अरण्ये प्रान्तरे वापि  
 दावाग्नि-परिवारितः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -529,12 +724,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २५)  
 तथा ब्रह्माजीने जो स्तुतियाँ की हैं, वे सभी कल्याणमयी बुद्धि प्रदान करती हैं। वनमें, सूने मार्गमें अथवा दावानलसे घिर जानेपर॥ २५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दस्युभिर्वा वृतः शून्ये गृहीतो वापि शत्रुभिः।  
 सिंहव्याघ्रानुयातो वा वने वा वनहस्तिभिः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -547,11 +745,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २६)  
 निर्जन स्थानमें, लुटेरोंके दावमें पड़ जानेपर या शत्रुओंसे पकड़े जानेपर अथवा जंगलमें सिंह, व्याघ्र या जंगली हाथियोंके पीछा करनेपर॥ २६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञा क्रुद्धेन चाज्ञप्तो वध्यो बन्धगतोऽपि वा।  
 आघूर्णितो वा वातेन स्थितः पोते महार्णवे॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 29–30)</summary>
+
+He who is surrounded by a raging fire in a forest or on a lonesome road, or who is enoompassed by robbers in a desolate spot, or who is captured by enemies, or who is-prowled after by a lion or tiger or by wild elephants in a forest, or who is under the command of an enraged king, or who is sentenced to death, or who has fallen into bonds, or who is whirled around by the wind, or who stands in a ship in the wide sea, or, who is in the most dreadful battle with weapons falling upon him, or who is afflicted with pain amidst all kinds of terrible troubles— such a man on calling to mind this story of my exploits is delivered from his strait.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -565,12 +771,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २७)  
 कुपित राजाके आदेशसे वध या बन्धनके स्थानमें ले जाये जानेपर अथवा महासागरमें नावपर बैठनेके बाद भारी तूफानसे नावके डगमग होनेपर॥ २७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पतत्सु चापि शस्त्रेषु संग्रामे भृशदारुणे।  
 सर्वाबाधासु घोरासु वेदनाभ्यर्दितोऽपि वा॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -583,11 +792,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। २८)  
 और अत्यन्त भयंकर युद्धमें शस्त्रोंका प्रहार होनेपर अथवा वेदनासे पीड़ित होनेपर, किं बहुना, सभी भयानक बाधाओंके उपस्थित होनेपर॥ २८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्मरन्ममैतच्चरितं नरो मुच्येत संकटात्।  
 मम प्रभावात्सिंहाद्या दस्यवो वैरिणस्तथा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 31–33)</summary>
+
+Through my power lions and other dangerous beasts, robbers and enemies, from a distance indeed, flee from him who calls to mind this story of my exploits.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -600,11 +817,14 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। २९)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दूरादेव पलायन्ते स्मरतश्चरितं मम॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -616,11 +836,15 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३०)  
 जो मेरे इस चरित्रका स्मरण करता है, वह मनुष्य संकटसे मुक्त हो जाता है। मेरे प्रभावसे सिंह आदि हिंसक जन्तु नष्ट हो जाते हैं तथा लुटेरे और शत्रु भी मेरे चरित्रका स्मरण करनेवाले पुरुषसे दूर भागते हैं॥ २९-३०॥
 </details>
+</details>
 
 ## यथास्थिति गमनम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ऋषिरुवाच॥ ३१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +852,8 @@ title = "१२ द्वादशोऽध्यायः"
 इत्युक्त्वा सा भगवती  
 चण्डिका चण्डविक्रमा॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -638,6 +864,7 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। ३२)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -645,6 +872,14 @@ title = "१२ द्वादशोऽध्यायः"
 तत्रैवान्तरधीयत।  
 तेऽपि देवा निरातङ्काः  
 स्वाधिकारान् यथा पुरा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+Having, spoken thus the adorable Caṇḍikā, who is fierce in prowess, vanished there, while the gods were gazing indeed on her.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -663,11 +898,19 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। ३३)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञभागभुजः सर्वे चक्रुर्विनिहतारयः।  
 दैत्याश्च देव्या निहते शुम्भे देवरिपौ युधि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The gods also relieved from fear, their foes being slain, all resumed their own dominions as before, participating in their shares of sacrifices.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -680,6 +923,7 @@ title = "१२ द्वादशोऽध्यायः"
 
 (अ०१२। ३४)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -687,6 +931,15 @@ title = "१२ द्वादशोऽध्यायः"
 महोग्रे ऽतुल-विक्रमे।  
 निशुम्भे च महावीर्ये  
 शेषाः पातालम् आययुः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And the Daityas—when Śumbha, that most fierce foe of the gods, who brought ruin on the world and who was peerless in prowess, had been slain by the goddess in fight, and Niśumbha also great in valour was slain —all came to Pātāla.
+
+Thus that adorable goddess, although- everlasting, yet taking birth again and again, accomplishes the safeguarding of the world, O king.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -706,12 +959,20 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३५)  
 ऋषि कहते हैं—॥ ३१॥ यों कहकर प्रचण्ड पराक्रमवाली भगवती चण्डिका सब देवताओंके देखते-देखते वहीं अन्तर्धान हो गयीं। फिर समस्त देवता भी शत्रुओंके मारे जानेसे निर्भय हो पहलेकी ही भाँति यज्ञभागका उपभोग करते हुए अपने-अपने अधिकारका पालन करने लगे। संसारका विध्वंस करनेवाले महाभयंकर अतुल-पराक्रमी देवशत्रु शुम्भ तथा महाबली निशुम्भके युद्धमें देवीद्वारा मारे जानेपर शेष दैत्य पाताललोकमें चले आये॥ ३२—३५॥
 </details>
+</details>
 
 ## उपसंहारः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं भगवती देवी सा नित्यापि पुनः पुनः।  
 सम्भूय कुरुते भूप जगतः परिपालनम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+By her this universe is bewitched she verily gives birth to the universe.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -725,11 +986,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३६)  
 राजन्! इस प्रकार भगवती अम्बिकादेवी नित्य होती हुई भी पुनः-पुनः प्रकट होकर जगत् की रक्षा करती हैं॥ ३६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयैतन्मोह्यते विश्वं सैव विश्वं प्रसूयते।  
 सा याचिता च विज्ञानं तुष्टा ऋद्धिं प्रयच्छति॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And when besought, she bestows knowledge; when gratified, she bestows prosperity.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -743,6 +1012,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३७)  
 वे ही इस विश्वको मोहित करतीं, वे ही जगत् को जन्म देतीं तथा वे ही प्रार्थना करनेपर संतुष्ट हो विज्ञान एवं समृद्धि प्रदान करती हैं॥ ३७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -750,6 +1020,17 @@ title = "१२ द्वादशोऽध्यायः"
 ब्रह्माण्डं मनुजेश्वर।  
 महादेव्या महाकाली-  
 महामारी-स्वरूपया॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+All this egg of Brahmā, O king, is pervaded by her, who is Mahākālī at Māhākāla,[^parg_92_n7] and who has the nature of the Great Destroying Goddess.[^parg_92_n8]
+
+[^parg_92_n7]: A shrine sacred to Śiva at Ujjain; see Raghu-Yaṃśa, vi. 32-34-; and. Megha-Dūta i. 34.
+
+[^parg_92_n8]: Mahā-mārī; see verse 7 above.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -769,11 +1050,19 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३८)  
 राजन्! महाप्रलयके समय महामारीका स्वरूप धारण करनेवाली वे महाकाली ही इस समस्त ब्रह्माण्डमें व्याप्त हैं॥ ३८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सैव काले महामारी सैव सृष्टिर्भवत्यजा।  
 स्थितिं करोति भूतानां सैव काले सनातनी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+She indeed is Mahāmārī at the fated time; she indeed is creation, the Unborn; she indeed the Eternal gives stability to created beings at their fated time.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -787,11 +1076,21 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ३९)  
 वे ही समय-समयपर महामारी होती और वे ही स्वयं अजन्मा होती हुई भी सृष्टिके रूपमें प्रकट होती हैं। वे सनातनी देवी ही समयानुसार सम्पूर्ण भूतोंकी रक्षा करती हैं॥ ३९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवकाले नृणां सैव लक्ष्मीर्वृद्धिप्रदा गृहे।  
 सैवाभावे तथाऽलक्ष्मीर्विनाशायोपजायते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+She indeed is Lakṣmī, bestowing prosperity on the houses of men while 37 she abides with them; and she indeed when she is absent becomes the goddess of Ill Fortune[^parg_92_n9] unto their destruction.
+
+[^parg_92_n9]: A-lakṣmī.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -805,6 +1104,7 @@ title = "१२ द्वादशोऽध्यायः"
 (अ०१२। ४०)  
 मनुष्योंके अभ्युदयके समय वे ही घरमें लक्ष्मीके रूपमें स्थित हो उन्नति प्रदान करती हैं और वे ही अभावके समय दरिद्रता बनकर विनाशका कारण होती हैं॥ ४०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -812,6 +1112,15 @@ title = "१२ द्वादशोऽध्यायः"
 धूपगन्धादिभिस् तथा।  
 ददाति वित्तं पुत्रांश् च  
 मतिं धर्मे गतिं शुभाम्॥ ॐ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When hymned and worshipped with flowers, and with incense, perfumes and other offerings, she bestows wealth and sons, and a mind brilliant in righteousness. [^parg_92_p6_n9]
+
+[^parg_92_p6_n9]: “From listening to this poem of my majesty, and to my splendid diverse appearances in the-forms of the Energies, and to my feats of prowess in battles, a man becomes fearless.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -842,4 +1151,5 @@ title = "१२ द्वादशोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘फलस्तुति’ नामक बारहवाँ अध्याय पूरा हुआ॥ १२॥
+</details>
 </details>

@@ -2,6 +2,12 @@
 title = "०८ अष्टमोऽध्यायः"
 
 +++
+
+<details><summary>Pargiter - विषयः</summary>
+
+Śumbha sent forth all his armies against Caṇḍikā—To help her the Energies (Śaktis) of the gods took bodily shape — Caṇḍikā despatched Siva to offer terms of peace to Śumbha, but the Asura hosts attached her and the battle began — Caṇḍikā’s fight with the great Asura Raktavīja is described—He was killed.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/08-raktabhIjavadhaH.mp3"></div>
 
 
@@ -18,6 +24,8 @@ title = "०८ अष्टमोऽध्यायः"
 रहमित्येव विभावये भवानीम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ॐ अरुणां करुणातरङ्गिताक्षीं  
@@ -30,18 +38,34 @@ title = "०८ अष्टमोऽध्यायः"
 
 मैं अणिमा आदि सिद्धिमयी किरणोंसे आवृत भवानीका ध्यान करता हूँ। उनके शरीरका रंग लाल है, नेत्रोंमें करुणा लहरा रही है तथा हाथोंमें पाश, अंकुश, बाण और धनुष शोभा पाते हैं।
 </details>
+</details>
 
 ## सैन्यप्रेषणम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’  
 ऋषिरुवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चण्डे च निहते दैत्ये मुण्डे च विनिपातिते।  
 बहुलेषु च सैन्येषु क्षयितेष्वसुरेश्वरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+After both the Daitya Caṇḍa was slain and Muṇḍa was laid low, and many soldiers were destroyed, the lord of the Asuras, majestic Śumbha, with mind overcome by wrath, gave command then to array all the Daitya hosts,—“Now let the eighty-six Daityas, upraising their weapons, march forth with all their forces; let the eighty-four Kambūs[^parg_88_n1] march forth surrounded by their own forces; let the fifty Asura families who excel in valour go forth; let the hundred families of Dhaumri[^parg_88_n2] go forth at my command.
+
+[^parg_88_n1]: Kambū means a thief or plunderer. The commentary says Kambūs are a class of Daityas.
+
+[^parg_88_n2]: “The descendants of Dhūmra.” Dhūmras is the reading in the Bombay edition. They are a class of Daityas.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -54,12 +78,15 @@ title = "०८ अष्टमोऽध्यायः"
 
 (अ०८। २)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कोपपराधीनचेताः शुम्भः प्रतापवान्।  
 उद्योगं सर्वसैन्यानां दैत्यानामादिदेश ह॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -72,12 +99,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३)  
 ऋषि कहते हैं—॥ १॥ चण्ड और मुण्ड नामक दैत्योंके मारे जाने तथा बहुत-सी सेनाका संहार हो जानेपर दैत्योंके राजा प्रतापी शुम्भके मनमें बड़ा क्रोध हुआ और उसने दैत्योंकी सम्पूर्ण सेनाको युद्धके लिये कूच करनेकी आज्ञा दी॥ २-३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्य सर्वबलैर्दैत्याः षडशीतिरुदायुधाः।  
 कम्बूनां चतुरशीतिर्निर्यान्तु स्वबलैर्वृताः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -90,12 +120,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४)  
 वह बोला—‘आज उदायुध नामके छियासी दैत्य-सेनापति अपनी सेनाओंके साथ युद्धके लिये प्रस्थान करें। कम्बु नामवाले दैत्योंके चौरासी सेनानायक अपनी वाहिनीसे घिरे हुए यात्रा करें॥ ४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कोटिवीर्याणि पञ्चाशदसुराणां कुलानि वै।  
 शतं कुलानि धौम्राणां निर्गच्छन्तु ममाज्ञया॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -108,6 +141,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५)  
 पचास कोटिवीर्य-कुलके और सौ धौम्र-कुलके असुरसेनापति मेरी आज्ञासे सेनासहित कूच करें॥ ५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -115,6 +149,21 @@ title = "०८ अष्टमोऽध्यायः"
 कालकेयास् तथासुराः।  
 युद्धाय सज्जा निर्यान्तु  
 आज्ञया त्वरिता मम॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Let the Kālakas,[^parg_88_n3] the Daurhṛtas,[^parg_88_n4] the Mauryas,[^parg_88_n5] and the Kālakeyas,[^parg_88_n6]—let these Asuras, hastening at my command, march forth ready for battle.”
+
+[^parg_88_n3]: A group of Dānavas.
+
+[^parg_88_n4]: The Bombay edition reads Daurhṛdas, “the descendants of Durhṛd. ”
+
+[^parg_88_n5]: “The descendants of Mura.” Mura or Muru is referred to generally in connexion with Prāgjyotiṣa; e.g., MahāBhārata, Sabha-P., xiii. 578; Vana-P., xii. 488; and Udyoga-P., xlvii. 1887-92 : Harivaṃśa, cxxi. 6791-6801.
+
+[^parg_88_n6]: A group of Dānavas. They are mentioned in the MahāBhārata, Sabhā-P., iv. 118 ; Udyoga-P., clvii. 5379 : and Vana-P., c. 8691.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -134,11 +183,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ६)  
 कालक, दौर्हृद, मौर्य और कालकेय असुर भी युद्धके लिये तैयार हो मेरी आज्ञासे तुरंत प्रस्थान करें’॥ ६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्याज्ञाप्यासुरपतिः शुम्भो भैरवशासनः।  
 निर्जगाम महासैन्यसहस्रैर्बहुभिर्वृतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+After issuing these commands Śumbha, the lord of the Asuras, who ruled with fear, went forth, attended by many thousands of great soldiers.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -152,11 +209,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ७)  
 भयानक शासन करनेवाला असुरराज शुम्भ इस प्रकार आज्ञा दे सहस्रों बड़ी-बड़ी सेनाओंके साथ युद्धके लिये प्रस्थित हुआ॥ ७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आयान्तं चण्डिका दृष्ट्वा तत्सैन्यमतिभीषणम्।  
 ज्यास्वनैः पूरयामास धरणीगगनान्तरम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Caṇḍikā, seeing that most terrible army at hand, filled the space between the earth and the firmament with the twanging of her bow-string.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -170,6 +235,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ८)  
 उसकी अत्यन्त भयंकर सेना आती देख चण्डिकाने अपने धनुषकी टंकारसे पृथ्वी और आकाशके बीचका भाग गुँजा दिया॥ ८॥
 </details>
+</details>
 
 ## देवीव्यवस्थितिः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +244,15 @@ title = "०८ अष्टमोऽध्यायः"
 अतीव **कृतवान्** नृप।  
 घण्टास्वनेन तन्-नादम्  
 अम्बिका चोपबृंहयत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thereon her lion roared exceedingly loud, O king; and Ambika augmented[^parg_88_n7] those roars with the clanging of her bell.
+
+[^parg_88_n7]: For copavṛṃhayat read cāpy avṛṃhayat as in the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -197,11 +272,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ९)  
 राजन्! तदनन्तर देवीके सिंहने भी बड़े जोर-जोरसे दहाड़ना आरम्भ किया, फिर अम्बिकाने घण्टेके शब्दसे उस ध्वनिको और भी बढ़ा दिया॥ ९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनुर्ज्यासिंहघण्टानां नादापूरितदिङ्मुखा।  
 निनादैर्भीषणैः काली जिग्ये विस्तारितानना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Kāli, filling the regions of the sky with the noise from her bowstring, from her lion and from her bell, and expanding her mouth wide with her terrific roars, had the predominance.[^parg_88_n8]
+
+[^parg_88_n8]: Jigye; ji is here used by itself in the Ātmanepada. The commentary gives “vanquished the enemies” as an alternative translation. It mentions jajñe as an alternative reading, which means then “expanded her mouth wide with her terrific roars.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -215,11 +300,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १०)  
 धनुषकी टंकार, सिंहकी दहाड़ और घण्टेकी ध्वनिसे सम्पूर्ण दिशाएँ गूँज उठीं। उस भयंकर शब्दसे कालीने अपने विकराल मुखको और भी बढ़ा लिया तथा इस प्रकार वे विजयिनी हुईं॥ १०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं निनादमुपश्रुत्य दैत्यसैन्यैश्चतुर्दिशम्।  
 देवी सिंहस्तथा काली सरोषैः परिवारिताः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+On hearing that roar which filled the four regions of the sky, the Daitya armies enraged[^parg_88_n9] surrounded the goddess’ lion and Kāli.
+
+[^parg_88_n9]: For sa-roṣair the Bombay edition reads śaraughair “with multitudes of arrows.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -233,12 +328,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ११)  
 उस तुमुल नादको सुनकर दैत्योंकी सेनाओंने चारों ओरसे आकर चण्डिकादेवी, सिंह तथा कालीदेवीको क्रोधपूर्वक घेर लिया॥ ११॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतस्मिन्नन्तरे भूप विनाशाय सुरद्विषाम्।  
 भवायामरसिंहानामतिवीर्यबलान्विताः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -250,11 +348,21 @@ title = "०८ अष्टमोऽध्यायः"
 
 (अ०८। १२)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मेशगुहविष्णूनां तथेन्द्रस्य च शक्तयः।  
 शरीरेभ्यो विनिष्क्रम्य तद्‍रूपैश्चण्डिकां ययुः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+At this moment, O king, in order to destroy the gods’ foes, and for the well-being of the lion-like Immortals, there issued forth endowed with excessive vigour and strength the Energies[^parg_88_n10] from the bodies of Brahmā, Śiva, Guha and Viṣṇu and of Indra also, and went in the forms of those gods to Caṇḍikā.
+
+[^parg_88_n10]: Śaktayaḥ.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -268,11 +376,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १३)  
 राजन्! इसी बीचमें असुरोंके विनाश तथा देवताओंके अभ्युदयके लिये ब्रह्मा, शिव, कार्तिकेय, विष्णु तथा इन्द्र आदि देवोंकी शक्तियाँ, जो अत्यन्त पराक्रम और बलसे सम्पन्न थीं, उनके शरीरोंसे निकलकर उन्हींके रूपमें चण्डिकादेवीके पास गयीं॥ १२-१३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य देवस्य यद्‍रूपं यथाभूषणवाहनम्।  
 तद्वदेव हि तच्छक्तिरसुरान् योद्धुमाययौ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Whatever was the form of each god, and whatever his ornaments and vehicle, in that very appearance his Energy advanced to fight with the Asuras.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -286,6 +402,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १४)  
 जिस देवताका जैसा रूप, जैसी वेश-भूषा और जैसा वाहन है, ठीक वैसे ही साधनोंसे सम्पन्न हो उसकी शक्ति असुरोंसे युद्ध करनेके लिये आयी॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -293,6 +410,13 @@ title = "०८ अष्टमोऽध्यायः"
 साक्षसूत्र-कमण्डलुः।  
 आयाता ब्रह्मणः शक्तिर्  
 ब्रह्माणी साभिधीयते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+In the front of a heavenly car drawn by swans advanced Brahmā’s Energy, bearing a rosary of seeds and an earthen water-pot; she is called Brahmāṇī.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -312,11 +436,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १५)  
 सबसे पहले हंसयुक्त विमानपर बैठी हुई अक्षसूत्र और कमण्डलुसे सुशोभित ब्रह्माजीकी शक्ति उपस्थित हुई, जिसे ‘ब्रह्माणी’ कहते हैं॥ १५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 माहेश्वरी वृषारूढा त्रिशूलवरधारिणी।  
 महाहिवलया प्राप्ता चन्द्ररेखाविभूषणा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Maheśvara’s Energy, seated on a bull, grasping a fine trident, and wearing a girdle of large snakes, arrived, adorned with a digit of the moon.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -330,11 +462,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १६)  
 महादेवजीकी शक्ति वृषभपर आरूढ़ हो हाथोंमें श्रेष्ठ त्रिशूल धारण किये महानागका कंकण पहने, मस्तकमें चन्द्ररेखासे विभूषित हो वहाँ आ पहुँची॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कौमारी शक्तिहस्ता च मयूरवरवाहना।  
 योद्धुमभ्याययौ दैत्यानम्बिका गुहरूपिणी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And Kumāra’s Energy, Ambikā, with spear in hand and riding on a choice peacock, advanced in Guha’s shape to attack the Daityas.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -348,6 +488,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १७)  
 कार्तिकेयजीकी शक्तिरूपा जगदम्बिका उन्हींका रूप धारण किये श्रेष्ठ मयूरपर आरूढ़ हो हाथमें शक्ति लिये दैत्योंसे युद्ध करनेके लिये आयीं॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -355,6 +496,13 @@ title = "०८ अष्टमोऽध्यायः"
 गरुडोपरि संस्थिता।  
 शङ्ख-चक्र-गदा-शार्ङ्ग-  
 खड्ग-हस्ता ऽभ्य्-उपाययौ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Likewise Viṣṇu’s Energy, seated upon Garuḍa, advanced with conch, discus, club, bow and scymitar in hand.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -368,11 +516,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १८)  
 इसी प्रकार भगवान् विष्णुकी शक्ति गरुड़पर विराजमान हो शंख, चक्र, गदा, शार्ङ्गधनुष तथा खड्ग हाथमें लिये वहाँ आयी॥ १८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञवाराहमतुलं रूपं या बिभ्रतो हरेः।  
 शक्तिः साप्याययौ तत्र वाराहीं बिभ्रती तनुम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The Energy of Hari, who assumes the peerless form of a sacrificial boar, she also advanced assuming a hog-like form.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -386,11 +542,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। १९)  
 अनुपम यज्ञवाराहका रूप धारण करनेवाले श्रीहरिकी जो शक्ति है, वह भी वाराह-शरीर धारण करके वहाँ उपस्थित हुई॥ १९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नारसिंही नृसिंहस्य बिभ्रती सदृशं वपुः।  
 प्राप्ता तत्र सटाक्षेपक्षिप्तनक्षत्रसंहतिः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Nṛsiṃha’s Energy assuming a body like Nṛsiṃha’s arrived there, adorned with a cluster of constellations hurled down by the tossing of his mane.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -404,11 +568,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २०)  
 नारसिंही शक्ति भी नृसिंहके समान शरीर धारण करके वहाँ आयी। उसकी गर्दनके बालोंके झटकेसे आकाशके तारे बिखरे पड़ते थे॥ २०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वज्रहस्ता तथैवैन्द्री गजराजोपरि स्थिता।  
 प्राप्ता सहस्रनयना यथा शक्रस्तथैव सा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Likewise Indra’s Energy, with thunder-bolt in hand, seated upon the lord of elephants and having a thousand eyes, arrived; as is Śakra, such indeed was she. Then those Energies of the gods surrounded Śiva.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -422,11 +594,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २१)  
 इसी प्रकार इन्द्रकी शक्ति वज्र हाथमें लिये गजराज ऐरावतपर बैठकर आयी। उसके भी सहस्र नेत्र थे। इन्द्रका जैसा रूप है, वैसा ही उसका भी था॥ २१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः परिवृतस्ताभिरीशानो देवशक्तिभिः।  
 हन्यन्तामसुराः शीघ्रं मम प्रीत्याऽऽह चण्डिकाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+He said to Caṇḍikā, “Let the Asuras be slain forthwith through my good-will.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -440,11 +620,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २२)  
 तदनन्तर उन देव-शक्तियोंसे घिरे हुए महादेवजीने चण्डिकासे कहा—‘मेरी प्रसन्नताके लिये तुम शीघ्र ही इन असुरोंका संहार करो’॥ २२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो देवीशरीरात्तु विनिष्क्रान्तातिभीषणा।  
 चण्डिकाशक्तिरत्युग्रा शिवाशतनिनादिनी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thereupon from the goddess’ body there came forth C aṇḍikā’s Energy, most terrific, exceedingly fierce, howling like a hundred jackals.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -458,12 +646,20 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २३)  
 तब देवीके शरीरसे अत्यन्त भयानक और परम उग्र चण्डिका-शक्ति प्रकट हुई। जो सैकड़ों गीदड़ियोंकी भाँति आवाज करनेवाली थी॥ २३॥
 </details>
+</details>
 
 ## ईशानदौत्यम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा चाह धूम्रजटिलमीशानमपराजिता।  
 दूत त्वं गच्छ भगवन् पार्श्वं शुम्भनिशुम्भयोः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And she the unconquered said to Śiva, who was smoke-coloured and had matted locks, “Be thou, my lord, a messenger to the presence of Śumbha and Niśumbha.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -477,11 +673,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २४)  
 उस अपराजिता देवीने धूमिल जटावाले महादेवजीसे कहा—भगवन्! आप शुम्भ-निशुम्भके पास दूत बनकर जाइये॥ २४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रूहि शुम्भं निशुम्भं च दानवावतिगर्वितौ।  
 ये चान्ये दानवास्तत्र युद्धाय समुपस्थिताः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Say unto the two overweening Dānavas, Śumbha and Niśumbha, and to whatever other Dānavas are assembled there to do battle—‘Let Indra obtain the three worlds, let the gods be the enjoyers of the oblations; go ye to Pātāla if ye wish to live.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -495,12 +699,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २५)  
 और उन अत्यन्त गर्वीले दानव शुम्भ एवं निशुम्भ दोनोंसे कहिये। साथ ही उनके अतिरिक्त भी जो दानव युद्धके लिये वहाँ उपस्थित हों उनको भी यह संदेश दीजिये—॥ २५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रैलोक्यमिन्द्रो लभतां देवाः सन्तु हविर्भुजः।  
 यूयं प्रयात पातालं यदि जीवितुमिच्छथ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -513,11 +720,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २६)  
 ‘दैत्यो! यदि तुम जीवित रहना चाहते हो तो पातालको लौट जाओ। इन्द्रको त्रिलोकीका राज्य मिल जाय और देवता यज्ञभागका उपभोग करें॥ २६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बलावलेपादथ चेद्भवन्तो युद्धकाङ्क्षिणः।  
 तदागच्छत तृप्यन्तु मच्छिवाः पिशितेन वः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Yet if through pride in your strength ye are longing for battle, come ye on then! let my jackals be glutted with your flesh.’”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -531,11 +746,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २७)  
 यदि बलके घमंडमें आकर तुम युद्धकी अभिलाषा रखते हो तो आओ। मेरी शिवाएँ (योगिनियाँ) तुम्हारे कच्चे मांससे तृप्त हों’॥ २७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यतो नियुक्तो दौत्येन तया देव्या शिवः स्वयम्।  
 शिवदूतीति लोकेस्मिंस्ततः सा ख्यातिमागता॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Because the goddess appointed Śiva himself to be ambassador,[^parg_88_n11] she has hence attained fame as Śivadūtī in this world.
+
+[^parg_88_n11]: For daityena read dūtyena as in the Bombay edition, or perhaps dautyena “with the rank of ambassador.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -549,12 +774,24 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २८)  
 चूँकि उस देवीने भगवान् शिवको दूतके कार्यमें नियुक्त किया था, इसलिये वह ‘शिवदूती’ के नामसे संसारमें विख्यात हुई॥ २८॥
 </details>
+</details>
 
 ## युद्धम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेऽपि श्रुत्वा वचो देव्याः शर्वाख्यातं महासुराः।  
 अमर्षापूरिता जग्मुर्यत्र कात्यायनी स्थिता॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Those great Asuras however, on hearing the goddess’speech fully announced, were filled with indignation and went where[^parg_88_n12] Kātyāyanī[^parg_88_n13] stood.
+
+[^parg_88_n12]: Yatra as in the Bombay edition is better than yataḥ.
+
+[^parg_88_n13]: A name of Caṇḍikā.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -568,11 +805,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। २९)  
 वे महादैत्य भी भगवान् शिवके मुँहसे देवीके वचन सुनकर क्रोधमें भर गये और जहाँ कात्यायनी विराजमान थीं, उस ओर बढ़े॥ २९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रथममेवाग्रे शरशक्त्यृष्टिवृष्टिभिः।  
 ववर्षुरुद्धतामर्षास्तां देवीममरारयः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Then, at the very first, the arrogant and indignant foes of the Immortals in front poured on the goddess showers of arrows, javelins and spears.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -586,11 +831,23 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३०)  
 तदनन्तर वे दैत्य अमर्षमें भरकर पहले ही देवीके ऊपर बाण, शक्ति और ऋष्टि आदि अस्त्रोंकी वृष्टि करने लगे॥ ३०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा च तान् प्रहितान् बाणाञ्छूलशक्तिपरश्वधान्।  
 चिच्छेद लीलयाऽऽध्मातधनुर्मुक्तैर्महेषुभिः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And gracefully she clove those arrows, darts, discuses and axes, which were hurled,[^parg_88_n14] with large arrows shot from her resounding bow.[^parg_88_n15]
+
+[^parg_88_n14]: For pratihān read prahitān.
+
+[^parg_88_n15]: Dhmāta-dhanur-muktair; the commentary explains dhmāta as maurvī-ṭaṃ-kāreṇa śabditam, “resonant with the twanging of the bow string.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -604,11 +861,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३१)  
 तब देवीने भी खेल-खेलमें ही धनुषकी टंकार की और उससे छोड़े हुए बड़े-बड़े बाणोंद्वारा दैत्योंके चलाये हुए बाण, शूल, शक्ति और फरसोंको काट डाला॥ ३१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याग्रतस्तथा काली शूलपातविदारितान्।  
 खट्वाङ्गपोथितांश्चारीन् कुर्वती व्यचरत्तदा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And in front of her stalked Kālī then, tearing the foes asunder with the onset of her darts and crushing them with her skull-topped staff.[^parg_88_n16]
+
+[^parg_88_n16]: For khaṭṭāṅga read khaṭvāṇga.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -622,11 +889,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३२)  
 फिर काली उनके आगे होकर शत्रुओंको शूलके प्रहारसे विदीर्ण करने लगी और खट्वांगसे उनका कचूमर निकालती हुई रणभूमिमें विचरने लगी॥ ३२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कमण्डलुजलाक्षेपहतवीर्यान् हतौजसः।  
 ब्रह्माणी चाकरोच्छत्रून् येन येन स्म धावति॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And Brahmāṇī caused the foes to lose their courage by casting water on them from her earthen pot, and weakened their vigour, by whatever way she ran.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -640,11 +915,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३३)  
 ब्रह्माणी भी जिस-जिस ओर दौड़ती, उसी-उसी ओर अपने कमण्डलुका जल छिड़ककर शत्रुओंके ओज और पराक्रमको नष्ट कर देती थी॥ ३३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 माहेश्वरी त्रिशूलेन तथा चक्रेण वैष्णवी।  
 दैत्याञ्जघान कौमारी तथा शक्त्यातिकोपना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Maheśvara’s Energy slew Daityas with her trident, and Viṣṇu’s Energy with her discus, and Kumāra’s Energy, very wrathful, slew them with her javelin.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,11 +941,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३४)  
 माहेश्वरीने त्रिशूलसे तथा वैष्णवीने चक्रसे और अत्यन्त क्रोधमें भरी हुई कुमार कार्तिकेयकी शक्तिने शक्तिसे दैत्योंका संहार आरम्भ किया॥ ३४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऐन्द्रीकुलिशपातेन शतशो दैत्यदानवाः।  
 पेतुर्विदारिताः पृथ्व्यां रुधिरौघप्रवर्षिणः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Torn to pieces by the down-rush of the thunder-bolt hurled by Indra’s Energy, Daityas and Dānavas fell on the earth in hundreds, pouring out streams of blood.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -676,11 +967,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३५)  
 इन्द्रशक्तिके वज्रप्रहारसे विदीर्ण हो सैकड़ों दैत्य-दानव रक्तकी धारा बहाते हुए पृथ्वीपर सो गये॥ ३५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुण्डप्रहारविध्वस्ता दंष्ट्राग्रक्षतवक्षसः।  
 वाराहमूर्त्या न्यपतंश्चक्रेण च विदारिताः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Shattered by the hog-embodied Energy with blows from her snout, wounded in their breasts by the points of her tushes, and tom by her discus, demons fell down.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -694,11 +993,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३६)  
 वाराही शक्तिने कितनोंको अपनी थूथुनकी मारसे नष्ट किया, दाढ़ोंके अग्रभागसे कितनोंकी छाती छेद डाली तथा कितने ही दैत्य उसके चक्रकी चोटसे विदीर्ण होकर गिर पड़े॥ ३६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नखैर्विदारितांश्चान्यान् भक्षयन्ती महासुरान्।  
 नारसिंही चचाराजौ नादापूर्णदिगम्बरा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And Nṛsiṃha’s Energy roamed about in the battle, devouring other great Asuras who were torn by her claws, as she filled the intermediate region of the sky with her roaring.[^parg_88_n17]
+
+[^parg_88_n17]: Nādāpūrṇa-dig-antarā. The reading of the Calcutta edition nādāpūrṇa-dig-ambarā is hardly satisfactory.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -712,11 +1021,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३७)  
 नारसिंही भी दूसरे-दूसरे महादैत्योंको अपने नखोंसे विदीर्ण करके खाती और सिंहनादसे दिशाओं एवं आकाशको गुँजाती हुई युद्धक्षेत्रमें विचरने लगी॥ ३७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चण्डाट्टहासैरसुराः शिवदूत्यभिदूषिताः।  
 पेतुः पृथिव्यां पतितांस्तांश्चखादाथ सा तदा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Asuras, demoralized by Śivadūtī with her violent loud laughs, fell down on the earth; she then devoured those fallen ones.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -730,11 +1047,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३८)  
 कितने ही असुर शिवदूतीके प्रचण्ड अट्टहाससे अत्यन्त भयभीत हो पृथ्वीपर गिर पड़े और गिरनेपर उन्हें शिवदूतीने उस समय अपना ग्रास बना लिया॥ ३८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति मातृगणं क्रुद्धं मर्दयन्तं महासुरान्।  
 दृष्ट्वाभ्युपायैर्विविधैर्नेशुर्देवारिसैनिकाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Seeing the enraged band of Mothers[^parg_88_n18] crushing the great Asuras thus by various means, the troops of the gods’ foes perished.
+
+[^parg_88_n18]: Mātṛ-gaṇa; i.e., the Energies.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -748,12 +1075,20 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ३९)  
 इस प्रकार क्रोधमें भरे हुए मातृगणोंको नाना प्रकारके उपायोंसे बड़े-बड़े असुरोंका मर्दन करते देख दैत्यसैनिक भाग खड़े हुए॥ ३९॥
 </details>
+</details>
 
 ## रक्तबीजाक्रमः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पलायनपरान् दृष्ट्वा दैत्यान् मातृगणार्दितान्।  
 योद्धुमभ्याययौ क्रुद्धो रक्तबीजो महासुरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Raktavīja, a great Asura, seeing the Daityas, who were hard-pressed by the band of Mothers, intent on fleeing, strode forward to fight in wrath.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -767,6 +1102,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४०)  
 मातृगणोंसे पीड़ित दैत्योंको युद्धसे भागते देख रक्तबीज नामक महादैत्य क्रोधमें भरकर युद्ध करनेके लिये आया॥ ४०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -774,6 +1110,13 @@ title = "०८ अष्टमोऽध्यायः"
 पतत्य् अस्य शरीरतः।  
 समुत्पतति मेदिन्यां  
 तत्प्रमाणस् तदासुरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When from his body there falls to the ground a drop of blood, at that moment starts up from the earth an Asura of his stature.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -793,11 +1136,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४१)  
 उसके शरीरसे जब रक्तकी बूँद पृथ्वीपर गिरती, तब उसीके समान शक्तिशाली एक दूसरा महादैत्य पृथ्वीपर पैदा हो जाता॥ ४१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युयुधे स गदापाणिरिन्द्रशक्त्या महासुरः।  
 ततश्चैन्द्री स्ववज्रेण रक्तबीजमताडयत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+He, a great Asura, with club in hand fought with Indra’s Energy, and Indra’s Energy then struck Raktavīja with her thunder-bolt; blood flowed quickly from him when wounded by the thunder-bolt.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -811,12 +1162,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४२)  
 महासुर रक्तबीज हाथमें गदा लेकर इन्द्रशक्तिके साथ युद्ध करने लगा। तब ऐन्द्रीने अपने वज्रसे रक्तबीजको मारा॥ ४२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुलिशेनाहतस्याशु बहु सुस्राव शोणितम्।  
 समुत्तस्थुस्ततो योधास्तद्‍रूपास्तत्पराक्रमाः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -829,11 +1183,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४३)  
 वज्रसे घायल होनेपर उसके शरीरसे बहुत-सा रक्त चूने लगा और उससे उसीके समान रूप तथा पराक्रमवाले योद्धा उत्पन्न होने लगे॥ ४३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावन्तः पतितास्तस्य शरीराद्रक्तबिन्दवः।  
 तावन्तः पुरुषा जातास्तद्वीर्यबलविक्रमाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thereupon stood up together fresh combatants, like him in body, like him in valour; for as many blood-drops fell from his body, so many men came into being, like him in courage, strength and valour.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -847,11 +1209,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४४)  
 उसके शरीरसे रक्तकी जितनी बूँदें गिरीं, उतने ही पुरुष उत्पन्न हो गये। वे सब रक्तबीजके समान ही वीर्यवान्, बलवान् तथा पराक्रमी थे॥ ४४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते चापि युयुधुस्तत्र पुरुषा रक्तसम्भवाः।  
 समं मातृभिरत्युग्रशस्त्रपातातिभीषणम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And those men also who sprang from his blood fought there with the Mothers in a combat, dreadful because of the sweep of their very sharp weapons.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -865,11 +1235,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४५)  
 वे रक्तसे उत्पन्न होनेवाले पुरुष भी अत्यन्त भयंकर अस्त्र-शस्त्रोंका प्रहार करते हुए वहाँ मातृगणोंके साथ घोर युद्ध करने लगे॥ ४५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनश्च वज्रपातेन क्षतमस्य शिरो यदा।  
 ववाह रक्तं पुरुषास्ततो जाताः सहस्रशः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And again when his head was wounded by the fall of her thunder-bolt, his blood poured forth; therefrom were born men by thousands.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -883,11 +1261,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४६)  
 पुनः वज्रके प्रहारसे जब उसका मस्तक घायल हुआ, तब रक्त बहने लगा और उससे हजारों पुरुष उत्पन्न हो गये॥ ४६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैष्णवी समरे चैनं चक्रेणाभिजघान ह।  
 गदया ताडयामास ऐन्द्री तमसुरेश्वरम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And Viṣṇu’s Energy struck at this foe with her discus in the battle.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -901,12 +1287,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४७)  
 वैष्णवीने युद्धमें रक्तबीजपर चक्रका प्रहार किया तथा ऐन्द्रीने उस दैत्यसेनापतिको गदासे चोट पहुँचायी॥ ४७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैष्णवीचक्रभिन्नस्य रुधिरस्रावसम्भवैः।  
 सहस्रशो जगद्‍व्याप्तं तत्प्रमाणैर्महासुरैः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -919,11 +1308,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४८)  
 वैष्णवीके चक्रसे घायल होनेपर उसके शरीरसे जो रक्त बहा और उससे जो उसीके बराबर आकारवाले सहस्रों महादैत्य प्रकट हुए, उनके द्वारा सम्पूर्ण जगत्  व्याप्त हो गया॥ ४८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शक्त्या जघान कौमारी वाराही च तथासिना।  
 माहेश्वरी त्रिशूलेन रक्तबीजं महासुरम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Indra’s Energy beat that lord of the Asuras with her club. The world was filled by the thousands of great Asuras, who were his equals, and who sprang from the blood that flowed from him when cloven by the discus of Viṣṇu’s Energy. Kumāra’s Energy struck the great Asura Raktavīja with her spear, and Varāha’s Energy also struck him with her sword, and Mabeśvara’s Energy with her trident.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -937,11 +1334,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ४९)  
 कौमारीने शक्तिसे, वाराहीने खड्गसे और माहेश्वरीने त्रिशूलसे महादैत्य रक्तबीजको घायल किया॥ ४९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चापि गदया दैत्यः सर्वा एवाहनत् पृथक्।  
 मातॄः कोपसमाविष्टो रक्तबीजो महासुरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And the Daitya Raktavīja, that great Asura, filled full of wrath, struck every one of the Mothers in turn with his club.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -955,12 +1360,15 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५०)  
 क्रोधमें भरे हुए उस महादैत्य रक्तबीजने भी गदासे सभी मातृ-शक्तियोंपर पृथक्-पृथक् प्रहार किया॥ ५०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याहतस्य बहुधा शक्तिशूलादिभिर्भुवि।  
 पपात यो वै रक्तौघस्तेनासञ्छतशोऽसुराः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -973,11 +1381,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५१)  
 शक्ति और शूल आदिसे अनेक बार घायल होनेपर जो उसके शरीरसे रक्तकी धारा पृथ्वीपर गिरी, उससे भी निश्चय ही सैकड़ों असुर उत्पन्न हुए॥ ५१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तैश्चासुरासृक्सम्भूतैरसुरैः सकलं जगत्।  
 व्याप्तमासीत्ततो देवा भयमाजग्मुरुत्तमम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+By the stream of blood, which fell on the earth from him when he received many wounds from the spears, darts and other weapons, Asuras came verily[^parg_88_n19] into being in hundreds.
+
+[^parg_88_n19]: For yodhai read yo vai as in the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -991,6 +1409,7 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५२)  
 इस प्रकार उस महादैत्यके रक्तसे प्रकट हुए असुरोंद्वारा सम्पूर्ण जगत्  व्याप्त हो गया। इससे उन देवताओंको बड़ा भय हुआ॥ ५२॥
 </details>
+</details>
 
 ## हननोपायः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,6 +1417,8 @@ title = "०८ अष्टमोऽध्यायः"
 तान् विषण्णान् सुरान् दृष्ट्वा चण्डिका प्राहसत्वरा।  
 उवाच कालीं चामुण्डे विस्तीर्णं वदनं कुरु॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1016,11 +1437,21 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५३)  
 देवताओंको उदास देख चण्डिकाने कालीसे शीघ्रतापूर्वक कहा—‘चामुण्डे! तुम अपना मुख और भी फैलाओ॥ ५३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मच्छस्त्रपातसम्भूतान् रक्तबिन्दून्महासुरान्।  
 रक्तबिन्दोः प्रतीच्छ त्वं वक्त्रेणानेन वेगिना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And those Asuras who sprang from that Asura’s blood pervaded the whole world; thereat the gods fell into the utmost terror. Seeing the gods dejected, Caṇḍika spoke with haste; she said to Kālī, “O Cāmuṇḍā! stretch out thy mouth wide; with this mouth do thou quickly take in the great Asuras, which are the drops of blood, that have come into being out of Raktavīja[^parg_88_n20] at the descent of my weapon on him. Roam about in the battle, devouring the great Asuras who sprang from him; so shall this Daitya with his blood ebbing away meet destruction.
+
+[^parg_88_n20]: For Rakta-vindoḥ read Rakta-vījāt, as in the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1034,11 +1465,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५४)  
 तथा मेरे शस्त्रपातसे गरनेवाले रक्तबिन्दुओं और उनसे उत्पन्न होनेवाले महादैत्योंको तुम अपने इस उतावले मुखसे खा जाओ॥ ५४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भक्षयन्ती चर रणे तदुत्पन्नान्महासुरान्।  
 एवमेष क्षयं दैत्यः क्षीणरक्तो गमिष्यति॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+These fierce demons are being devoured by thee and at the same time no others will be produced.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1052,11 +1491,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५५)  
 इस प्रकार रक्तसे उत्पन्न होनेवाले महादैत्योंका भक्षण करती हुई तुम रणमें विचरती रहो। ऐसा करनेसे उस दैत्यका सारा रक्त क्षीण हो जानेपर वह स्वयं भी नष्ट हो जायगा॥ ५५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भक्ष्यमाणास्त्वया चोग्रा न चोत्पत्स्यन्ति चापरे।  
 इत्युक्त्वा तां ततो देवी शूलेनाभिजघान तम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Having enjoined her thus, the goddess next smote him with her dart.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1070,11 +1517,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५६)  
 उन भयंकर दैत्योंको जब तुम खा जाओगी, तब दूसरे नये दैत्य उत्पन्न नहीं हो सकेंगे।’ कालीसे यों कहकर चण्डिकादेवीने शूलसे रक्तबीजको मारा॥ ५६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुखेन काली जगृहे रक्तबीजस्य शोणितम्।  
 ततोऽसावाजघानाथ गदया तत्र चण्डिकाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Kālī swallowed Raktavīja’s blood with her mouth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1088,11 +1543,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५७)  
 और कालीने अपने मुखमें उसका रक्त ले लिया। तब उसने वहाँ चण्डिकापर गदासे प्रहार किया॥ ५७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चास्या वेदनां चक्रे गदापातोऽल्पिकामपि।  
 तस्याहतस्य देहात्तु बहु सुस्राव शोणितम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Then he struck Caṇḍikā with his club there; and the blow of his club caused her no pain, even the slightest, but from his stricken body blood flowed copiously, and from whatever direction it came, Cāmuṇḍā takes it then with her mouth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1106,11 +1569,19 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ५८)  
 किंतु उस गदापातने देवीको तनिक भी वेदना नहीं पहुँचायी। रक्तबीजके घायल शरीरसे बहुत-सा रक्त गिरा॥ ५८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यतस्ततस्तद्वक्त्रेण चामुण्डा सम्प्रतीच्छति।  
 मुखे समुद्गता येऽस्या रक्तपातान्महासुराः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The great Asuras, who sprang up from the flow of blood in her mouth, Cāmuṇḍā both devoured them and quaffed his blood.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1123,12 +1594,15 @@ title = "०८ अष्टमोऽध्यायः"
 
 (अ०८। ५९)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तांश्चखादाथ चामुण्डा पपौ तस्य च शोणितम्।  
 देवी शूलेन वज्रेण बाणैरसिभिर्ऋष्टिभिः॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1140,11 +1614,19 @@ title = "०८ अष्टमोऽध्यायः"
 
 (अ०८। ६०)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जघान रक्तबीजं तं चामुण्डापीतशोणितम्।  
 स पपात महीपृष्ठे शस्त्रसङ्घसमाहतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The goddess smote Raktavīja with her dart, her thunder-bolt, arrows, swords and spears, when Cāmuṇḍā drank up his blood.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1157,11 +1639,19 @@ title = "०८ अष्टमोऽध्यायः"
 
 (अ०८। ६१)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नीरक्तश्च महीपाल रक्तबीजो महासुरः।  
 ततस्ते हर्षमतुलमवापुस्त्रिदशा नृप॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Stricken with that multitude of weapons, he fell on the earth’s surface, and the great Asura Raktavīja became blood-less, O king.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1175,10 +1665,18 @@ title = "०८ अष्टमोऽध्यायः"
 (अ०८। ६२)  
 किंतु ज्यों ही वह गिरा त्यों ही चामुण्डाने उसे अपने मुखमें ले लिया। रक्त गिरनेसे कालीके मुखमें जो महादैत्य उत्पन्न हुए, उन्हें भी वह चट कर गयी और उसने रक्तबीजका रक्त भी पी लिया। तदनन्तर देवीने रक्तबीजको, जिसका रक्त चामुण्डाने पी लिया था, वज्र, बाण, खड्ग तथा ऋष्टि आदिसे मार डाला। राजन्! इस प्रकार शस्त्रोंके समुदायसे आहत एवं रक्तहीन हुआ महादैत्य रक्तबीज पृथ्वीपर गिर पड़ा। नरेश्वर! इससे देवताओंको अनुपम हर्षकी प्राप्ति हुई॥ ५९—६२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां मातृगणो जातो ननर्तासृङ्मदोद्धतः॥ ॐ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thereat the thirty gods gained joy unparalleled, O king. The band of Mothers which sprang from them broke into a dance, being intoxicated with blood.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1203,4 +1701,5 @@ title = "०८ अष्टमोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘रक्तबीज-वध’ नामक आठवाँ अध्याय पूरा हुआ॥ ८॥
+</details>
 </details>

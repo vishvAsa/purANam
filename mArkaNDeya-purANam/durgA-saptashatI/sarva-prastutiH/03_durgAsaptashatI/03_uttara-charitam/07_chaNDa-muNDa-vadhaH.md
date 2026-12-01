@@ -2,6 +2,12 @@
 title = "०७ सप्तमोऽध्यायः"
 
 +++
+
+<details><summary>Pargiter - विषयः</summary>
+
+The goddess Kālī destroyed the second A sura army and also the generals Caṇḍa and Muṇḍa—Caṇḍikā gave Kālī as a reward the name Cāmuṇḍā.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/07-chaNDa-muNDa-vadhaH.mp3"></div>
 
 ## ध्यानम्
@@ -16,6 +22,14 @@ title = "०७ सप्तमोऽध्यायः"
 मातङ्गीं शङ्खपात्रां मधुरमधुमदां चित्रकोद्भासिभालाम्॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+Then at his command the Daityas, led by Caṇḍa and Muṇḍa, and arrayed in the four-fold order of an army, marched with weapons uplifted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ॐ ध्यायेयं रत्नपीठे शुककलपठितं शृण्वतीं श्यामलाङ्गीं  
@@ -28,18 +42,29 @@ title = "०७ सप्तमोऽध्यायः"
 
 मैं मातंगीदेवीका ध्यान करता हूँ। वे रत्नमय सिंहासनपर बैठकर पढ़ते हुए तोतेका मधुर शब्द सुन रही हैं। उनके शरीरका वर्ण श्याम है। वे अपना एक पैर कमलपर रखे हुए हैं और मस्तकपर अर्धचन्द्र धारण करती हैं तथा कह्लार-पुष्पोंकी माला धारण किये वीणा बजाती हैं। उनके अंगमें कसी हुई चोली शोभा पा रही है। वे लाल रंगकी साड़ी पहने हाथमें शंखमय पात्र लिये हुए हैं। उनके वदनपर मधुका हलका-हलका प्रभाव जान पड़ता है और ललाटमें बेंदी शोभा दे रही है।
 </details>
+</details>
 
 ## चण्डमुण्डगतिः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’ ऋषिरुवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आज्ञप्तास्ते ततो दैत्याश्चण्डमुण्डपुरोगमाः।  
 चतुरङ्गबलोपेता ययुरभ्युद्यतायुधाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Soon they saw the goddess, slightly smiling, seated upon the lion, on a huge golden peak of the majestic mountain.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -53,11 +78,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २)  
 ऋषि कहते हैं—॥ १॥ तदनन्तर शुम्भकी आज्ञा पाकर वे चण्ड-मुण्ड आदि दैत्य चतुरंगिणी सेनाके साथ अस्त्र-शस्त्रोंसे सुसज्जित हो चल दिये॥ २॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ददृशुस्ते ततो देवीमीषद्धासां व्यवस्थिताम्।  
 सिंहस्योपरि शैलेन्द्रशृङ्गे महति काञ्चने॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+On seeing her some of them made a strenuous effort to capture her, and others approached her holding their bows bent and their swords drawn.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -71,11 +104,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ३)  
 फिर गिरिराज हिमालयके सुवर्णमय ऊँचे शिखरपर पहुँचकर उन्होंने सिंहपर बैठी देवीको देखा। वे मन्द-मन्द मुसकरा रही थीं॥ ३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते दृष्ट्वा तां समादातुमुद्यमं चक्रुरुद्यताः।  
 आकृष्टचापासिधरास्तथान्ये तत्समीपगाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 4–5)</summary>
+
+Thereat Ambikā uttered her wrath aloud against those foes, and her countenance then grew dark as ink in her wrath.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,6 +130,7 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ४)  
 उन्हें देखकर दैत्यलोग तत्परतासे पकड़नेका उद्योग करने लगे। किसीने धनुष तान लिया, किसीने तलवार सँभाली और कुछ लोग देवीके पास आकर खड़े हो गये॥ ४॥
 </details>
+</details>
 
 ## कालीकोपः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +138,8 @@ title = "०७ सप्तमोऽध्यायः"
 ततः कोपं चकारोच्चैरम्बिका तानरीन् प्रति।  
 कोपेन चास्या वदनं मषीवर्णमभूत्तदा॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -108,6 +152,7 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ५)  
 तब अम्बिकाने उन शत्रुओंके प्रति बड़ा क्रोध किया। उस समय क्रोधके कारण उनका मुख काला पड़ गया॥ ५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -115,6 +160,15 @@ title = "०७ सप्तमोऽध्यायः"
 ललाट-फलकाद्‍ द्रुतम्।  
 काली कराल-वदना  
 विनिष्क्रान्ता ऽसि-पाशिनी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 6–8)</summary>
+
+Out from the surface of her forehead, which was rugged with frowns, issued suddenly Kālī of the terrible countenance, armed with a sword and noose, bearing a many-coloured skull-topped staff,[^parg_87_n1] decorated with a garland of skulls, clad in a tiger’s skin, very appalling because of her emaciated flesh, exceedingly wide of mouth, lolling out her tongue terribly, having deep-sunk reddish eyes, and filling the regions of the sky with her roars.
+
+[^parg_87_n1]: For khaṭṭāṅga read khaṭvāṅga here and again in verse 14,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -128,12 +182,15 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ६)  
 ललाटमें भौंहें टेढ़ी हो गयीं और वहाँसे तुरंत विकरालमुखी काली प्रकट हुईं, जो तलवार और पाश लिये हुए थीं॥ ६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विचित्रखट्वाङ्गधरा नरमालाविभूषणा।  
 द्वीपिचर्मपरीधाना शुष्कमांसातिभैरवा॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -146,12 +203,15 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ७)  
 वे विचित्र खट्वांग धारण किये और चीतेके चर्मकी साड़ी पहने नर-मुण्डोंकी मालासे विभूषित थीं। उनके शरीरका मांस सूख गया था, केवल हड्डियोंका ढाँचा था, जिससे वे अत्यन्त भयंकर जान पड़ती थीं॥ ७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिविस्तारवदना जिह्वाललनभीषणा।  
 निमग्नारक्तनयना नादापूरितदिङ्मुखा॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -164,11 +224,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ८)  
 उनका मुख बहुत विशाल था, जीभ लपलपानेके कारण वे और भी डरावनी प्रतीत होती थीं। उनकी आँखें भीतरको धँसी हुई और कुछ लाल थीं, वे अपनी भयंकर गर्जनासे सम्पूर्ण दिशाओंको गुँजा रही थीं॥ ८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा वेगेनाभिपतिता घातयन्ती महासुरान्।  
 सैन्ये तत्र सुरारीणामभक्षयत तद्‍बलम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+She fell upon the great Asuras impetuously, dealing slaughter among the host, and devoured that army of the gods’ foes there.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -182,6 +250,7 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ९)  
 बड़े-बड़े दैत्योंका वध करती हुई वे कालिकादेवी बड़े वेगसे दैत्योंकी उस सेनापर टूट पड़ीं और उन सबको भक्षण करने लगीं॥ ९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -189,6 +258,13 @@ title = "०७ सप्तमोऽध्यायः"
 योध+++(=युध् + अच्)+++-घण्टा--समन्वितान्।  
 समादायैकहस्तेन  
 मुखे चिक्षेप वारणान्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Taking up the elephants with one hand she flung them into her mouth, together with their rearmen and drivers and their warrior-riders and bells.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -202,11 +278,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १०)  
 वे पार्श्वरक्षकों, अंकुशधारी महावतों, योद्धाओं और घण्टासहित कितने ही हाथियोंको एक ही हाथसे पकड़कर मुँहमें डाल लेती थीं॥ १०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव योधं तुरगै रथं सारथिना सह।  
 निक्षिप्य वक्त्रे दशनैश्चर्वयन्त्यतिभैरवम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Flinging likewise warrior with his horses, and chariot with its driver into her mouth, she ground them most frightfully with her teeth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -220,11 +304,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। ११)  
 इसी प्रकार घोड़े, रथ और सारथिके साथ रथी सैनिकोंको मुँहमें डालकर वे उन्हें बड़े भयानक रूपसे चबा डालती थीं॥ ११॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकं जग्राह केशेषु ग्रीवायामथ चापरम्।  
 पादेनाक्रम्य चैवान्यमुरसान्यमपोथयत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 12–13)</summary>
+
+She seized one by the hair, and another by the neck; and she kicked another with her foot, and crushed another against her breast.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -238,12 +330,15 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १२)  
 किसीके बाल पकड़ लेतीं, किसीका गला दबा देतीं, किसीको पैरोंसे कुचल डालतीं और किसीको छातीके धक्केसे गिराकर मार डालती थीं॥ १२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तैर्मुक्तानि च शस्त्राणि महास्त्राणि तथासुरैः।  
 मुखेन जग्राह रुषा दशनैर्मथितान्यपि॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -256,6 +351,7 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १३)  
 वे असुरोंके छोड़े हुए बड़े-बड़े अस्त्र-शस्त्र मुँहसे पकड़ लेतीं और रोषमें भरकर उनको दाँतोंसे पीस डालती थीं॥ १३॥
 </details>
+</details>
 
 ## चण्डमुण्डनाशः
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +360,13 @@ title = "०७ सप्तमोऽध्यायः"
 असुराणां दुरात्मनाम्।  
 ममर्दाभक्षयच् चान्यान्  
 अन्यांश् चाताडयत् तथा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And she seized with her mouth the weapons and the great arms which those Asuras abandoned, and crunched them up with her teeth in her fury.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -283,11 +386,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १४)  
 कालीने बलवान् एवं दुरात्मा दैत्योंकी वह सारी सेना रौंद डाली, खा डाली और कितनोंको मार भगाया॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असिना निहताः केचित्केचित्खट्वाङ्गताडिताः।  
 जग्मुर्विनाशमसुरा दन्ताग्राभिहतास्तथा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+She crushed all that host of mighty and high-spirited Āsuras; and devoured some and battered others; some were slain with her sword, some were struck with her skull-topped staff, and other Asuras met their death being wounded with the edge of her teeth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -301,11 +412,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १५)  
 कोई तलवारके घाट उतारे गये, कोई खट्वांगसे पीटे गये और कितने ही असुर दाँतोंके अग्रभागसे कुचले जाकर मृत्युको प्राप्त हुए॥ १५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षणेन तद् बलं सर्वमसुराणां निपातितम्।  
 दृष्ट्वा चण्डोऽभिदुद्राव तां कालीमतिभीषणाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Seeing all that host of Asuras laid low in a moment, Caṇḍa rushed against her, Kālī, who was exceedingly appalling.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -319,11 +438,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १६)  
 इस प्रकार देवीने असुरोंकी उस सारी सेनाको क्षणभरमें मार गिराया। यह देख चण्ड उन अत्यन्त भयानक कालीदेवीकी ओर दौड़ा॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरवर्षैर्महाभीमैर्भीमाक्षीं तां महासुरः।  
 छादयामास चक्रैश्च मुण्डः क्षिप्तैः सहस्रशः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Muṇḍa the great Asura covered her, the terrible-eyed goddess, with very terrible showers of arrows and with discuses hurled in thousands.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -337,11 +464,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १७)  
 तथा महादैत्य मुण्डने भी अत्यन्त भयंकर बाणोंकी वर्षासे तथा हजारों बार चलाये हुए चक्रोंसे उन भयानक नेत्रोंवाली देवीको आच्छादित कर दिया॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानि चक्राण्यनेकानि विशमानानि तन्मुखम्।  
 बभुर्यथार्कबिम्बानि सुबहूनि घनोदरम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Those discuses seemed to be penetrating her countenance in multitudes, like as very many solar orbs might penetrate the body of a thunder-cloud.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -355,6 +490,7 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १८)  
 वे अनेकों चक्र देवीके मुखमें समाते हुए ऐसे जान पड़े, मानो सूर्यके बहुतेरे मण्डल बादलोंके उदरमें प्रवेश कर रहे हों॥ १८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -362,6 +498,13 @@ title = "०७ सप्तमोऽध्यायः"
 भीमं भैरव-नादिनी।  
 काली-कराल-वक्त्रान्तर्-  
 दुर्दर्श-दशनोज्ज्वला॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thereat Kālī, who was roaring frightfully, laughed terribly with excessive fury, showing the gleam of her unsightly teeth within her dreadful mouth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -381,11 +524,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। १९)  
 तब भयंकर गर्जना करनेवाली कालीने अत्यन्त रोषमें भरकर विकट अट्टहास किया। उस समय उनके विकराल वदनके भीतर कठिनतासे देखे जा सकनेवाले दाँतोंकी प्रभासे वे अत्यन्त उज्ज्वल दिखायी देती थीं॥ १९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्थाय च महासिं हं देवी चण्डमधावत।  
 गृहीत्वा चास्य केशेषु शिरस्तेनासिनाच्छिनत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And the goddess, mounting upon her great lion, rushed at Caṇḍa, and seizing him by his hair struck off his head with her sword.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -399,11 +550,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २०)  
 देवीने बहुत बड़ी तलवार हाथमें ले ‘हं’ का उच्चारण करके चण्डपर धावा किया और उसके केश पकड़कर उसी तलवारसे उसका मस्तक काट डाला॥ २०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ मुण्डोऽभ्यधावत्तां दृष्ट्वा चण्डं निपातितम्।  
 तमप्यपातयद्भूमौ सा खड्गाभिहतं रुषा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And Muṇḍa also rushed at her when he saw Caṇḍa laid low; him also she felled to the ground, stricken with her scymitar in her fury.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -417,11 +576,19 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २१)  
 चण्डको मारा गया देखकर मुण्ड भी देवीकी ओर दौड़ा। तब देवीने रोषमें भरकर उसे भी तलवारसे घायल करके धरतीपर सुला दिया॥ २१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतशेषं ततः सैन्यं दृष्ट्वा चण्डं निपातितम्।  
 मुण्डं च सुमहावीर्यं दिशो भेजे भयातुरम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Then the army, so much as escaped unslain, seeing Caṇḍa laid low and most valiant Muṇḍa also, seized with panic fled in all directions.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -435,12 +602,20 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २२)  
 महापराक्रमी चण्ड और मुण्डको मारा गया देख मरनेसे बची हुई बाकी सेना भयसे व्याकुल हो चारों ओर भाग गयी॥ २२॥
 </details>
+</details>
 
 ## चण्डिकायाय् अर्पणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिरश्चण्डस्य काली च गृहीत्वा मुण्डमेव च।  
 प्राह प्रचण्डाट्टहासमिश्रमभ्येत्य चण्डिकाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 23–24)</summary>
+
+And Kālī, holding Caṇḍa’s head and Muṇḍa also, approached C’aṇḍikā and said, her voice mingled with passionate loud laughter—“Here I have brought thee Caṇḍa and Muṇḍa, two great beasts; thou thyself shalt slay Śumbha and Niśumbha in the battle-sacrifice.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -454,12 +629,15 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २३)  
 तदनन्तर कालीने चण्ड और मुण्डका मस्तक हाथमें ले चण्डिकाके पास जाकर प्रचण्ड अट्टहास करते हुए कहा—॥ २३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मया तवात्रोपहृतौ चण्डमुण्डौ महापशू।  
 युद्धयज्ञे स्वयं शुम्भं निशुम्भं च हनिष्यसि॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -477,11 +655,22 @@ title = "०७ सप्तमोऽध्यायः"
 
 ऋषिरुवाच॥ २५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावानीतौ ततो दृष्ट्वा चण्डमुण्डौ महासुरौ।  
 उवाच कालीं कल्याणी ललितं चण्डिका वचः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 25–26)</summary>
+
+The ṛṣi spoke:
+Thereon, seeing those two great Asuras Caṇḍa and Muṇḍa brought to her, auspicious Caṇḍikā spoke to Kālī this witty speech,[^parg_87_n2] “Because thou hast seized both Caṇḍa and Muṇḍa and brought them, thou, O goddess, shalt therefore be famed in the world by the name Cāmuṇḍā!”
+
+[^parg_87_n2]: Lalitam vacaḥ; a bon mot.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -495,12 +684,15 @@ title = "०७ सप्तमोऽध्यायः"
 (अ०७। २६)  
 ऋषि कहते हैं—॥ २५॥ वहाँ लाये हुए उन चण्ड-मुण्ड नामक महादैत्योंको देखकर कल्याणमयी चण्डीने कालीसे मधुर वाणीमें कहा—॥ २६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्माच्चण्डं च मुण्डं च गृहीत्वा त्वमुपागता।  
 चामुण्डेति ततो लोके ख्याता देवि भविष्यसि॥ ॐ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -525,4 +717,5 @@ title = "०७ सप्तमोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘चण्ड-मुण्ड-वध’ नामक सातवाँ अध्याय पूरा हुआ॥ ७॥
+</details>
 </details>

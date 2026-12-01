@@ -2,6 +2,12 @@
 title = "१३ त्रयोदशोऽध्यायः"
 
 +++
+
+<details><summary>Pargiter - विषयः</summary>
+
+After hearing this poem, king Suratha and the vaiśya practised austerities and worshipped the goddess.—Caṇḍikā appeared to them and gave the king the boon that he should be Manu Sāvarṇi in a future life, and bestowed knowledge on the vaiśya.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/13-rAja-vaishya-varaH.mp3"></div>
 
 
@@ -16,6 +22,14 @@ title = "१३ त्रयोदशोऽध्यायः"
 धारयन्तीं **शिवां भजे**॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+I have now related to thee, O king, this sublime poem the Devī-māhātmya. Such majestic power has the goddess, by whom this world is upheld.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ॐ बालार्कमण्डलाभासां चतुर्बाहुं त्रिलोचनाम्।  
@@ -26,12 +40,16 @@ title = "१३ त्रयोदशोऽध्यायः"
 
 जो उदयकालके सूर्यमण्डलकी-सी कान्ति धारण करनेवाली हैं, जिनके चार भुजाएँ और तीन नेत्र हैं तथा जो अपने हाथोंमें पाश, अंकुश, वर एवं अभयकी मुद्रा धारण किये रहती हैं, उन शिवादेवीका मैं ध्यान करता हूँ।
 </details>
+</details>
 
 ## उपदेशः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’ ऋषिरुवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -40,6 +58,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 **देवी-माहात्म्यम्** उत्तमम्।  
 एवं-प्रभावा सा देवी  
 **ययेदं धार्यते जगत्** +++(आणवमलनिवेशनेन)+++॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Moreover knowledge is conferred by her who is the adorable Viṣṇu’s Illusive power.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -53,11 +78,19 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। २)  
 ऋषि कहते हैं—॥ १॥ राजन्! इस प्रकार मैंने तुमसे देवीके उत्तम माहात्म्यका वर्णन किया। जो इस जगत् को धारण करती हैं, उन देवीका ऐसा ही प्रभाव है॥ २॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **विद्या** तथैव **क्रियते**  
 भगवद्-विष्णु-मायया।  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+By her thou and this vaiśya and other men of discrimination, and celebrated men are bewitched; and others shall become bewitched.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -70,6 +103,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। ३)
 वे ही विद्या (ज्ञान) उत्पन्न करती हैं। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -79,6 +113,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 **मोहम् एष्यन्ति** चापरे।  
 **ताम् उपैहि** महाराज  
 **शरणं** परमेश्वरीम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Go unto her, the supreme queen, as to a place of refuge, O great king.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -93,11 +134,19 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। ४)  
 भगवान् विष्णुकी मायास्वरूपा उन भगवतीके द्वारा ही तुम, ये वैश्य तथा अन्यान्य विवेकी जन मोहित होते हैं, मोहित हुए हैं तथा आगे भी मोहित होंगे। महाराज! तुम उन्हीं परमेश्वरीकी शरणमें जाओ॥ ३-४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आराधिता **सैव** नृणां  
 **भोग-स्वर्गापवर्गदा**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+She indeed, when propitiated by men, bestows enjoyment, Svarga and final emancipation from existence.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -110,11 +159,15 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। ५)  
 आराधना करनेपर वे ही मनुष्योंको भोग, स्वर्ग तथा मोक्ष प्रदान करती हैं॥ ५॥
 </details>
+</details>
 
 ## राजवैश्यमोक्षः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 मार्कण्डेय उवाच॥ ६॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +178,14 @@ title = "१३ त्रयोदशोऽध्यायः"
 तम् ऋषिं शंसितव्रतम्।  
 निर्विण्णो ऽति-ममत्वेन  
 राज्यापहरणेन च॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 6–9)</summary>
+
+Mārkaṇḍeya spoke:
+Having heard this his speech, king Suratha fell prostrate before the illustrious ṛṣi who performed severe penances, and being down-cast by his excessive regard for self and by the deprivation of his kingdom, went forthwith to perform austerities; and the vaiśya, O great muni, in order to get a vision of Ambā, took up his station on a sand-bank in a river; and the vaiśya practised austerities, muttering the sublime hymn to the goddess.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -139,6 +200,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। ८)  
 मार्कण्डेयजी कहते हैं—॥ ६॥ क्रौष्टुकिजी! मेधामुनिके ये वचन सुनकर राजा सुरथने उत्तम व्रतका पालन करनेवाले उन महाभाग महर्षिको प्रणाम किया। वे अत्यन्त ममता और राज्यापहरणसे बहुत खिन्न हो चुके थे॥ ७-८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -149,6 +211,8 @@ title = "१३ त्रयोदशोऽध्यायः"
 स च **वैश्यस् तपस् तेपे**  
 **देवीसूक्तं** परं जपन्।
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -170,6 +234,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 महामुने! इसलिये विरक्त होकर वे राजा तथा वैश्य तत्काल तपस्याको चले गये और वे जगदम्बाके दर्शनके लिये नदीके तटपर रहकर तपस्या करने लगे॥ ९॥  
 वे वैश्य उत्तम देवीसूक्तका जप करते हुए तपस्यामें प्रवृत्त हुए।
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -180,6 +245,8 @@ title = "१३ त्रयोदशोऽध्यायः"
 निराहारौ यतात्मानौ  
 तन्-मनस्कौ समाहितौ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -200,11 +267,19 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। ११)  
 वे दोनों नदीके तटपर देवीकी मिट्टीकी मूर्ति बनाकर पुष्प, धूप और हवन आदिके द्वारा उनकी आराधना करने लगे। उन्होंने पहले तो आहारको धीरे-धीरे कम किया; फिर बिलकुल निराहार रहकर देवीमें ही मन लगाये एकाग्रतापूर्वक उनका चिन्तन आरम्भ किया॥ १०-११॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **ददतुस्** तौ **बलिं** चैव  
 निज-गात्रासृग्-उक्षितम्+++(=प्रोक्षितम्)+++।+++(5)+++  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+They both made an earthen image of the goddess on that sand-bank, and paid worship to it with flowers, incense, fire and libations of water.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -217,6 +292,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। १२)  
 वे दोनों अपने शरीरके रक्तसे प्रोक्षित बलि देते हुए।  
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -224,6 +300,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 त्रिभिर् वर्षैर् यतात्मनोः॥  
 परितुष्टा जगद्धात्री  
 **प्रत्यक्षं प्राह** चण्डिका॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Abstaining from food, restricting their food, concentrating their minds on her, keeping their thoughts composed, they both offered the bali offering also sprinkled with blood drawn from their own limbs.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -242,6 +325,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 
 देव्युवाच॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -249,6 +333,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 त्वया च कुलनन्दन।  
 मत्तस् तत्-प्राप्यतां सर्वं  
 **परितुष्टा ददामि** तत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When they continued with subdued souls to propitiate her thus for three years, Caṇḍikā, who upholds the world, well-pleased spoke in visible shape.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -273,6 +364,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 
 मार्कण्डेय उवाच॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -280,6 +372,14 @@ title = "१३ त्रयोदशोऽध्यायः"
 अविभ्रंश्य् अन्य-जन्मनि।  
 अत्रैव च निजं राज्यं  
 हत-शत्रु-बलं बलात्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 13–14)</summary>
+
+The goddess spoke:
+What thou dost solicit, O king, and thou O rejoicer of thy family, receive ye all that from me; well-pleased I bestow it.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -293,6 +393,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। १७)  
 मार्कण्डेयजी कहते हैं—॥ १६॥ तब राजाने दूसरे जन्ममें नष्ट न होनेवाला राज्य माँगा तथा इस जन्ममें भी शत्रुओंकी सेनाको बलपूर्वक नष्ट करके पुनः अपना राज्य प्राप्त कर लेनेका वरदान माँगा॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -301,6 +402,8 @@ title = "१३ त्रयोदशोऽध्यायः"
 ममेत्य् अहम् इति **प्राज्ञः**  
 सङ्ग-विच्युति-कारकम्॥ +++(र5)+++
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -318,6 +421,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 
 देव्युवाच॥ १९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -327,10 +431,23 @@ title = "१३ त्रयोदशोऽध्यायः"
 तव तत्र **भविष्यति**॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Mārkaṇḍeya spoke:
+Then the king chose a kingdom that should not perish in another life, and in this life his own kingdom wherein the power of his enemies should be destroyed by force.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वल्पैरहोभिर्नृपते स्वं राज्यं प्राप्स्यते भवान्॥  
 हत्वा रिपूनस्खलितं तव तत्र भविष्यति॥
+</details>
+
+<details><summary>Pargiter (vv. 16–17)</summary>
+
+Then the vaiśya also, whose mind was down-cast, chose knowledge,— to be wise, knowing ‘what is mine,’ and ‘what I am,’— knowledge that causes the downfall of worldly attachments.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -343,6 +460,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। २१)  
 देवी बोलीं—॥ १९॥ राजन्! तुम थोड़े ही दिनोंमें शत्रुओंको मारकर अपना राज्य प्राप्त कर लोगे। अब वहाँ तुम्हारा राज्य स्थिर रहेगा॥ २०-२१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -352,10 +470,18 @@ title = "१३ त्रयोदशोऽध्यायः"
 भवान् भुवि **भविष्यति**॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 मृतश्च भूयः सम्प्राप्य जन्म देवाद्विवस्वतः॥  
 सावर्णिको नाम मनुर्भवान् भुवि भविष्यति॥
+</details>
+
+<details><summary>Pargiter</summary>
+
+The goddess spoke:
+O king, thou shalt obtain thine own kingdom in a very few days, after slaying thine enemies; it shall be steadfast for thee there; and when dead thou shalt gain another life from the god “Vivasvat, and shalt be a Manu on earth, by name Sāvarṇika.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -369,6 +495,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। २३)  
 फिर मृत्युके पश्चात् तुम भगवान् विवस्वान् (सूर्य)-के अंशसे जन्म लेकर इस पृथ्वीपर सावर्णिक मनुके नामसे विख्यात होओगे॥ २२-२३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -376,6 +503,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 वरो ऽस्मत्तो ऽभिवाञ्छितः॥
 तं **प्रयच्छामि** संसिद्ध्यै  
 तव **ज्ञानं भविष्यति**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And O excellent vaiśya, I bestow on thee the boon which thou hast besought of me; knowledge shall be thine unto full perfection.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -394,6 +528,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 
 मार्कण्डेय उवाच॥ २६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -401,6 +536,14 @@ title = "१३ त्रयोदशोऽध्यायः"
 यथाभिलषितं वरम्॥
 **बभूवान्तर्हिता** सद्यो  
 भक्त्या ताभ्याम् अभिष्टुता।  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Mārkaṇḍeya spoke:
+Having thus given them both the boon that each desired, the goddess vanished forthwith, while extolled by them both in faith.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -414,6 +557,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। २८)
 मार्कण्डेयजी कहते हैं—॥ २६॥ इस प्रकार उन दोनोंको मनोवांछित वरदान देकर तथा उनके द्वारा भक्तिपूर्वक अपनी स्तुति सुनकर देवी अम्बिका तत्काल अन्तर्धान हो गयीं। 
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -421,6 +565,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 सुरथः क्षत्रियर्षभः॥  
 सूर्याज्जन्म समासाद्य  
 **सावर्णिर्भविता मनुः**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter (vv. 21–22)</summary>
+
+Having thus gained the boon from the goddess, Suratha the noble kṣattriya shall obtain a new birth through the Sun, and shall be the Manu Sāvarṇi.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -434,6 +585,7 @@ title = "१३ त्रयोदशोऽध्यायः"
 (अ०१३। २९)  
 इस तरह देवीसे वरदान पाकर क्षत्रियोंमें श्रेष्ठ सुरथ सूर्यसे जन्म ले सावर्णि नामक मनु होंगे॥ २७—२९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -443,10 +595,13 @@ title = "१३ त्रयोदशोऽध्यायः"
 भक्त्या ताभ्याम् अभिष्टुता ॥ २८॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम् (भास्कररायः)</summary>
 
 इति दत्त्वा तयोर्देवी यथाभिलषितं वरम् ।
 बभूवान्तर्हिता सद्यो भक्त्या ताभ्यामभिष्टुता ॥ २८॥
+</details>
 </details>
 
 
@@ -458,16 +613,21 @@ title = "१३ त्रयोदशोऽध्यायः"
 सावर्णिर्भविता मनुः ॥ २९॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम् (भास्कररायः)</summary>
 
 एवं देव्या वरं लब्ध्वा सुरथः क्षत्रियर्षभः ।
 सूर्याज्जन्म समासाद्य सावर्णिर्भविता मनुः ॥ २९॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्लीं ॐ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -488,4 +648,5 @@ title = "१३ त्रयोदशोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘सुरथ और वैश्यको वरदान’ नामक तेरहवाँ अध्याय पूरा हुआ॥ १३॥
+</details>
 </details>

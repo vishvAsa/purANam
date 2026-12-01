@@ -2,6 +2,12 @@
 title = "०६ षष्ठोऽध्यायः"
 
 +++
+
+<details><summary>Pargiter - विषयः</summary>
+
+The slaying of Śumbha and Niśumbha’s general Dhūmralocana. Śumbha despatched his general Dhūmralocana and an army to capture the goddess and she destroyed them.—He then despatched Caṇḍa and Muṇḍa with another army.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/06-dhUmralochanavadhaH.mp3"></div>
 
 ## ध्यानम्
@@ -17,6 +23,8 @@ title = "०६ षष्ठोऽध्यायः"
 सर्वज्ञेश्वर-भैरवाङ्क-निलयां पद्मावतीं चिन्तये॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ॐ नागाधीश्वरविष्टरां फणिफणोत्तंसोरुरत्नावलीभा-  
@@ -29,11 +37,15 @@ title = "०६ षष्ठोऽध्यायः"
 
 मैं सर्वज्ञेश्वर भैरवके अंकमें निवास करनेवाली परमोत्कृष्ट पद्मावतीदेवीका चिन्तन करता हूँ। वे नागराजके आसनपर बैठी हैं, नागोंके फणोंमें सुशोभित होनेवाली मणियोंकी विशाल मालासे उनकी देहलता उद्भासित हो रही है। सूर्यके समान उनका तेज है, तीन नेत्र उनकी शोभा बढ़ा रहे हैं। वे हाथोंमें माला, कुम्भ, कपाल और कमल लिये हुए हैं तथा उनके मस्तकमें अर्धचन्द्रका मुकुट सुशोभित है।
 </details>
+</details>
 
 ## धूम्र-लोचन-प्रेषणम्
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’ ऋषिरुवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -42,6 +54,14 @@ title = "०६ षष्ठोऽध्यायः"
 स दूतोऽमर्ष-पूरितः।  
 **समाचष्ट समागम्य**  
 दैत्यराजाय विस्तरात्॥२॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+The messenger, on hearing this speech from the goddess, was filled with indignation, and approaching related it fully to the Daitya king.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -55,6 +75,7 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। २)  
 ऋषि कहते हैं—॥ १॥ देवीका यह कथन सुनकर दूतको बड़ा अमर्ष हुआ और उसने दैत्यराजके पास जाकर सब समाचार विस्तारपूर्वक कह सुनाया॥ २॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -62,6 +83,15 @@ title = "०६ षष्ठोऽध्यायः"
 आकर्ण्यासुर-राट् ततः।  
 **सक्रोधः प्राह** दैत्यानाम्  
 अधिपं धूम्रलोचनम्॥३॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The Asura monarch then, after hearing that report from his messenger, was wroth and commanded Dhūmralocana, a chieftain of the Daityas;—
+
+“Ho!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -75,6 +105,7 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। ३)  
 दूतके उस वचनको सुनकर दैत्यराज कुपित हो उठा और दैत्यसेनापति धूम्रलोचनसे बोला—॥ ३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -82,6 +113,13 @@ title = "०६ षष्ठोऽध्यायः"
 स्वसैन्य-परिवारतिः।  
 **ताम् आनय बलाद्** दुष्टां  
 केशाकर्षण-विह्वलाम्॥४॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Dhūmralocana, haste thee together with thy army; fetch by force that shrew, who will be unnerved when dragged along by her hair.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -95,6 +133,7 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। ४)  
 ‘धूम्रलोचन! तुम शीघ्र अपनी सेना साथ लेकर जाओ और उस दुष्टाके केश पकड़कर घसीटते हुए उसे बलपूर्वक यहाँ ले आओ॥ ४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -102,6 +141,13 @@ title = "०६ षष्ठोऽध्यायः"
 यदि वोत्तिष्ठते ऽपरः।  
 स **हन्तव्यो** ऽमरो वापि  
 यक्षो गन्धर्व एव वा॥५॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Or if any man besides stands up to offer her deliverance, let him be slain, be he an Immortal, a Yakṣa or a Gandharva forsooth.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -120,6 +166,7 @@ title = "०६ षष्ठोऽध्यायः"
 
 ऋषिरुवाच॥ ६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -127,6 +174,14 @@ title = "०६ षष्ठोऽध्यायः"
 स दैत्यो धूम्रलोचनः।  
 वृतः षष्ट्या सहस्राणाम्  
 असुराणां **द्रुतं ययौ**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+Thereupon at his command the Daitya Dhūmralocana went' forthwith quickly, accompanied by sixty thousand Asuras.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -140,11 +195,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। ७)  
 ऋषि कहते हैं—॥ ६॥ शुम्भके इस प्रकार आज्ञा देनेपर वह धूम्रलोचन दैत्य साठ हजार असुरोंकी सेनाको साथ लेकर वहाँसे तुरंत चल दिया॥ ७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स दृष्ट्वा तां ततो देवीं तुहिनाचलसंस्थिताम्।  
 जगादोच्चैः प्रयाहीति मूलं शुम्भनिशुम्भयोः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+On seeing the goddess stationed on the snowy mountain, he cried aloud to her there—“Come forward to the presence of Śumbha and Niśumbha; if thou wilt not, lady, approach my lord with affection now, I will here take thee by force, who wilt be unnerved since thou shalt be dragged along by thy hair!”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -157,11 +220,20 @@ title = "०६ षष्ठोऽध्यायः"
 
 (अ०६। ८)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेत्प्रीत्याद्य भवती मद्भर्तारमुपैष्यति।  
 ततो बलान्नयाम्येष केशाकर्षणविह्वलाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The goddess spoke:
+Sent by the king of the Daityas, mighty thyself, and accompanied by an army, thou dost thus take me by force—then what can I do unto thee?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -180,12 +252,15 @@ title = "०६ षष्ठोऽध्यायः"
 
 देव्युवाच॥ १०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैत्येश्वरेण प्रहितो बलवान् बलसंवृतः।  
 बलान्नयसि मामेवं ततः किं ते करोम्यहम्॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -198,17 +273,29 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। ११)  
 देवी बोलीं—॥ १०॥ तुम्हें दैत्योंके राजाने भेजा है, तुम स्वयं भी बलवान् हो और तुम्हारे साथ विशाल सेना भी है; ऐसी दशामें यदि मुझे बलपूर्वक ले चलोगे तो मैं तुम्हारा क्या कर सकती हूँ?॥ ११॥
 </details>
+</details>
 
 ## आक्रमः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ऋषिरुवाच॥ १२॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः सोऽभ्यधावत्तामसुरो धूम्रलोचनः।  
 हुंकारेणैव तं भस्म सा चकाराम्बिका ततः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:
+At this reply the Asura Dhūmralocana rushed towards her.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -228,11 +315,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १३)  
 ऋषि कहते हैं—॥ १२॥ देवीके यों कहनेपर असुर धूम्रलोचन उनकी ओर दौड़ा, तब अम्बिकाने ‘हुं’ शब्दके उच्चारणमात्रसे उसे भस्म कर दिया॥ १३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ क्रुद्धं महासैन्यमसुराणां तथाम्बिका।  
 ववर्ष सायकैस्तीक्ष्णैस्तथा शक्तिपरश्वधैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Then Ambikā with a mere roar reduced him to ashes.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -246,11 +341,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १४)  
 फिर तो क्रोधमें भरी हुई दैत्योंकी विशाल सेना और अम्बिकाने एक-दूसरेपर तीखे सायकों, शक्तियों तथा फरसोंकी वर्षा आरम्भ की॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो धुतसटः कोपात्कृत्वा नादं सुभैरवम्।  
 पपातासुरसेनायां सिंहो देव्याः स्ववाहनः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And the great army of Asuras enraged poured on Ambikā a shower both of sharp arrows and of javelins and axes.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -264,6 +367,7 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १५)  
 इतनेमें ही देवीका वाहन सिंह क्रोधमें भरकर भयंकर गर्जना करके गर्दनके बालोंको हिलाता हुआ असुरोंकी सेनामें कूद पड़ा॥ १५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -271,6 +375,17 @@ title = "०६ षष्ठोऽध्यायः"
 दैत्यान् आस्येन चापरान्।  
 आक्रम्य चाधरेणान्यान्  
 स जघान महासुरान्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The lion that carried[^parg_86_n1] the goddess, shaking his mane in anger and uttering a most terrific roar, fell on the army of Asuras; he slaughtered some Asuras with a blow from his forepaw, and others with his mouth, and others, very great Asuras, by striking them with his hind foot.[^parg_86_n2]
+
+[^parg_86_n1]: Tu vāhanāḥ in the Bombay edition is better than sva-vāhanaḥ.
+
+[^parg_86_n2]: Caraṇena of the Bombay edition is better than cādhareṇa.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -290,11 +405,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १६)  
 उसने कुछ दैत्योंको पंजोंकी मारसे, कितनोंको अपने जबड़ोंसे और कितने ही महादैत्योंको पटककर ओठकी दाढ़ोंसे घायल करके मार डाला॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केषांचित्पाटयामास नखैः कोष्ठानि केसरी।  
 तथा तलप्रहारेण शिरांसि कृतवान् पृथक्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The lion with his claws tore out the entrails of some, and struck their heads off with a cuff-like blow.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -308,11 +431,21 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १७)  
 उस सिंहने अपने नखोंसे कितनोंके पेट फाड़ डाले और थप्पड़ मारकर कितनोंके सिर धड़से अलग कर दिये॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विच्छिन्नबाहुशिरसः कृतास्तेन तथापरे।  
 पपौ च रुधिरं कोष्ठादन्येषां धुतकेसरः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And be severed arms and heads from others, and shaking his mane drank the blood that flowed from the entrails[^parg_86_n3] of others.
+
+[^parg_86_n3]: For kauṣṭhād read koṣṭhād.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -326,11 +459,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १८)  
 कितनोंकी भुजाएँ और मस्तक काट डाले तथा अपनी गर्दनके बाल हिलाते हुए उसने दूसरे दैत्योंके पेट फाड़कर उनका रक्त चूस लिया॥ १८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षणेन तद्‍बलं सर्वं क्षयं नीतं महात्मना।  
 तेन केसरिणा देव्या वाहनेनातिकोपिना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+In a moment all that army was brought to destruction by the high-spirited lion, who bore the goddess and who was enraged exceedingly.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -344,12 +485,20 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। १९)  
 अत्यन्त क्रोधमें भरे हुए देवीके वाहन उस महाबली सिंहने क्षणभरमें ही असुरोंकी सारी सेनाका संहार कर डाला॥ १९॥
 </details>
+</details>
 
 ## चण्डमुण्डप्रेषणम्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा तमसुरं देव्या निहतं धूम्रलोचनम्।  
 बलं च क्षयितं कृत्स्नं देवीकेसरिणा ततः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When he heard that that Asura Dhūmralocana was slain by the goddess, and all his army besides was destroyed by the goddess’ lion, Śumbha, the lord of the Daityas, fell into a rage and his lip quivered greatly, and he commanded the two mighty Asuras Caṇḍa and Muṇḍa,—“Ho, Caṇḍa!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -362,12 +511,15 @@ title = "०६ षष्ठोऽध्यायः"
 
 (अ०६। २०)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चुकोप दैत्याधिपतिः शुम्भः प्रस्फुरिताधरः।  
 आज्ञापयामास च तौ चण्डमुण्डौ महासुरौ॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -380,12 +532,15 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६। २१)  
 शुम्भने जब सुना कि देवीने धूम्रलोचन असुरको मार डाला तथा उसके सिंहने सारी सेनाका सफाया कर डाला, तब उस दैत्यराजको बड़ा क्रोध हुआ। उसका ओठ काँपने लगा। उसने चण्ड और मुण्ड नामक दो महादैत्योंको आज्ञा दी—॥ २०-२१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हे चण्ड हे मुण्ड बलैर्बहुभिः परिवारितौ।  
 तत्र गच्छत गत्वा च सा समानीयतां लघु॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -397,11 +552,19 @@ title = "०६ षष्ठोऽध्यायः"
 
 (अ०६। २२)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केशेष्वाकृष्य बद्‍ध्वा वा यदि वः संशयो युधि।  
 तदाशेषायुधैः सर्वैरसुरैर्विनिहन्यताम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Ho, Muṇḍa! take with you a multitude of troops and go there; and going there bring her here speedily, dragging her by her hair or binding her; if ye have a doubt of that, then let her be slain outright in fight by all the Asuras brandishing all their weapons.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -415,11 +578,19 @@ title = "०६ षष्ठोऽध्यायः"
 (अ०६।२३)  
 ‘हे चण्ड! और हे मुण्ड! तुमलोग बहुत बड़ी सेना लेकर वहाँ जाओ, उस देवीके झोंटे पकड़कर अथवा उसे बाँधकर शीघ्र यहाँ ले आओ। यदि इस प्रकार उसको लानेमें संदेह हो तो युद्धमें सब प्रकारके अस्त्र-शस्त्रों तथा समस्त आसुरी सेनाका प्रयोग करके उसकी हत्या कर डालना॥ २२-२३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यां हतायां दुष्टायां सिंहे च विनिपातिते।  
 शीघ्रमागम्यतां बद्‍ध्वा गृहीत्वा तामथाम्बिकाम्॥ ॐ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When that shrew is slain and her lion striken down, seize her, Ambikā, bind her and bring her quickly!”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -445,4 +616,5 @@ title = "०६ षष्ठोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘धूम्रलोचन-वध’ नामक छठा अध्याय पूरा हुआ॥ ६॥
+</details>
 </details>

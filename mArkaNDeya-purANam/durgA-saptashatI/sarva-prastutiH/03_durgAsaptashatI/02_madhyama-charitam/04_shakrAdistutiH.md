@@ -3,6 +3,11 @@ title = "०४ चतुर्थोऽध्यायः"
 
 +++
 
+<details><summary>Pargiter - विषयः</summary>
+
+The gods poured forth their praises to G'aṇḍikā on her victory—And she gave them the boon that she would always befriend them, if they recalled her to mind in calamities.
+</details>
+
 <div class="audioEmbed"  caption="" src="https://archive.org/download/durgA-saptashatI/04-shakrAdistutiH.mp3"></div>
 
 
@@ -16,6 +21,8 @@ title = "०४ चतुर्थोऽध्यायः"
 ध्यायेद् दुर्गां जयाख्यां त्रिदशपरिवृतां सेवितां सिद्धिकामैः॥
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 ॐ कालाभ्राभां कटाक्षैररिकुलभयदां मौलिबद्धेन्दुरेखां  
@@ -28,12 +35,16 @@ title = "०४ चतुर्थोऽध्यायः"
 
 सिद्धिकी इच्छा रखनेवाले पुरुष जिनकी सेवा करते हैं तथा देवता जिन्हें सब ओरसे घेरे रहते हैं, उन ‘जया’ नामवाली दुर्गादेवीका ध्यान करे। उनके श्रीअंगोंकी आभा काले मेघके समान श्याम है। वे अपने कटाक्षोंसे शत्रुसमूहको भय प्रदान करती हैं। उनके मस्तकपर आबद्ध चन्द्रमाकी रेखा शोभा पाती है। वे अपने हाथोंमें शंख, चक्र, कृपाण और त्रिशूल धारण करती हैं। उनके तीन नेत्र हैं। वे सिंहके कंधेपर चढ़ी हुई हैं और अपने तेजसे तीनों लोकोंको परिपूर्ण कर रही हैं।
 </details>
+</details>
 
 ## स्तुतिः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ‘ॐ’  
 ऋषिरुवाच॥ १॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -42,6 +53,18 @@ title = "०४ चतुर्थोऽध्यायः"
 तस्मिन्दुरात्मनि सुरारिबले च देव्या।  
 तां तुष्टुवुः प्रणतिनम्रशिरोधरांसा  
 वाग्भिः प्रहर्षपुलकोद्गमचारुदेहाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The ṛṣi spoke:[^parg_84_n1]:
+When that most valiant evil-souled army of the gods’ foes was vanquished by the goddess, Śakra and the hosts of other gods poured forth their praises to her with their voices, reverently bending down their necks[^parg_84_n2] and shoulder’s, while their bodies looked handsome because their hair stood erect with exultation.
+
+[^parg_84_n1]: The Bombay edition inserts a preliminary verse here—
+
+[^parg_84_n2]: For -śiro-’dharāṃsā read -śirodharāṃsā as in the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -57,6 +80,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २)  
 ऋषि कहते हैं—॥ १॥ अत्यन्त पराक्रमी दुरात्मा महिषासुर तथा उसकी दैत्य-सेनाके देवीके हाथसे मारे जानेपर इन्द्र आदि देवता प्रणामके लिये गर्दन तथा कंधे झुकाकर उन भगवती दुर्गाका उत्तम वचनोंद्वारा स्तवन करने लगे। उस समय उनके सुन्दर अंगोंमें अत्यन्त हर्षके कारण रोमांच हो आया था॥ २॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -64,6 +88,18 @@ title = "०४ चतुर्थोऽध्यायः"
 निश्शेषदेवगणशक्तिसमूहमूर्त्या।  
 तामम्बिकामखिलदेवमहर्षिपूज्यां  
 भक्त्या नताः स्म विदधातु शुभानि सा नः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+The goddess, who stretched out this world by her power,
+Whose body comprises the entire powers of all the hosts of gods,
+Her, Ambikā, worthy of worship by all gods and great ṛṣis,
+We bow before[^parg_84_n3] in faith; may she ordain blessings for us!
+
+[^parg_84_n3]: Natāḥ sma; so again in verse 4. This seems a peculiar use of the particle sma. Similarly pra-ṇatāḥ sma in canto lxxxv, verse 7.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -79,6 +115,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ३)  
 देवता बोले—‘सम्पूर्ण देवताओंकी शक्तिका समुदाय ही जिनका स्वरूप है तथा जिन देवीने अपनी शक्तिसे सम्पूर्ण जगत् को व्याप्त कर रखा है, समस्त देवताओं और महर्षियोंकी पूजनीया उन जगदम्बाको हम भक्ति-पूर्वक नमस्कार करते हैं। वे हमलोगोंका कल्याण करें॥ ३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -86,6 +123,16 @@ title = "०४ चतुर्थोऽध्यायः"
 ब्रह्मा हरश्च न हि वक्तुमलं बलं च।  
 सा चण्डिकाखिलजगत्परिपालनाय  
 नाशाय चाशुभभयस्य मतिं करोतु॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+May she, whose peerless majesty and power Ananta
+Adorable, Brahmā and Hara cannot in sooth declare,
+May she, Caṇḍikā, to protect the entire world
+And to destroy the fear of evil turn her mind!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -101,6 +148,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ४)  
 जिनके अनुपम प्रभाव और बलका वर्णन करनेमें भगवान् शेषनाग, ब्रह्माजी तथा महादेवजी भी समर्थ नहीं हैं, वे भगवती चण्डिका सम्पूर्ण जगत् का पालन एवं अशुभ भयका नाश करनेका विचार करें॥ ४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -108,6 +156,18 @@ title = "०४ चतुर्थोऽध्यायः"
 पापात्मनां कृतधियां हृदयेषु बुद्धिः।  
 श्रद्धा सतां कुलजनप्रभवस्य लज्जा  
 तां त्वां नताः स्म परिपालय देवि विश्वम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Her, who is Good-Fortune herself in the dwellings of men of good deeds, Ill-Fortune
+In those of men of sinful souls; who is Intelligence in the hearts of the prudent,
+Who is Faith in those of the good, and Modesty in that of the high-born man;[^parg_84_n4]
+Her, even thee, we bow before; protect the universe, O goddess!
+
+[^parg_84_n4]: For kula-jana-prahhasya read kula-jana-prabhavasya, with the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,6 +183,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ५)  
 जो पुण्यात्माओंके घरोंमें स्वयं ही लक्ष्मीरूपसे, पापियोंके यहाँ दरिद्रतारूपसे, शुद्ध अन्तःकरणवाले पुरुषोंके हृदयमें बुद्धिरूपसे, सत्पुरुषोंमें श्रद्धारूपसे तथा कुलीन मनुष्यमें लज्जारूपसे निवास करती हैं, उन आप भगवती दुर्गाको हम नमस्कार करते हैं। देवि! आप सम्पूर्ण विश्वका पालन कीजिये॥ ५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -130,6 +191,18 @@ title = "०४ चतुर्थोऽध्यायः"
 किं चातिवीर्यमसुरक्षयकारि भूरि।  
 किं चाहवेषु चरितानि तवाद्भुतानि  
 सर्वेषु देव्यसुरदेवगणादिकेषु॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Can we describe[^parg_84_n5] this thy thought-transcending form? Or thy abundant surpassing valour that destroyed the Asuras? Or thy surpassing[^parg_84_n6] feats which were displayed in battles
+Among all the hosts of Asuras, gods and others, O goddess?
+
+[^parg_84_n5]: Kim varṇayāma.
+
+[^parg_84_n6]: For tavāti yāni the Bombay edition reads tavādbhutāni, which is equivalent.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -153,6 +226,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४।६)  
 देवि! आपके इस अचिन्त्य रूपका, असुरोंका नाश करनेवाले भारी पराक्रमका तथा समस्त देवताओं और दैत्योंके समक्ष युद्धमें प्रकट किये हुए आपके अद्भुत चरित्रोंका हम किस प्रकार वर्णन करें॥ ६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -160,6 +234,16 @@ title = "०४ चतुर्थोऽध्यायः"
 र्न ज्ञायसे हरिहरादिभिरप्यपारा।  
 सर्वाश्रयाखिलमिदं जगदंशभूत-  
 मव्याकृता हि परमा प्रकृतिस्त्वमाद्या॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thou art the cause of all the worlds! Though characterized by the three qualities, by faults[^parg_84_n7]
+Thou art not known!
+
+[^parg_84_n7]: For doṣair the Bombay edition reads devair, which is inferior.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -175,6 +259,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ७)  
 आप सम्पूर्ण जगत् की उत्पत्तिमें कारण हैं। आपमें सत्त्वगुण, रजोगुण और तमोगुण—ये तीनों गुण मौजूद हैं; तो भी दोषोंके साथ आपका संसर्ग नहीं जान पड़ता। भगवान् विष्णु और महादेवजी आदि देवता भी आपका पार नहीं पाते। आप ही सबका आश्रय हैं। यह समस्त जगत्  आपका अंशभूत है; क्योंकि आप सबकी आदिभूत अव्याकृता परा प्रकृति हैं॥ ७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -182,6 +267,21 @@ title = "०४ चतुर्थोऽध्यायः"
 तृप्तिं प्रयाति सकलेषु मखेषु देवि।  
 स्वाहासि वै पितृगणस्य च तृप्तिहेतु-  
 रुच्चार्यसे त्वमत एव जनैः स्वधा च॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Even by Hari, Hara and the other gods thou art incomprehensible! Thou art the resort of all; thou art this entire world which is composed of parts! Thou verily art sublime original Nature[^parg_84_n8] untransformed! Thou, whose complete divinity by means of utterance
+Finds satisfaction in all sacrifices, O goddess,[^parg_84_n9]
+Art verily Svāhā, and givest satisfaction to the Pitṛ-hosts!
+
+[^parg_84_n8]: Prakṛti.
+
+[^parg_84_n9]: The Bombay edition reads plurals.
+
+Hence thou art in truth declared by men to be Svadhā also.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -197,6 +297,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ८)  
 देवि! सम्पूर्ण यज्ञोंमें जिसके उच्चारणसे सब देवता तृप्ति लाभ करते हैं, वह स्वाहा आप ही हैं। इसके अतिरिक्त आप पितरोंकी भी तृप्तिका कारण हैं, अतएव सब लोग आपको स्वधा भी कहते हैं॥ ८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -205,6 +306,8 @@ title = "०४ चतुर्थोऽध्यायः"
 मोक्षार्थिभिर्मुनिभिरस्तसमस्तदोषै-  
 र्विद्यासि सा भगवती परमा हि देवि॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -219,6 +322,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ९)  
 देवि! जो मोक्षकी प्राप्तिका साधन है, अचिन्त्य महाव्रतस्वरूपा है, समस्त दोषोंसे रहित, जितेन्द्रिय, तत्त्वको ही सार वस्तु माननेवाले तथा मोक्षकी अभिलाषा रखनेवाले मुनिजन जिसका अभ्यास करते हैं, वह भगवती परा विद्या आप ही हैं॥ ९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -226,6 +330,19 @@ title = "०४ चतुर्थोऽध्यायः"
 उद्गीथ-रम्य-पद-पाठवतां च साम्नाम्।  
 देवी त्रयी भगवती भव-भावनाय  
 वार्ता च सर्वजगतां परमार्ति-हन्त्री॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thou art she, who effects final emancipation, and performs great thought-transcending penances! Thou studiest[^parg_84_n10] with thy organs, which are the essence of strength,[^parg_84_n11] well-restrained! With munis, who seek final emancipation and who have shed all their faults,
+Thou art The Knowledge, adorable, sublime in sooth, O goddess! Sound is thy soul! thou art the repository of the most spotless ṛc and yajus hymns,
+And of the sāmans, which have the charming-worded texts of the Ud-gītha!
+
+[^parg_84_n10]: Abhy-asyase; ātmane-pada, which seems rare.
+
+[^parg_84_n11]: Sattva-sāraiḥ of the Bombay edition is preferable to tattva-sāraiḥ.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -249,6 +366,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १०)  
 आप शब्दस्वरूपा हैं, अत्यन्त निर्मल ऋग्वेद, यजुर्वेद तथा उद्गीथके मनोहर पदोंके पाठसे युक्त सामवेदका भी आधार आप ही हैं। आप देवी, त्रयी (तीनों वेद) और भगवती (छहों ऐश्वर्योंसे युक्त) हैं। इस विश्वकी उत्पत्ति एवं पालनके लिये आप ही वार्ता (खेती एवं आजीविका)-के रूपमें प्रकट हुई हैं। आप सम्पूर्ण जगत् की घोर पीड़ाका नाश करनेवाली हैं॥ १०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -256,6 +374,18 @@ title = "०४ चतुर्थोऽध्यायः"
 दुर्गासि दुर्गभवसागरनौरसङ्गा।  
 श्रीः कैटभारिहृदयैककृताधिवासा  
 गौरी त्वमेव शशिमौलिकृतप्रतिष्ठा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thou as goddess art the triple Veda, the adorable, and for the existence and production
+Of all the worlds art active; thou art the supreme destroyer of their pains![^parg_84_n12] Thou art Mental Vigour,[^parg_84_n13] O goddess! thou hast comprehended the essence of all the Scriptures! Thou art Durgā; the boat to cross the difficult ocean of existence; devoid of attachments!
+
+[^parg_84_n12]: This half verse admits of more than one translation. I have adopted from the commentary what seems the most natural meaning. Vārttā seems obscure; the commentary explains it as vṛttānta-rūpā, “having the form of events” or “having the form of history;” or as kṛṣi-go-rakṣādi-vṛttir, “following the occupations of cultivation, cattle-rearing and such like.”
+
+[^parg_84_n13]: Medhā.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -272,6 +402,7 @@ title = "०४ चतुर्थोऽध्यायः"
 देवि! जिससे समस्त शास्त्रोंके सारका ज्ञान होता है, वह मेधाशक्ति आप ही हैं। दुर्गम भवसागरसे पार उतारनेवाली नौकारूप दुर्गादेवी भी आप ही हैं।  
 आपकी कहीं भी आसक्ति नहीं है। कैटभके शत्रु भगवान् विष्णुके वक्षःस्थलमें एकमात्र निवास करनेवाली भगवती लक्ष्मी तथा भगवान् चन्द्रशेखरद्वारा सम्मानित गौरीदेवी भी आप ही हैं॥ ११॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -279,6 +410,13 @@ title = "०४ चतुर्थोऽध्यायः"
 बिम्बानुकारि कनकोत्तमकान्तिकान्तम्।  
 अत्यद्भुतं प्रहृतमात्तरुषा तथापि  
 वक्त्रं विलोक्य सहसा महिषासुरेण॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thou art Śrī, who has planted her dominion alone in the heart of Kaiṭabha’s foe!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -294,6 +432,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १२)  
 आपका मुख मन्द मुसकानसे सुशोभित, निर्मल, पूर्ण चन्द्रमाके बिम्बका अनुकरण करनेवाला और उत्तम सुवर्णकी मनोहर कान्तिसे कमनीय है; तो भी उसे देखकर महिषासुरको क्रोध हुआ और सहसा उसने उसपर प्रहार कर दिया, यह बड़े आश्चर्यकी बात है॥ १२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -301,6 +440,13 @@ title = "०४ चतुर्थोऽध्यायः"
 मुद्यच्छशाङ्कसदृशच्छवि यन्न सद्यः।  
 प्राणान्मुमोच महिषस्तदतीव चित्रं  
 कैर्जीव्यते हि कुपितान्तकदर्शनेन॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thou indeed art Gaurī, who has fixed her dweling in the moon-crested god!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -316,6 +462,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १३)  
 देवि! वही मुख जब क्रोधसे युक्त होनेपर उदयकालके चन्द्रमाकी भाँति लाल और तनी हुई भौंहोंके कारण विकराल हो उठा, तब उसे देखकर जो महिषासुरके प्राण तुरंत नहीं निकल गये, यह उससे भी बढ़कर आश्चर्यकी बात है; क्योंकि क्रोधमें भरे हुए यमराजको देखकर भला, कौन जीवित रह सकता है?॥ १३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -323,6 +470,15 @@ title = "०४ चतुर्थोऽध्यायः"
 सद्यो विनाशयसि कोपवती कुलानि।  
 विज्ञातमेतदधुनैव यदस्तमेत-  
 न्नीतं बलं सुविपुलं महिषासुरस्य॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Slightly-smiling, spotless, resembling the full moon’s
+Orb, beautiful as the choicest gold, and lovely was thy face! Yet’t was very marvellous that, being swayed by anger,
+The Asura Mahiṣa suddenly smote thy face when he saw it.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -338,6 +494,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४।१४)  
 देवि! आप प्रसन्न हों। परमात्मस्वरूपा आपके प्रसन्न होनेपर जगत् का अभ्युदय होता है और क्रोधमें भर जानेपर आप तत्काल ही कितने कुलोंका सर्वनाश कर डालती हैं, यह बात अभी अनुभवमें आयी है; क्योंकि महिषासुरकी यह विशाल सेना क्षणभरमें आपके कोपसे नष्ट हो गयी है॥ १४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -345,6 +502,15 @@ title = "०४ चतुर्थोऽध्यायः"
 तेषां यशांसि, न च सीदति धर्मवर्गः।  
 धन्यास् त एव निभृतात्म-ज-भृत्य-दारा  
 येषां सदाभ्युदय-दा भवती प्रसन्ना॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+But after seeing thy wrathful face, O goddess, terrible with its frowns,
+And sheeny in hue like the rising moon, that Mahiṣa
+Did not forthwith yield up his life,’t was passing wonderful!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -368,6 +534,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १५)  
 सदा अभ्युदय प्रदान करनेवाली आप जिनपर प्रसन्न रहती हैं, वे ही देशमें सम्मानित हैं, उन्हींको धन और यशकी प्राप्ति होती है, उन्हींका धर्म कभी शिथिल नहीं होता तथा वे ही अपने हृष्ट-पुष्ट स्त्री, पुत्र और भृत्योंके साथ धन्य माने जाते हैं॥ १५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -375,6 +542,13 @@ title = "०४ चतुर्थोऽध्यायः"
 ण्यत्यादृतः प्रतिदिनं सुकृती करोति।  
 स्वर्गं प्रयाति च ततो भवतीप्रसादा-  
 ल्लोकत्रयेऽपि फलदा ननु देवि तेन॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+For who can live after beholding the King of Death enraged?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -390,6 +564,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १६)  
 देवि! आपकी ही कृपासे पुण्यात्मा पुरुष प्रतिदिन अत्यन्त श्रद्धापूर्वक सदा सब प्रकारके धर्मानुकूल कर्म करता है और उसके प्रभावसे स्वर्गलोकमें जाता है; इसलिये आप तीनों लोकोंमें निश्चय ही मनोवांछित फल देनेवाली हैं॥ १६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -397,6 +572,13 @@ title = "०४ चतुर्थोऽध्यायः"
 स्वस्थैः स्मृता मतिमतीव शुभां ददासि।  
 दारिद्र्यदुःखभयहारिणि का त्वदन्या  
 सर्वोपकारकरणाय सदाऽऽर्द्रचित्ता॥+++(5)+++
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Be gracious, O goddess, as supreme lady, to life!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -412,6 +594,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १७)  
 माँ दुर्गे! आप स्मरण करनेपर सब प्राणियोंका भय हर लेती हैं और स्वस्थ पुरुषोंद्वारा चिन्तन करनेपर उन्हें परम कल्याणमयी बुद्धि प्रदान करती हैं। दुःख, दरिद्रता और भय हरनेवाली देवि! आपके सिवा दूसरी कौन है, जिसका चित्त सबका उपकार करनेके लिये सदा ही दयार्द्र रहता हो॥ १७॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -419,6 +602,13 @@ title = "०४ चतुर्थोऽध्यायः"
 कुर्वन्तु नाम नरकाय चिराय पापम्।  
 संग्राममृत्युमधिगम्य दिवं प्रयान्तु  
 मत्वेति नूनमहितान् विनिहंसि देवि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+When enraged thou dost forthwith destroy whole families!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -434,6 +624,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १८)  
 देवि! इन राक्षसोंके मारनेसे संसारको सुख मिले तथा ये राक्षस चिरकालतक नरकमें रहनेके लिये भले ही पाप करते रहे हों, इस समय संग्राममें मृत्युको प्राप्त होकर स्वर्गलोकमें जायँ—निश्चय ही यही सोचकर आप शत्रुओंका वध करती हैं॥ १८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -441,6 +632,21 @@ title = "०४ चतुर्थोऽध्यायः"
 सर्वासुरान् - अरिषु यत् प्रहिणोषि शस्त्रम्।  
 लोकान् प्रयान्तु रिपवो ऽपि हि शस्त्र-पूता  
 इत्थं मतिर् भवति तेष्व् अपि तेऽति-साध्वी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Known at this very moment is this, that here is brought to its end
+The Asura Mahiṣa’s most extensive might! Esteemed are they among the nations, theirs are riches,
+Theirs are glories, and their sum of righteousness[^parg_84_n14] perishes not,
+Happy are they indeed, and they possess devoted children, servants and wives,
+On whom thou, well-pleased, dost always bestow prosperity, O lady! All righteous actions ever indeed, O goddess,
+With utmost respect the man of good deeds daily performs,
+And gains heaven thereafter by thy favour, O lady.
+
+[^parg_84_n14]: Or bandhu-vargah, “whole body of kinsfolk,” according to the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -464,6 +670,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। १९)  
 आप शत्रुओंपर शस्त्रोंका प्रहार क्यों करती हैं? समस्त असुरोंको दृष्टिपातमात्रसे ही भस्म क्यों नहीं कर देतीं? इसमें एक रहस्य है। ये शत्रु भी हमारे शस्त्रोंसे पवित्र होकर उत्तम लोकोंमें जायँ—इस प्रकार उनके प्रति भी आपका विचार अत्यन्त उत्तम रहता है॥ १९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -471,6 +678,15 @@ title = "०४ चतुर्थोऽध्यायः"
 शूलाग्रकान्तिनिवहेन दृशोऽसुराणाम्।  
 यन्नागता विलयमंशुमदिन्दुखण्ड-  
 योग्याननं तव विलोकयतां तदेतत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Dost thou not by him[^parg_84_n15] bestow rewards even on the three worlds, O goddess? Thou, O Durgā, when called to mind, dost remove terror from every creature! Thou, when called to mind by those in health, dost bestow a mind extremely bright!
+
+[^parg_84_n15]: Tena, or “therefore.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -486,6 +702,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २०)  
 खड्गके तेजःपुंजकी भयंकर दीप्तिसे तथा आपके त्रिशूलके अग्रभागकी घनीभूत प्रभासे चौंधियाकर जो असुरोंकी आँखें फूट नहीं गयीं, उसमें कारण यही था कि वे मनोहर रश्मियोंसे युक्त चन्द्रमाके समान आनन्द प्रदान करनेवाले आपके इस सुन्दर मुखका दर्शन करते थे॥ २०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -493,6 +710,14 @@ title = "०४ चतुर्थोऽध्यायः"
 रूपं तथैतदविचिन्त्यमतुल्यमन्यैः।  
 वीर्यं च हन्तृ हृतदेवपराक्रमाणां  
 वैरिष्वपि प्रकटितैव दया त्वयेत्थम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+What goddess but thou, O dispeller of poverty, pain and fear,
+Has ever benevolent thoughts in order to work benefits to all ?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -508,6 +733,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २१)  
 देवि! आपका शील दुराचारियोंके बुरे बर्तावको दूर करनेवाला है। साथ ही यह रूप ऐसा है, जो कभी चिन्तनमें भी नहीं आ सकता और जिसकी कभी दूसरोंसे तुलना भी नहीं हो सकती; तथा आपका बल और पराक्रम तो उन दैत्योंका भी नाश करनेवाला है, जो कभी देवताओंके पराक्रमको भी नष्ट कर चुके थे। इस प्रकार आपने शत्रुओंपर भी अपनी दया ही प्रकट की है॥ २१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -515,6 +741,18 @@ title = "०४ चतुर्थोऽध्यायः"
 रूपं च शत्रुभयकार्यतिहारि कुत्र।  
 चित्ते कृपा समरनिष्ठुरता च दृष्टा  
 त्वय्येव देवि वरदे भुवनत्रयेऽपि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+By these slain foes the world attains[^parg_84_n16] to happiness; thus let these
+Forsooth practise sin so as to descend to hell for long![^parg_84_n17]
+
+[^parg_84_n16]: Or upaitu, “may it attain,” according to the Bombay edition.
+
+[^parg_84_n17]: This appears to be one meaning given in the commentary; another, which seems to be preferred, is to read nāma narakāya as na āma-narakāya “let these not practice sin so as to descend to the Hell of Disease for long!”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -530,6 +768,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २२)  
 वरदायिनी देवि! आपके इस पराक्रमकी किसके साथ तुलना हो सकती है तथा शत्रुओंको भय देनेवाला एवं अत्यन्त मनोहर ऐसा रूप भी आपके सिवा और कहाँ है? हृदयमें कृपा और युद्धमें निष्ठुरता—ये दोनों बातें तीनों लोकोंके भीतर केवल आपमें ही देखी गयी हैं॥ २२॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -537,6 +776,18 @@ title = "०४ चतुर्थोऽध्यायः"
 त्रातं त्वया समरमूर्धनि तेऽपि हत्वा।  
 नीता दिवं रिपुगणा भयमप्यपास्त-  
 मस्माकमुन्मदसुरारिभवं नमस्ते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+‘Meeting death in battle let them proceed to heaven’—
+Thinking thus, thou dost assuredly destroy the enemies, O goddess! Having indeed seen them, why dost thou not, O lady, reduce to ashes
+All the Asuras, since thou directest thy weapons against the foes?
+
+‘Let even enemies, purified by dying in arms, attain in sooth to the bright worlds’—
+Such is thy most kindly intention towards even them.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -552,11 +803,24 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २३)  
 मातः! आपने शत्रुओंका नाश करके इस समस्त त्रिलोकीकी रक्षा की है। उन शत्रुओंको भी युद्धभूमिमें मारकर स्वर्गलोकमें पहुँचाया है तथा उन्मत्त दैत्योंसे प्राप्त होनेवाले हमलोगोंके भयको भी दूर कर दिया है, आपको हमारा नमस्कार है॥ २३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूलेन पाहि नो देवि पाहि खड्गेन चाम्बिके।  
 घण्टास्वनेन नः पाहि चापज्यानिःस्वनेन च॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And though, neither by the sharp flashes[^parg_84_n18] of abundant light from thy scymitar,
+Nor by the copious lustre of thy spear-point, the eyes of the Asuras
+Were destroyed; yet, as they gazed upon thy countenance
+Which bore a portion of the radiant moon, this very thing happened.
+
+[^parg_84_n18]: Visphuraṇa; not in the dictionary.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -570,11 +834,24 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २४)  
 देवि! आप शूलसे हमारी रक्षा करें। अम्बिके! आप खड्गसे भी हमारी रक्षा करें तथा घण्टाकी ध्वनि और धनुषकी टंकारसे भी हमलोगोंकी रक्षा करें॥ २४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राच्यां रक्ष प्रतीच्यां च चण्डिके रक्ष दक्षिणे।  
 भ्रामणेनात्मशूलस्य उत्तरस्यां तथेश्वरि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thy disposition, O goddess, subdues the conduct of men of evil conduct;
+And this thy form surpasses thought and rivalry by others;
+And thy valour vanquishes those who have robbed the gods of their prowess;
+Thou hast as it were[^parg_84_n19] manifested pity thus even on enemies!
+
+[^parg_84_n19]: Or prakatitaiva, “thou hast indeed manifested,” as in the Bombay edition.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -588,6 +865,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २५)  
 चण्डिके! पूर्व, पश्चिम और दक्षिण दिशामें आप हमारी रक्षा करें तथा ईश्वरि! अपने त्रिशूलको घुमाकर आप उत्तर दिशामें भी हमारी रक्षा करें॥ २५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -595,6 +873,13 @@ title = "०४ चतुर्थोऽध्यायः"
 त्रैलोक्ये विचरन्ति ते।  
 यानि चात्यर्थघोराणि  
 तै रक्षास्मांस् तथा भुवम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+To what may this thy prowess be compared?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -614,11 +899,19 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २६)  
 तीनों लोकोंमें आपके जो परम सुन्दर एवं अत्यन्त भयंकर रूप विचरते रहते हैं, उनके द्वारा भी आप हमारी तथा इस भूलोककी रक्षा करें॥ २६॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खड्गशूलगदादीनि यानि चास्त्राणि तेऽम्बिके।  
 करपल्लवसङ्गीनि तैरस्मान् रक्ष सर्वतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And whereto thy form most charming, which strikes fear among foes?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -632,11 +925,15 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। २७)  
 अम्बिके! आपके कर-पल्लवोंमें शोभा पानेवाले खड्ग, शूल और गदा आदि जो-जो अस्त्र हों, उन सबके द्वारा आप सब ओरसे हमलोगोंकी रक्षा करें॥ २७॥
 </details>
+</details>
 
 ## देवीप्रसादः
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 ऋषिरुवाच॥ २८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +942,14 @@ title = "०४ चतुर्थोऽध्यायः"
 कुसुमैर् नन्दनोद्भवैः।  
 अर्चिता जगतां धात्री  
 तथा गन्धानुलेपनैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Compassion in mind and relentlessness in battle are seen
+In thee, O goddess, who bestowest boons even on the three worlds!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -657,6 +962,7 @@ title = "०४ चतुर्थोऽध्यायः"
 
 (अ०४। २९)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -664,6 +970,20 @@ title = "०४ चतुर्थोऽध्यायः"
 दिव्यैर् धूपैस्तु धूपिता।  
 प्राह प्रसादसुमुखी  
 समस्तान् प्रणतान् सुरान्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Through the destruction of the foes, these three worlds entire
+Have been saved by thee. Having slain them in the battle-front
+Thou hast led even those hosts of foes to heaven, and dispelled the fear
+Which beset us from the frenzied foes of the gods. Reverence to thee! With thy spear protect us, O goddess! Protect us with thy sword also, O Ambikā! By the clanging of thy bell protect us,
+And by the twanging of the thong of thy bow! In the east guard us, and in the west;
+O Caṇḍikā, guard us in the south
+By the brandishing of thy spear,
+And also in the north, O goddess!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -688,10 +1008,19 @@ title = "०४ चतुर्थोऽध्यायः"
 
 देव्युवाच॥ ३१॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रियतां त्रिदशाः सर्वे यदस्मत्तोऽभिवाञ्छितम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Whatever gentle forms of thee wander about in the three worlds,
+And whatever exceedingly terrible forms wander, by means of them guard us and the earth!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -709,10 +1038,22 @@ title = "०४ चतुर्थोऽध्यायः"
 
 देवा ऊचुः॥ ३३॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवत्या कृतं सर्वं न किंचिदवशिष्यते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thy sword and spear and club, and whatever other weapons, O Ambikā,
+Rest in thy pliant hand, with them guard us on every side!
+
+The ṛṣi spoke:
+Thus was she, the Upholder of the worlds, hymned by the gods, and they paid honour to her with celestial flowers that blossomed in Nandana, and with perfumes and unguents.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -725,6 +1066,7 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ३४)  
 देवता बोले—॥ ३३॥ भगवतीने हमारी सब इच्छा पूर्ण कर दी, अब कुछ भी बाकी नहीं है॥ ३४॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -732,6 +1074,21 @@ title = "०४ चतुर्थोऽध्यायः"
 अस्माकं महिषासुरः।  
 यदि चापि वरो देयस्  
 त्वया ऽस्माकं महेश्वरि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Moreover all the thirty gods in faith censed her with heavenly incenses. Benignly sweet in countenance she spoke to all the prostrate gods.
+
+The goddess spoke:
+Choose, ye thirty all! whatever ye desire of me, for I grant it with pleasure, being highly honoured by these hymns.[^parg_84_n20]
+
+[^parg_84_n20]: The Bombay edition inserts another verse here — “‘And whatever else must be done, I do not deem it difficult.’ Hearing this speech from the goddess, those heaven-dwellers made answer.”
+
+The gods spoke:
+Thou, O adorable lady, hast accomplished all, nought remains undone, in that this Asura Mahiṣa, our foe has been slain.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -745,12 +1102,15 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ३५)  
 क्योंकि हमारा यह शत्रु महिषासुर मारा गया। महेश्वरि! इतनेपर भी यदि आप हमें और वर देना चाहती हैं॥ ३५॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संस्मृता संस्मृता त्वं नो हिंसेथाः परमापदः।  
 यश्च मर्त्यः स्तवैरेभिस्त्वां स्तोष्यत्यमलानने॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -762,12 +1122,15 @@ title = "०४ चतुर्थोऽध्यायः"
 
 (अ०४। ३६)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य वित्तर्द्धिविभवैर्धनदारादिसम्पदाम्।  
 वृद्धयेऽस्मत्प्रसन्ना त्वं भवेथाः सर्वदाम्बिके॥
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -785,11 +1148,22 @@ title = "०४ चतुर्थोऽध्यायः"
 
 ऋषिरुवाच॥ ३८॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति प्रसादिता देवैर्जगतोऽर्थे तथाऽऽत्मनः।  
 तथेत्युक्त्वा भद्रकाली बभूवान्तर्हिता नृप॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Yet if thou must grant us a boon, O goddess great! whenever we call thee, call thee to mind, do thou away with our direst calamities! And whatever mortal shall praise thee with these hymns, O lady of spotless countenance, to prosper him in wealth and wife and other blessings by means of riches, success and power do thou incline always, O Ambikā, who art propitious to us!
+
+The ṛṣi spoke:
+Being thus propitiated by the gods for the good of the world and on their own behalf, “Be it so!” said she, Bhadrakālī; and vanished from their sight, O king.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -803,11 +1177,19 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ३९)  
 ऋषि कहते हैं—॥ ३८॥ राजन्! देवताओंने जब अपने तथा जगत् के कल्याणके लिये भद्रकालीदेवीको इस प्रकार प्रसन्न किया, तब वे ‘तथास्तु’ कहकर वहीं अन्तर्धान हो गयीं॥ ३९॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येतत्कथितं भूप सम्भूता सा यथा पुरा।  
 देवीदेवशरीरेभ्यो जगत्त्रयहितैषिणी॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Thus I have narrated this, O king, how the goddess came into being of yore from out of the gods’ bodies, she who desires the good of all the three worlds.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -821,11 +1203,19 @@ title = "०४ चतुर्थोऽध्यायः"
 (अ०४। ४०)  
 भूपाल! इस प्रकार पूर्वकालमें तीनों लोकोंका हित चाहनेवाली देवी जिस प्रकार देवताओंके शरीरोंसे प्रकट हुई थीं., वह सब कथा मैंने कह सुनायी॥ ४०॥
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनश्च गौरीदेहात्सा समुद्भूता यथाभवत्।  
 वधाय दुष्टदैत्यानां तथा शुम्भनिशुम्भयोः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+And again she came into existence having the body of Gaurī, just as she did before, in order to slay the wicked Daityas and Śumbha and Niśumbha, and to preserve the worlds, as benefactress of the gods.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -838,11 +1228,23 @@ title = "०४ चतुर्थोऽध्यायः"
 
 (अ०४। ४१)
 </details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्षणाय च लोकानां देवानामुपकारिणी।  
 तच्छृणुष्व मयाऽऽख्यातं यथावत्कथयामि ते॥ ह्रीं ॐ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Pargiter</summary>
+
+Hearken then to what I have declared to thee. I have truly told it thee. [^parg_84_p9_n3] [^parg_84_p9_n4]
+
+[^parg_84_p9_n3]: “Then all the hosts of gods with Indra at their head began to sing the praise of the goddess, when the Asura Mahiṣa was slain.”
+
+[^parg_84_p9_n4]: This is tautological and superfluous.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -867,4 +1269,5 @@ title = "०४ चतुर्थोऽध्यायः"
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इस प्रकार श्रीमार्कण्डेयपुराणमें सावर्णिक मन्वन्तरकी कथाके अन्तर्गत देवीमाहात्म्यमें ‘शक्रादिस्तुति’ नामक चौथा अध्याय पूरा हुआ॥ ४॥
+</details>
 </details>

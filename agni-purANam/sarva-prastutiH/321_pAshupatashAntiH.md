@@ -5,11 +5,94 @@ title = "३२१ पाशुपतशान्तिः"
 
 \{अथैकविंशत्यधिकत्रिशततमो ऽध्यायः\}
 
-पाशुपतशान्तिः  
-    
+<details open><summary>विश्वास-प्रस्तुतिः - ००१ पाशुपतशान्तिः</summary>
+
+पाशुपत-शान्तिः  
 ईश्वर उवाच  
 वक्ष्ये पाशुपतास्त्रेण शान्तिजापादि पूर्वतः   ।  
-पादतःपूर्वनाशो हि फडन्तं चापदादिनुत् ॥००१॥  
+पादतः-पूर्व-नाशो हि फडन्तं चापदादिनुत् ॥००१॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The Pacification Rite of the Pāśupata [Weapon].  
+The Lord said:  
+I shall declare the pacification recitation and other rites with the Pāśupata weapon, beginning from the front.  
+Destruction of earlier [afflictions comes] from the feet; and [the mantra] ending in "phaṭ" dispels misfortunes and the like:
+</details>
+
+<details><summary>मूलम्</summary>
+
+पाशुपतशान्तिः  
+ईश्वर उवाच  
+वक्ष्ये पाशुपतास्त्रेण शान्तिजापादि पूर्वतः   ।  
+पादतःपूर्वनाशो हि फडन्तं चापदादिनुत् ॥००१॥
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ००२ ॐ नमो</summary>
+
+ॐ नमो भगवते महा-पाशुपताय अतुल-बल-वीर्य-पराक्रमाय  
+त्रि-पञ्चनयनाय नानारूपाय नाना-प्रहरणोद्यताय  
+सर्वाङ्गरक्ताय भिन्नाञ्जन-चय-प्रख्याय श्मशान-वेताल-प्रियाय  
+सर्व-विघ्न-निकृन्तरताय सर्व-सिद्धि-प्रदाय भक्तानुकम्पिने  
+असङ्ख्य-वक्त्र-भुजपादाय तस्मिन् सिद्धाय वेतालवित्रासिने  
+शाकिनीक्षोभ-जनकाय व्याधि-निग्रहकारिणे पाप-भञ्जनाय  
+सूर्य-सोमाग्नि-नेत्राय विष्णु-कवचाय खड्गवज्रहस् ताय  
+यम-दण्ड-वरुण-पाशाय रुद्र-शूलाय ज्वलज्-जिह्वाय  
+सर्व-रोग-विद्रावणाय ग्रह-निग्रहकारिणे दुष्ट-नाग-क्षयकारिणे  
+ॐ कृष्ण-पिङ्गलाय फट् । हूङ्कारास् त्राय फट् ।  
+वज्रहस् ताय फट् । शक्तये फट् । दण्डाय फट् । यमाय फट् ।  
+खड्गाय फट् । वारुणाय फट् । पाशाय फट् । ध्वजाय फट्  । अङ्कुशाय फट् । गदायै फट् । कुवेराय फट् । त्रिशूलाय फट्  । मुद्गराय फट् । चक्राय फट् । पद्माय फट् । नागास् त्राय फट् ।  
+ईशानाय फट् । खेटकास्त्राय फट् । मुण्डास्त्राय फट् ।  
+कङ्कालास् त्राय फट् । पिच्छिकास्त्राय फट् । क्षुरिकास्त्राय फट् ।  
+ब्रह्मास्त्राय फट् । शक्त्यस् त्राय फट् । गणास्त्राय फट् ।  
+पिलिपिच्छास्त्राय फट् । गन्धर्वास्त्राय फट् । मूर्वास्त्राय फट् ।  
+दक्षिणास्त्राय फट् । वामास्त्राय फट् । पश्चिमास्त्राय फट् ।  
+मन्त्रास्त्राय फट् । शाकिन्यस्त्राय  
+फट् । योगिन्यस्त्राय फट् । दण्डास्त्रय फट् । सहादण्डास्त्राय  
+फट् । नानास्त्राय फट् । शिवास्त्राय फट् । ईशानास्त्राय फट्  । पुरुषास्त्राय फट् । अघो रास्त्राय फट् । सद्योजातास्त्राय फट् ।  
+हृदयास्त्राय फट् । महास्त्राय फट् । गुरुडास्त्राय फट् ।  
+रक्षसास्त्राय फट् । दान-वास्त्राय फट् । क्षौं  
+नरसिंहास्त्राय फट् । त्वष्ट्रस् त्राय फट् । सर्वास्त्राय फट् ।  
+नः फट् । वः फट् । पः फट् । फः फट् । मः फट् ।  
+श्री फट् । फेः फट् । भूः फट् । भुवः फट् । स्वः  
+फट् । जनः फट् । तपः फट् । सर्व-लोक फट् । सर्व-पाताल फट्  । सर्व-तत्त्व फट् । सर्व-प्राण फट् । सर्वनाडी फट् । सर्व-कारण  
+फट् । सर्वदेव फट् । ह्रीं फट् । श्रीं फट् । हूं फट् ।  
+स्त्रुं फट् । स्वां फट् । लां फट् । वैराग्याय फट् ।  
+मायास्त्राय फट् । कामास्त्राय फट् । क्षेत्र-पालास्त्राय फट् ।  
+हूङ्कारास् त्राय फट् । भास्करास्त्राय फट् । चन्द्रास्त्राय फट् ।  
+विघ्नेश्वरास्त्राय फट् । ख्रों ख्रौं फट् । ह्रौं ह्रों फट् ।  
+भ्रामय २ फट् । छादय २ फट् । उन्मूलय २ फट् । त्रासय २ फट् ।  
+सञ्जीवय २ फट् । विद्रावय २ फट् । सर्व-दुरितं नाशय २ फट्  ॥  
+सकृदावर्तनाद् एव सर्व-विघ्नान् विनाशयेत् ।  
+शतावर्तेन चोत्पातान्रणादौ विजयो भवेत् ॥००२॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Oṃ, homage to the Blessed One, the Great Pāśupata, of unequalled strength, valour, and prowess, having fifteen eyes, possessing manifold forms, brandishing various weapons, red over all his limbs, resembling a mass of split collyrium, fond of cremation grounds and vetālas, delighting in cutting down all obstacles, bestower of all siddhis, compassionate to devotees, having innumerable faces, arms, and legs, accomplished therein, terrifying vetālas, causing agitation to śākinīs, repressing disease, breaker of sins, having the sun, moon, and fire as eyes, whose armour is Viṣṇu, sword and thunderbolt in hand, having the staff of Yama, the noose of Varuṇa, the trident of Rudra, a blazing tongue, putter to flight of all diseases, curber of planetary afflictions, destroyer of wicked serpents!
+
+Oṃ, to the dark and tawny one, phaṭ! To the hūṃkāra weapon, phaṭ!
+
+To the thunderbolt-handed one, phaṭ! To the spear, phaṭ! To the staff, phaṭ! To Yama, phaṭ!
+
+To the sword, phaṭ! To the Varuṇa [weapon], phaṭ! To the noose, phaṭ! To the banner, phaṭ! To the goad, phaṭ! To the club, phaṭ! To Kubera, phaṭ! To the trident, phaṭ!
+
+To the mallet, phaṭ! To the discus, phaṭ! To the lotus, phaṭ! To the serpent weapon, phaṭ!
+
+To Īśāna, phaṭ! To the shield weapon, phaṭ! To the severed-head weapon, phaṭ!
+
+By reciting it just once, one will destroy all obstacles;  
+and by a hundred recitations, portents [are pacified], and victory in battle and the like will arise.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ॐ नमो भगवते महापाशुपताय अतुलबलवीर्यपराक्रमाय  
 त्रिपञ्चनयनाय नानारूपाय नानाप्रहरणोद्यताय  
 सर्वाङ्गरक्ताय भिन्नाञ्जनचयप्रख्याय श्मशानवेतालप्रियाय  
@@ -28,9 +111,6 @@ title = "३२१ पाशुपतशान्तिः"
 पिलिपिच्छास्त्राय फट् । गन्धर्वास्त्राय फट् । मूर्वास्त्राय फट् ।  
 दक्षिणास्त्राय फट् । वामास्त्राय फट् । पश्चिमास्त्राय फट् ।  
 मन्त्रास्त्राय फट् । शाकिन्यस्त्राय  
-
-[[१६९]]
-    
 फट् । योगिन्यस्त्राय फट् । दण्डास्त्रय फट् । सहादण्डास्त्राय  
 फट् । नानास्त्राय फट् । शिवास्त्राय फट् । ईशानास्त्राय फट्  । पुरुषास्त्राय फट् । अघोरास्त्राय फट् । सद्योजातास्त्राय फट् ।  
 हृदयास्त्राय फट् । महास्त्राय फट् । गुरुडास्त्राय फट् ।  
@@ -47,15 +127,31 @@ title = "३२१ पाशुपतशान्तिः"
 भ्रामय २ फट् । छादय २ फट् । उन्मूलय २ फट् । त्रासय २ फट् ।  
 सञ्जीवय २ फट् । विद्रावय २ फट् । सर्वदुरितं नाशय २ फट्  ॥  
 सकृदावर्तनादेव सर्वविघ्नान् विनाशयेत् ।  
-शतावर्तेन चोत्पातान्रणादौ विजयो भवेत् ॥००२॥  
+शतावर्तेन चोत्पातान्रणादौ विजयो भवेत् ॥००२॥
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ००३ घृतगुग्गुलुहोमाच्</summary>
+
+घृत-गुग्गुलुहोमाच् च असाध्यान् अपि[^१] साधयेत् ।  
+पठनात् सर्व-शान्तिः स्यच्छस्त्र-पाशुपतस्य च ॥००३॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+And from a fire oblation of clarified butter and bdellium, one accomplishes even the unachievable;  
+and from reading the Pāśupata weapon, universal pacification will occur.
+</details>
+
+<details><summary>मूलम्</summary>
+
 घृतगुग्गुलुहोमाच्च असाध्यानपि[^१] साधयेत् ।  
 पठनात्सर्वशान्तिः स्यच्छस्त्रपाशुपतस्य च ॥००३॥
+</details>
+</details>
+
+[^१]: असाध्यमपीति ख॥
 
 \{इत्य् आग्नेये महापुराणे पाशुपतशान्तिर्नामैकविंशत्यधिकत्रिशततमो ऽध्यायः  }
-    
-:न्  
-    
-[^१]: असाध्यमपीति ख॥  
-
-[[१७०]]
-    

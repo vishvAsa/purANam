@@ -53,10 +53,10 @@ title = "०१ उमोत्पत्तिः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्त्युत्तरस्यां दिशि **देवतात्मा**  
-हिमालयो नाम नगाधिराजः।  
+अस्त्य् उत्तरस्यां दिशि **देवतात्मा**  
+हिमालयो नाम न गाधिराजः।  
 पुर्वापरौ तोयनिधी वगाह्य  
-स्थितः पृथिव्या इव मानदण्डः॥१॥   
+स्थितः पृथिव्या इव मान-दण्डः ॥१॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -76,15 +76,20 @@ The vassal Hills, and Meru drained her breast.
 And decked Himálaya, for they loved him best,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(1.) There is, in the northern quarter, the deity-sould lord of mountains (lit. immovable ones), by name Himalaya (the mansion of snow), who stands like the measuring rod of the earth, spanuing (the distance between; lit. having eutered) the Eastern and the Western occeans.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्त्युत्तरस्यां दिशि देवतात्मा हिमालयो नाम नगाधिराजः ।  
-पुर्वापरौ तोयनिधी वगाह्य स्थितः पृथिव्या इव मानदण्डः ॥ 1. 1 ॥   
+पुर्वापरौ तोयनिधी वगाह्य स्थितः पृथिव्या इव मानदण्डः ॥ 1. 1 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-उत्तरस्यां दिशि देवतात्मा हिमालयो नाम नगाऽधिराजः पूर्वाऽपरौ तोयनिधी वगाह्य पृथिव्या मानदण्ड इव स्थितोऽस्ति।   
+उत्तरस्यां दिशि देवतात्मा हिमालयो नाम नगाऽधिराजः पूर्वाऽपरौ तोयनिधी वगाह्य पृथिव्या मानदण्ड इव स्थितोऽस्ति।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -105,15 +110,56 @@ And decked Himálaya, for they loved him best,
 
 प्रायेण चलं चञ्चलं भवति। यस्मात् प्रभवः प्रयोजनापेक्षिरणः, तस्मादाश्रितविषयस्तेषामादरः प्रायेण तत्तदर्थसाधकेषु जनेषु चञ्चलो भवतीत्यर्थः। धीरोद्धतानामयं स्वभावः। यदाह भोजः - ऽअर्थाधिकारी धीरोद्धतऽ इति। धीरोद्धतानामर्थाधिकारित्वात् तेषामाद(रस्य ? रः) स्वगौरवमपहायापि परिभवन्नपि सम्भावयतीत्यर्थः। अत्रार्थान्तरन्यासः। कार्यापेक्षितयैव चलत्वमिति प्रायश्शब्दः प्रयुक्तः। महेन्द्रस्य धीरोद्धतत्वं प्रतिनायकत्वकृतम्। आश्रितेऽपीति पाठे प्रभवः (?) ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+समस्तागमसंवेद्यं समस्तागमकारणम्।
+शरण्यं सर्वलोकानां प्रपद्येऽहं कपर्दिनम् ॥ १ ॥
+यः काव्ये पदवाक्यशक्त्यवगमो योऽलङ्क्रियास्वागमो
+या नानाविधवेद्यवस्तुविषये प्राप्तप्रतिष्ठा
+यश्चायं रसभावमेलनगुणप्राधान्यबोधोदय-
+स्तत् सर्वं
+भवपादपङ्कजरजःसम्पर्कजं
+रघुवंशे महाकाव्ये विमृश्य रससम्पदम् ।
+कालिदासकवीन्द्रस्य ज्ञातास्वादेन सूक्तिषु || ३ ||
+अरुणाचलनाथेन द्विजपादाब्जसेविना ।
+कुमारसम्भवाख्येऽपि मया टीका वितन्यते ॥ ४ ॥
+वर्ण्यते शिवयोर्वृत्तं कालिदासस्य सूक्तयः ।
+मतिः ।
+मन्महे ॥ २ ॥
+व्याख्यातारो वयं चेति मन्ये कोऽप्युत्सवः सताम्॥५॥
+* 'वारिविधि विगा.' नारायणः ।
+FPR Patil betalt vine
+कुमारसम्भवे
+तत्र कविरादौ वस्तुनिर्देशं करोति-
+अस्तीति । उत्तरस्यां दिशीति हिमवतो देवभूम्यन्तर्भाव उक्तः । वक्ष्यति च 'पितुः प्रदेशास्तव देवभूमयः' (कुसं. ५.४५) इति । देवतात्मा, न केवलं स्थावरात्मा । इदं तु वक्ष्यमाणचेतनकृत्यविवाहादिघटनार्थम् । नाम प्रसिद्धौ । पूर्वेत्यादि मानदण्डोत्प्रेक्षाङ्गम् । मानं परिच्छेदस्तदर्थो दण्डो मानदण्डः ।
+अन्ये तु पृथिवीमतिव्याप्य स्थितत्वात् तस्याः पृथुत्वाभिमानदम इवेति व्याचक्षते । न त्वेतत् सरसकाव्ययोजनासु युज्यते । ननु कोऽयं वस्तुनिर्देशो नाम उच्यते । वस्त्वितिवृत्तम्। तत्र च प्राधान्याद् वस्तुशब्देनात्र नायक उच्यते। तस्य प्रधानस्येतरस्य वा निर्देशो वस्तुनिर्देशः । अत्र च घंघणेन श्रियः पतिः' इत्युदाहृतं, भोजेन तु हयग्रीववधे 'आसीद् दैत्यो हयग्रीवः' इत्यादि । हिमवांश्चात्र प्रबन्धे पताकानायकः । ननु वस्तुनिर्देशैकोपक्रमेषु काव्येषु शिष्टप्रवाहसिद्धो मङ्गलाचारः कविभिर्नादृतः स्यात्। न। तत्रापि तैः परमेश्वरनमस्कारो मानसः क्रियते । वाचिकस्तु कैश्चिच्चरितार्थम्मन्यतयोपेक्ष्यते, कैश्चित्तु व्याख्यातृश्रोतृजनानुग्रहाय प्रयुज्यते । इह तु हिमवत्कीर्तनान्मङ्गलमप्याचरितमेव ॥ १ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+कुमारसंभवम् - कुमारस्य संभव: the birth of Kumara or Kártikeya ; स एवाभेदोपचारात् कुमारसंभवं काव्यं, the same denotes the composition descriptive of it by 'the transference of an epithet.” Cf. (gin, zandi &c,; sec Sid. Kau, ou Pán. IV. 3. 87.
+
+(Sl.) 1. sfeer &c.—A poet may introduce a poem by invoking a blessing (3⁄41⁄2ff:) on his readers or the audience, or by a salutation ( 7¤ímur ) to his favourite deity, or by indicating the subject (ajaïa ) at once, as horo. See Malli. The letter अ as representing Vishnu ( अकारो विष्णुरुद्दिष्टः see our note on ч017 Rag. I, 11) is auspicious (Mangalika). gateri içinThat is the region to the north of Central India or #suŻN, which is considered holy. area—having a divine being for its presiding or animating deity ( i, e. who is a deity himself ) and so having another and a divine form as distinguished from the Sthápara form. The purpose served by this epithet is explained by Malli. (gäareg...: i. . capacity to discharge tho functions of a living being ). हिमालय: - हिमवान्हेमकुदश्व निषधस्तस्य दक्षिणे । नीलश्वेतश्व सृङ्गी च उत्तर वर्षपर्वताः ॥ V. P. One Commentator strangely derives this as हि निश्वितं स्फुटं मा लक्ष्मीस्तस्या आलयः । अधिराज : --& Pradi. Tat comp. अधिरैश्वर्ये अधिकस्य राजा; Char. तोयनिधिः तोयानि निधीयन्तेऽस्मिन् । अवगाह्यAccording to the grammarian Bhaguri the 3 of 374 and 3174 is dropped; and according to the परिभाषा ' आचार्य महणे च विभाषा qwqr' i, e. when a rule is stated mentioning the name of an A'chârys, the rule becomes optional; so fruri, afya, &o. See El. Gr. p. 220. foot-note. Cf. qaiqcwgaramız: ergяræ S'âk, VII. p. 100. अश्वाध्यधुर्वसुमतीमतिरांचमानाः । Sis. V. 4. मन्दारमाला हरिणा faner S'ak. VII. 2. fa mý saá ígag; Bhatti. III. 47. 
+i 
+वितत्य कवचं पिना; मानदण्डःThe great length of the mountain justifies the Utprekshâ. —may be taken to mean, as done by the Com. (1) measure; or (2) the instrument of measuring. Or #a may mean the whole measure, according to the Sruti T पृथिवी तावन्मात्री हिमालयः । यावन्मात्री हिमालयस्तावन्मात्रा पृथिवी । 
+(2) 
+(Sl.) 2 सर्वशैलाः -For the comp. seo Malli. and H. Gr. $ 227. ( g ). वत्सं - shows the importance of Himalaya as ranking next To Meru. मेरी - According to the Puránas Meru, the home of the gods, forms the central point of the earth, all the planets revolving round it and is in shape like the cup or seed-vessel of a lotus, the different Dwipas spreading out from it like leaves. It is formed of gold, having jewels on it, and is 84000 Yojanas in height, 16000 of which are buried in the earth. The Ganges falls from heaven on its peak and thence flows to the sea. 
+Its summit is the residence of Brahman and the meeting place of the gods, Rshis, Gandharvas &c. मेरुर्मध्ये भुवनानां व भर्ता Kal. P. मेरुस्तु शुशुभे दिव्यो राजवत्समधिष्ठितः । आदित्यतरुणाभासो विधूम इव पावकः ॥ योजनानां सहस्राणि चतुरशीतिरुच्छ्रितः । प्रविष्टः षोडशाधस्तादष्टाविंशतिविंशतिः । विस्तारात्रिगुणस्तस्य परिणाहः समन्ततः ॥ Mat. P. The learned author of the A. H. V. shows that Meru is the terrestrial North Pole and quotes the following verses from the Mah. Bhár. Van, ch. 163 as describing its Polar characteristics - एनं त्वहरहरु सूर्याचन्द्रमसी ध्रुवं । प्रदक्षिणमुपावृस्य कुरुतः कुरुनन्दन ॥ ज्योतींषि चाप्यशेषेण सर्वाण्यनध सर्वतः । परियन्ति महाराज गिरिराजं प्रदक्षिणम् || स्वतेजसा तस्य नगोत्तमस्य महोपधीनां च तथा प्रभावात् । विभक्तभावो न बभूष कश्विदहनिशानां पुरुषप्रवीर । बभूव रात्रिदिवसश्च तेषां संवत्सरेणैव समानरूपः ॥ Seo A H. V. pp. 67, 69. 
+1 
+पृथूपदिष्टाम्Pointed out as possessing such and such characteristics by Prthu. Prthu was a mighty king, the son of Vena, son of Anga. Vena, by his wicked deeds and blasphemous language towards Vishnu, offended the sages who killed him with their Huñkáras (इति तेऽसत्कृतास्तेन द्विजाः पण्डितमानिना । भमायां मव्ययाञ्चायां तस्मै विदुर चुकुधुः ॥ हन्यतां हन्यतामेष पापः प्रकृतिदारुणः ॥ इत्थं व्यवसिता हन्तुमृषयो रूढमन्यवः । निजघ्नुहुंकतैर्वेनं हतमच्युतनिन्दया || B. P. IV. 4. 30. 31, 34.) The sages afterwards rubbed the right arm of the dead king and from it sprang the majestic Prthu glowing like Agni. He was immediately declared king. From him the earth received the name Pṛthvi. The subjects of Prthu being troubled by a famine applied to the king for the edible fruits and plants which the earth had withheld. Pṛthu took up his bow to compel the earth to yield the supply. She, however, fled in the form of a cow but submit. ted to the king afterwards and promised to yield the supply if a suitable calf were given to her so as to be able to secrete milk Prthu, thereupon, made Svayambhu Manu the calf, 
+(3) 
+milked the earth, and received the milk thus got in his hand. from which were produced corn, vogetables, fruits &c. For other particulars see Apte's Dic. ; B. P. IV. chs. 15-18. The Earth was also milked in their turns by the sages, monntains &c. Cf. इति प्रियं हितं वाक्यं भुव आदाय भूपतिः । वत्सं कृत्वा मनुं पाणावदुहceकलोषधीः ॥ तथा परे च सर्वत्र सारमाददते बुधाः । ततोन्ये च यथाकामं बुदुहुः पृथुभाविताम् ।। ऋषये दुदुदुर्देवीमिन्द्रियेष्वथ सत्तम । वत्सं चहस्पति कृत्वा पयश्छन्दोमयं शुचि ॥गिरयो हिमवदत्सा नाना धातून् स्वसानुषु । सर्वे स्वमुख्यवत्सेन वे स्वे पात्रे पृथक् पयः । सर्वकामदुघां पृथ्वीं दुदुः पृथुभाविताम् ॥ B P IV. 18.12-20. Also Mat. P. गिरिभिर्वसुधा दुग्धा रत्नानि विविधानि च । औषधानि च दिव्यानि दोग्धा मेरुर्महाबलः ॥ वत्सोऽभूद्धि#aita &c. Sl, quoted in S. D. as an instance of the fault of the personal pronoun being understood.
+</details>
 </details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यं सर्वशैलाः **परिकल्प्य वत्सं**  
+यं सर्व-शैलाः **परिकल्प्य वत्सं**  
 मेरौ स्थिते दौग्धरि दोह-दक्षे।  
 भास्वन्ति रत्नानि महौषधीश् च  
-पृथूपदिष्टां **दुदुहुर् धरित्रीम्**॥२॥  
+पृथूपदिष्टां **दुदुहुर् धरित्रीम्** ॥२॥  
 +++(अत्र विष्णुपुराणोक्तकथा।)+++
 </details>
 
@@ -125,15 +171,21 @@ While Earth, the mother, gave her store to fill
 With herbs and sparkling ores the royal Hill.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(2.) Whom, all the mountains, having fixed upon as the calf, while mount Meru, clever in milking, stood as the milker, milked from the earth (in the shape of a cow ), as directed by Prithu, brilliant jewels and great medicinal herbs. Snow could not be a destroyer of beauty in the case of him who is the source of countless jewels; for one blemish is lost in a host of virtues, like the spot on the moon in her rays. 
+་
+</details>
+
 <details><summary>मूलम्</summary>
 
 यं सर्वशैलाः परिकल्प्य वत्सं मेरौ स्थिते दौग्धरि दोहदक्षे ।  
-भास्वन्ति रत्नानि महैषधीश्च पृथूपदिष्टां दुदुहुर्धरित्रीम् ॥ 1. 2 ॥   
+भास्वन्ति रत्नानि महैषधीश्च पृथूपदिष्टां दुदुहुर्धरित्रीम् ॥ 1. 2 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सवंशैला य वत्सं परिकल्प्य दोहदक्षे मेरौ दोग्धरि स्थिते (सति)भास्वन्ति रत्नानि महौषधीश्च पृथूपदिष्टां धरित्रीं दुदुहुः ।  
+सवंशैला य वत्सं परिकल्प्य दोहदक्षे मेरौ दोग्धरि स्थिते (सति)भास्वन्ति रत्नानि महौषधीश्च पृथूपदिष्टां धरित्रीं दुदुहुः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -153,6 +205,17 @@ With herbs and sparkling ores the royal Hill.
 (विवरणम्) अथ वाचिकसम्भावनाप्रदर्शनपुरस्सरं मन्मथस्य वचनावसरं दर्शयतिस इति। वासवेन इतः निषीदेति आसनसन्निकृष्टं निसृष्टभूमिः सः
 भर्तुः प्रसादं मूर्ध्ना प्रतिनन्द्य मिथः एनमेवं वक्तुं प्राक्रमत । वासवेन देवेन्द्रेण। अनेन तत्कृतस्य सम्भावनस्यात्यन्तदुर्लभत्वं द्योत्यते । इतः अस्मिन् प्रदेशे। सप्तम्यर्थे तसिः । निषीद स्थितिं कुरु । आसन्नसन्निकृष्टमिति निसर्गक्रियाविशेषणम् । आसन्नसन्निकृष्टं सन्निकृष्टासनम् । आहिताग्न्यादिषु पाठात् साधुत्वम् । सन्निकृष्टमासनं यथा भवति तथा निसृष्टभूमिरित्यर्थः । न पुनरासनस्य सन्निकृष्टमिति समासः । ऽन लोकऽ (२.३.६९) इत्यादिना षष्ठीप्रतिषेधात् । निसृष्टा दत्ता भूमिरवस्थानप्रदेशो यस्मै स तथा । पूर्वं कामदेवाधिष्ठितात् प्रदेशादारभ्यात्मसिंहासनपर्यन्तं स्वहस्तेनैवाहूय तत्र दत्तावस्थानप्रदेश इत्यर्थः । तत्रावस्थायेत्यर्थात् सिध्यति । एतच्च मिथोवचनाङ्गम् । सः कामदेवः भर्तुः स्वामिनः प्रसादं सगौरवावलोकनादिरूपं संमानं मूर्ध्ना, साञ्जलिना नम्रेण शिरसेत्यर्थः । प्रतिनन्द्य प्रसादमभिनन्द्य । मिथः रहसि । अनेन मन्त्रगुप्तिर्दर्शिता । एनं भर्तारम् । एवमिति वक्ष्यमाणप्रकारसङ्क्षेपः । वक्तुं प्राक्रमत उपक्रान्तवान् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+यत्तदादेरुपादानं क्रियाभ्याससमुच्चयौ ।
+क्रियासमभिहारश्च वाक्यार्थान् युञ्जते मिथः ||
+इति न्यायेन यच्छब्दपरामर्शेन वर्णनावाक्यार्थान् प्रकृतेन योजयति-
+यं सर्वशैला इति । पुरा किल पृथुरादिराजः प्रजानां सिद्धये गोरूपां पृथिवीं
+६
+कुमारसम्भवे
+तत्तददूदुहत् । तत्र च तेषु वर्गेषु यथोचितं दोग्धारो वत्साश्च परिकल्पिता इति तदनुसारेणेदं वाक्यम् । मेराविति सतिसप्तमीति दक्षिणावर्तः । भोजसूत्रं तु 'क्रियार्हस्य कारकत्वम्' इति सप्तमीविधायकम्। दुदुहुरित्यन्तर्भावितण्यर्थत्वान्मेरोदग्धृत्वं न व्याहतम् । अनेन भुवः साराग्र्यवस्तु पात्रत्वमस्य हिमवतो द्योत्यते । यतो वत्सपीतशेषं दोग्धार उपयुञ्जते। मेरुहिमवतोर्दोग्धृत्ववत्सत्वकरणवद् धरित्र्या गोत्वकरणमपि पृथूपदिष्टामिति विशेषणवशाल्लभ्यते ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,7 +223,7 @@ With herbs and sparkling ores the royal Hill.
 अनन्त-रत्न-प्रभवस्य यस्य  
 **हिमं न सौभाग्य-विलोपि** जातम्।  
 एको हि **दोषो** गुण-सन्निपाते  
-**निमज्जतीन्दोः** किरणेष्विवाङ्कः॥३॥  
+**निमज्ज-तीन्दोः** किरणेष्व् इवाङ्कः ॥३॥  
 +++(अ५ र५)+++
 </details>
 
@@ -178,17 +241,17 @@ To mark one spot less brightly glorious there?—
 <details><summary>मूलम्</summary>
 
 अनन्तरत्नप्रभवस्य यस्य हिमं न सौभाग्यविलोपि जातम्।  
-एको हि दोषो गुणसन्निपाते निमज्जतीन्दोः किरणेष्विवाङ्कः ॥ 1. 3 ॥   
+एको हि दोषो गुणसन्निपाते निमज्जतीन्दोः किरणेष्विवाङ्कः ॥ 1. 3 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अनन्तरत्नप्रभवस्य यस्य हिमं सौभाग्यविलोपि न जातम् । हि एको दोषो गुणसन्निपाते इन्दोः किरणेषु अङ्क इव निमज्जति ।  
+अनन्तरत्नप्रभवस्य यस्य हिमं सौभाग्यविलोपि न जातम् । हि एको दोषो गुणसन्निपाते इन्दोः किरणेषु अङ्क इव निमज्जति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
 
-अनन्तेति ॥ प्रभवत्यस्मादिति प्रभवः कारणम् । अनन्तानामपरिमितानां रत्नानां श्रेष्ठवस्तूनां प्रभवस्य यस्य हिमाद्रेर्हिमम् । कर्तृ । सुभगस्य भावः सौभाग्यम्स । 'हद्भगसिन्ध्वन्ते पूर्वपदस्य च ' हत्युभयपदवृध्दिः । तद्विलुम्पतीति सौभाग्यविलोपि सौन्दर्यविधातकं न जातं नाभूत् । तथाहि । एको दोषो गुणसंनिपात इन्दोः किरणेष्वङ्क इव निमज्जति । अन्तर्लियत इत्यर्थः । नहि स्वल्पो दोषोऽमितगुणाभिभावक एव किंतु कश्चिदिन्दुकलङ्कादिवद्गुणैरभिभूयते । अन्यथा सर्वरम्यवस्तुहानिप्रसङ्गादिति भावः । अत्रोपमानुप्राणितोऽर्थान्तरन्यासालंकारः । तल्लक्षणं तु-'ज्ञेयः सोऽर्यान्तरन्चासो वस्तु प्रस्तुत्य किंचन । तत्साधनसमर्थस्य न्यासो योऽन्यस्य वस्तुनः ॥ ' इति दण्डी ॥ 1. 3 ॥    
+अनन्तेति ॥ प्रभवत्यस्मादिति प्रभवः कारणम् । अनन्तानामपरिमितानां रत्नानां श्रेष्ठवस्तूनां प्रभवस्य यस्य हिमाद्रेर्हिमम् । कर्तृ । सुभगस्य भावः सौभाग्यम्स । 'हद्भगसिन्ध्वन्ते पूर्वपदस्य च ' हत्युभयपदवृध्दिः । तद्विलुम्पतीति सौभाग्यविलोपि सौन्दर्यविधातकं न जातं नाभूत् । तथाहि । एको दोषो गुणसंनिपात इन्दोः किरणेष्वङ्क इव निमज्जति । अन्तर्लियत इत्यर्थः । नहि स्वल्पो दोषोऽमितगुणाभिभावक एव किंतु कश्चिदिन्दुकलङ्कादिवद्गुणैरभिभूयते । अन्यथा सर्वरम्यवस्तुहानिप्रसङ्गादिति भावः । अत्रोपमानुप्राणितोऽर्थान्तरन्यासालंकारः । तल्लक्षणं तु-'ज्ञेयः सोऽर्यान्तरन्चासो वस्तु प्रस्तुत्य किंचन । तत्साधनसमर्थस्य न्यासो योऽन्यस्य वस्तुनः ॥ ' इति दण्डी ॥ 1. 3 ॥
 </details>
 
 <details><summary>चारित्रवर्धनः (शिशुहितैषिणी)</summary>
@@ -201,14 +264,37 @@ To mark one spot less brightly glorious there?—
 (विवरणम्) एवंशब्दोक्तमेव प्रपञ्चयत्याज्ञापयेत्यादिभिरष्टभिः श्लोकैः-
 आज्ञापयेति । पुंसां ज्ञातविशेष! त्वमाज्ञापय । पुंसां पुरुषाणां ज्ञातो विशेषः सामर्थ्यभेदो येन, ज्ञातसकलपुरुषसामर्थ्यभेदेत्यर्थः। अनेनामन्त्रणेन मत्सार्मथ्यविशेषमवधार्य खलु भवताहं स्मृतः । तस्मान्मदुचिते कार्ये मामाज्ञापयेति ध्वन्यते । ऽयो यस्मिन् कर्मणि कुशलः तं तस्मिन्नेव योजयेद्ऽ इति न्यायादिति भावः । आज्ञापनस्य विषयमपि सङ्क्षिप्य दर्शयति- ते लोकेषु यत् करणीयमस्तीति । ते (तव) लोकेषु लोकत्रये । अत्र बहुवचनेन सर्वलोकगतार्थसाधनसमर्थत्वमात्मनः समर्थितम् । करणीयं कर्तव्यम् । मयेति शेषः । लोकत्रये तव मया यत्कर्तव्यमस्ति, तदाज्ञापयेति पूर्वेणान्वयः । आज्ञापनमात्रस्यैवात्रे कालविलम्ब इति भावः । ननु किमर्थमादावेवाज्ञापयेत्युक्तम्, अत आह - अहं संस्मरणप्रवृत्तं तेऽनुग्रहमाज्ञया संवर्धितमिच्छामीति । संस्मरणप्रवृत्तं संस्मरणेन सम्यक् स्मरणेन । अत्र स्मरणस्य सम्यक्त्वं नाम सरभसागमनप्रयोजकत्वम् । प्रवृत्तमङ्कुरितम् । ते त्रैलोक्यनाथस्य तव । अनुग्रहम् । अनेनानुग्रहस्यात्यन्तदुर्लभत्वमुक्तम् । संवर्धितं सम्यग्वर्धितम् । वर्तमाने क्तः । वर्ध्यमानं सन्तामिच्छामि । सर्वलोकाधिपतेस्तव योऽनुग्रहः संस्मरणेन मय्यङ्कुरितोऽभूत्, तमहमाज्ञया वर्ध्यमानमिच्छामीत्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+अनन्तेति । रत्नान्युत्तमवस्तूनि तेषां प्रभवो जन्मकारणम् । सौभाग्यमभिगम्यता । सन्निपातो बहूनां समवायः । निमज्जति न्यग्भवति । ननु विशेषस्य सामान्येन समर्थने किमत्र दृष्टान्तेन, यः खलु
+यथा रन्ध्रं व्योम्नश्चलजलदधूमः स्थगयति
+स्फुलिङ्गानां रूपं दधति च यथा कीटमणयः ।
+यथा विद्युज्ज्वालोल्लसनपरिपिङ्गाश्च ककुभ-
+स्तथा मन्ये लग्नः पथिकतरुषण्डे स्मरदवः ॥
+इत्यत्र काव्यानुमानेऽपि कार्कश्यभयात् तर्कानुमान इव न प्रयुज्यते । तत्र ह्यप्रतीतप्रतीत्युत्पादनं क्रियते । अर्थान्तरन्यासे तु प्रतीतोपपादनम् । न च क्वचिदीदृशे विषये दृष्टान्तो दृश्यते । न च वाच्यं,
+कुमारसम्भवे
+गुणानामेव दौरात्म्याद् धुरि धुर्यो नियुज्यते ।
+असञ्जातकिणस्कन्धः सुखं स्वपिति गौर्गडि ः ||
+इत्यत्र सामान्यस्य समर्थको यो विशेषः, स दृष्टान्त एव एवमिहापि दृष्टान्तोऽस्त्विति । यतस्तत्र स एव समर्थकः प्रकृतायाः सामान्यव्याप्तेः । इह तु प्रकृतस्य विशेषस्य समर्थिका सेति विशेषः । न च तस्या अपि स्थिरीकरणाय दृष्टान्तोऽपेक्ष्यः । न हि काव्ये प्रमाणप्रतिपन्नेनैवार्थेन व्यवहारः, प्रतीतिमात्रस्यैव उपयोगात्। तत् कथमत्र दृष्टान्तः । उच्यते । न तावदयं दृष्टान्तो व्याप्तिविरोधी, किन्त्वतिरिक्त इति शङ्क्यते । न च नैवं शङ्क्यम् । चारुत्वाधानात् । अर्थान्तरन्यासस्य ह्यस्य शृङ्गाराङ्गभूतः स्वभावसुकुमारोऽयं दृष्टान्तश्चारुत्वमाधत्ते । उक्तं च कुन्तकेन—
+अलंकारस्य कवयो यत्रालङ्करणान्तरम् ।
+असन्तुष्टा निबन्धन्ति हारादेर्मणिबन्धनम्॥ इति ।
+यः पुनर्यच्छब्दवाक्यस्य तच्छब्दवाक्येन साकाङ्क्षत्वादर्थान्तरन्यास-वाक्येनासम्बन्धः कैश्चिच्छङ्कितः, सोऽपि न यतोऽत्र द्विधाकाङ्क्षा, शाब्दी चार्थी च । तत्र प्रथममर्थस्य स्वभावकृतत्वादन्तरङ्गभूताया आर्थ्या आकाङ्क्षाया अर्थान्तरन्यासवाक्यान्वयेन निवृत्तौ पश्चादितरान्वयेनेतरा निवर्तते ॥३॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 3. farofa-Merges in, is lost sight of i. e. is not noticed or taken into account इन्दु-इन्दु is ordinarily derived as उनस्यमृतमिति or उनत्ति चन्द्रिकया भुवनमिति, fr. उन्द् to ooze and the Unadi aff. उ. In the Veda, however it is said to mean a bright or sparkling drop of the Soma juice; ef. gare इन्दवः । Rg. I. 16. 16. It then came to signify & round little body and finally became a name of the moon like the wood Soma itself एको हि &c. cf the humorous retort on this (said to be composed by Achyutarao Modak, the celebrated rhetorician of Nasik) --एको हि दोषो गुणसंनिपाते निमज्जतीन्दोरिति यो बभाषे 1 न तेन दृष्टं कविना यथैको (नूनं न दृष्टं कविना पितेन * ) दारिद्र्यदोषो गुणराशि (कोटि) नाशी ॥ Cf. रहितरत्नचयान्न शिलोच्चयानपलताभवना न दरीभुवः । बिपुलिनाम्बुरुहा न सरिद्वधूरकुसुमान् दधतं न महीरुहः | Kir. V. 10. 
+अद्भयः सरन्ती-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यश् चाप्सरो-विभ्रम-मण्डनानां  
 सम्पादयित्रीं शीखरैर् **बिभर्ति**।  
-बलाहक+++(=मेघ)+++-च्छेद-विभक्त-रागाम्  
-अकाल-सन्ध्याम् इव **धातुमत्ताम्**॥ १.४॥  
+बलाहक +++(=मेघ)+++ -च्छेद-विभक्त-रागाम्  
+अकाल-सन्ध्याम् इव **धातुमत्ताम्** ॥ १.४॥  
 +++(अ५)+++
 </details>
 
@@ -223,6 +309,11 @@ Oft, when the gleamings of his mountain brass
 Flash through the clouds and tint them as they pass,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(4.) Who bears on his peaks, a richness of metals, appearing like an untimely twilight, which, with its colours reflected into the pieces of clouds, leads to the amorous decking of the Apsarases (heavenly nymphs).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यश्चाप्सरोविभ्रममण्डनानां संपादयित्रीं शीखरैबिभर्ति ।  
@@ -231,7 +322,7 @@ Flash through the clouds and tint them as they pass,
 
 <details><summary>अन्वयः</summary>
 
-च यः अप्सरोविभ्रममणडनानां संपादयित्रीं वलाहकच्छेदविभक्तरागां धातुमत्ताम् अकालसन्ध्याम्ल इव शिशरैः बिभर्ति ।  
+च यः अप्सरोविभ्रममणडनानां संपादयित्रीं वलाहकच्छेदविभक्तरागां धातुमत्ताम् अकालसन्ध्याम्ल इव शिशरैः बिभर्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -250,6 +341,29 @@ Flash through the clouds and tint them as they pass,
 अत्र प्रतिनायको मारो धीरोद्धतत्वाद्यन्तदुस्साधेष्वप्यर्थेषु स्वशक्तिं प्रकाशयंस्तानेवार्थान् पृच्छति षड्भिः श्लोकैः । तत्र तदिच्छानुसारेण हि प्रश्नः कर्तव्यः । इच्छा च द्विविधा अनिष्टपरिहाररूपा इष्टप्राप्तिरूपा च । तत्रानिष्टपरिहारस्यैव प्राधान्यं ‘कृतकृत्यस्य कामेऽधिकार’ इति वचनादिति आदावनिष्ठपरिहारविषयः प्रश्नः क्रियते । तत्रानिष्टपरिहारोऽपि द्विविधः सर्वस्वनाशपरिहारस्तदे(के?कदेश)नाशपरिहारश्च । तत्र सर्वस्वनाशस्यैव हि प्राधान्यमिति आदौ तद्विषयं प्रश्नमवतारयति--
 केनेति । केन ते पदकाङ्क्षिणा नितान्तदीर्घैः तपोभिः अभ्यसूया जनिता । अत्र केनेति सर्वनाम्ना निजशक्तेः सार्वत्रिकत्वं बोध्यते । ते तव पदकाङ्क्षिणा पदं स्थानं काङ्क्षितुं शीलमस्येति तथा। इन्द्रपदं प्रार्थयतेत्यर्थः। नितान्तदीर्घैः अत्यन्तदीर्घैः, बहुकालकृतैरित्यर्थः । अनेन तपसः पदाहरणसामर्थ्यं दर्शितम् । अभ्यसूया असूया जनिता उत्पादिता । त्रैलोक्ये कः पुमान् बहुकालकृतैस्तपोभिस्त्वां दूरतो निराकृत्य स्वयमेवामरावतीमधिष्ठाय माहेन्द्रं पदमहमेवानुभवामीति कृतोद्योगस्तवासूयां जनयतीत्यर्थः । त्वरितं वदेति शेषः। ननूक्त्वा किं फलमित्यत्राह—सः अस्य मत्कार्मुकस्य निदेशवर्ती यावद्भवतीत। कर्तृपदमत्राध्याहार्यम् । अस्य बाणाणाविदानीं विद्यमानस्य । अनेनायुधादानहेतुकः कालविलम्बो निरस्तः । मत्कार्मुकस्य अनेन स्वातन्त्र्यमायुधस्योक्तम् । निदेशवर्ती निदेशे आज्ञायां वर्तितुं शीलमस्येति तथा । ताच्छील्ये णिनिः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+यश्चेति । चो वाक्यार्थसमुच्चये । विभ्रमेति विलासेन क्रियमाणानां मण्डनानां तदुपकरणीभावेन सम्पादयित्रीम् । वलाहकच्छेदाः सन्ध्यावायुना विच्छिन्ना मेघाः । यदुक्तं रघुवंशेऽपि दिनान्तमुग्रानिलभिन्नमेघम्' (१६.११) इति । तेषु विभक्तः संक्रमितः स्वरूपभूतो रागो यया । अकालसन्ध्यामादित्यास्तमयकालव्यतिरिक्तकालभवां सन्ध्याम्। धातुमत्तां धातुसम्पदम् । अत्र शिखरप्रतिवस्तुभूतवलाहकच्छेदविभक्तरागया अकालसन्ध्यया शिखरगता धातुसम्पदध्यवसीयते, न तूपमीयते, सिद्धेनैवोपमानेन भवितव्यमिति । अयं च विवेको रघुवंशप्रकाशिकायां विस्तरेणास्माभिः कृतः, तत एवावधार्यताम् । दक्षिणावर्तस्तु 'विभ्रमस्त्वरयाकाले भूषास्थानविपर्यय' इति लक्षणानुसारेण विभ्रमशब्दं व्याख्याय यस्य शिखरलग्नां
+१०
+कुमारसम्भवे
+धातुमत्तामालोक्याकाले सायंसन्ध्याभ्रमेण त्वरमाणाः सायन्तनमण्डनमयथायथमप्सरसः कुर्वन्तीत्यभिप्राय इति व्याचष्ट । न चैतद् युक्तम् । स ह्यर्थो विभ्रमशब्दस्य शास्त्रव्यवहार एव । लोके तु विलासपर्यायो विभ्रमशब्दः । यथा 'विव्वोकैर्बक - सहवासिनां परोक्षैरि' त्यत्र विव्वोकदशब्दः । तदर्थत्वे मण्डनशब्दश्चातिरिक्तः । न च तासां तथा भ्रमः केनचिच्छब्देनोक्तः, यथा-
+कपाक्ते मार्जारः पय इति कराल्ँलेढि शशिन-
+स्तरुच्छिद्रप्रोतान् विसमिति करी सङ्कलयति । रतान्ते तल्पस्थान् वसनमिति गृह्णाति वनिता प्रभामत्तश्चन्द्रो जगदिदमहो विप्लवयति ॥
+इत्यत्र, येन तासामयथायथं मण्डनमुपपद्यते । न च कविकर्तृका तत्सम्भावना तदुपपादयितुमलं व्यधिकरणत्वात् । यदप्यत्रान्यदवकरप्रायमस्य व्याख्यानं, तद् विस्तरभयान्नोद्भाव्य दूषितम्॥४॥
+,
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 4. अप्सरस : - The courtesans of Heaven स्वप्सरसः sprung from water : so called because, according to the Rámáyana, they came out of the churued ocean-अप्सु निर्मथनादेव रसात्तस्माद्वरस्त्रियः । उत्पेतुर्मनुजश्रेष्ठ तस्मादप्सरसोऽभवन् ॥ Or because they are supposed to bathe frequently. Although the word is generally used in the plural, it is also found used in the sing. (as in the Bhashya on Pán. VIII. 4. 47 ) and dual ( अप्सरसाविति श्रुतिनिर्देशात् ); cf. Vik. अनप्सरेव प्रतिभासि According to the Mah. Bhár. they are the daughters of Kashyapa and 
+It is said that the poet Gatakarpara being vanquished by Kálidasa in his Nalodaya as regards the composition of stanzas containing 4448 had this fling at the latter on this Sloka of the Kumårsambhava. कविनापि तेन may also be read as कवि - नापितेन ( & barber ). 
+(4) 
+Pradhā-इमं स्वप्सरसां वंशं विदितं पुण्यलक्षणम्। प्रधासूत महाभागा देवika: g For the principal Apsarases see note on III. 17. विभ्रमार्थ मण्डनानि विभ्र० विभ्रम is used here in the sense of From 'amorous sport. 
+Decorations which added grace to their amorous gestures. The second sense given by Malli. viz. the misplacing of ornaments on the person through hurry and confusion does not seem to be natural, Cf. विलासिनीविभ्रमदन्तपत्रम् Rag. VI. 17. बलाहक --& compound of the पृषोदरादि class. The comp. gāzt ( qaa 377 ) is formed by the dropping of a; so comp. of irregular formation is explained by classing it under the head of garzy (Pán. VI. 3. 109); here aft is changed to ब and व to ल. अकालसन्ध्याम् - Twilight ont of the proper time. The large mass of red minerals imparted a red hue to the clouds over-hanging it, so that to a looker on from a distance the whole scone, the mineral-covered peaks together with the alouds, presented an aspect of the evening sky. 
+- The affix 47 is added quà, the oxcellence here consisting in the plentifulness of the minerals. Cf. for a similar description नवविनिद्रजपाकुसुमत्विषां द्युतिमतां निकरेण महात्मनाम् । विहितसान्ध्यमयूखमिष कचिनिचितकाञ्चनभित्तिषु सानुषु ॥ Kir. V. 48. S1 quoted 
+in the Kâv. Pr. VII. as an instance of the fault ‘obsoluteness.” The word forming part of the word and signifying 'possession has that meaning overpowered by the sense of 'intoxicated' which it usually has as the fominine of 7-3 मत्ताशब्दः क्षीवार्थेन निहतार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,7 +371,7 @@ Flash through the clouds and tint them as they pass,
 आ-मेखलं सञ्चरतां **घनानां**  
 **छायाम्** अधः सानु-गतां **निषेव्य**।  
 उद्-वेजिता वृष्टिभिर् **आश्रयन्ते**  
-**श्रृङ्गाणि** यस्यातपवन्ति **सिद्धाः**॥५॥
+**श्रृङ्गाणि** यस्यातपवन्ति **सिद्धाः** ॥५॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -280,15 +394,20 @@ Still the fair pearls that graced his forehead tell
 Where the strong elephant, o'ermastered, fell,—
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(5.) To whose sunny peaks the Siddhas repair (for comfort) when troubled by showers, after having enjoyed the shadow fallen on the peaks below the clouds floating round the mountain's zone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आमेखलं सञ्चरतां घनानां छायामधः सानुगतां निषेव्य ।  
-उद्वेजिता वृष्टिभिराश्रयन्ते श्रृङ्गाणि यस्यातपवन्ति सिध्दाः ॥ 1. 5 ॥  
+उद्वेजिता वृष्टिभिराश्रयन्ते श्रृङ्गाणि यस्यातपवन्ति सिध्दाः ॥ 1. 5 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सिध्दा आमेखलं सञ्चरतां धनानाम् अधः सानुगतां छायां निषेव्य वृष्टिभिः उद्वेजिताः (सन्तः)यस्य आतपवन्ति श्रृङ्गाणि आश्रयन्ते ।  
+सिध्दा आमेखलं सञ्चरतां धनानाम् अधः सानुगतां छायां निषेव्य वृष्टिभिः उद्वेजिताः (सन्तः)यस्य आतपवन्ति श्रृङ्गाणि आश्रयन्ते ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -306,6 +425,24 @@ Where the strong elephant, o'ermastered, fell,—
 (विवरणम्) अथ पुरुषार्थचतुष्टये धर्मस्यैव प्राधान्यात् तद्विषयः प्रश्नः क्रियते। स तु स्वराज्यैकदेशनाशपरिहारविषयश्चेति मन्वानः पृच्छतिअसम्मत इति। तव असम्मतः पुनर्भवक्लेशभयाद् मुक्तिमार्गं प्रपन्नः कः सुन्दरीणाम् आरेचितभ्रूचतुरैः विलासैः बद्धः चिरं तिष्ठतु। तव असम्मतः
 त्रैलोक्यरक्षाधिकृतस्य तवानिष्टः। तव सम्मतिं विनैव मुक्तिमार्गं प्रपन्न इत्यर्थः। नहि प्रभुणा लोकतन्त्रे नियुक्तस्य पुरुषस्य मुमुक्षुत्वं प्रभोः सम्मतं भवति। तस्य मुमुक्षुत्वे तत्पदस्य रक्षाशैथिल्येन विनाशप्रसङ्गादित्यर्थः। मुक्तिमार्गप्राप्तौ हेतुमाह-पुनर्भवक्लेशभयादिति। पुनर्भवेण जननमरणेन यः क्लेशः पीडा तद्भयात्। स्वार्थमात्रपरो हि लोकः। अतः परा(र्थानां?र्थां) लोकरक्षां मुपेक्ष्य निजक्लेशहारिणीं मुक्तिपदवीमेव प्रपन्न इति भावः। मुक्तिमार्गं मोक्षमार्गम् इहामुत्रभोगविरमादिरूपां पदवीं प्रपन्नः प्राप्तः कः पुमान् सुन्दरीणां सर्वावयवसुन्दरीणां स्त्रीणाम् आरेचिताभिः ईषद्रेचितयुक्ताभिः। रेचितमेकस्या भ्रुवो ललितोत्क्षेपणम्। यथोक्तं सङ्गीतशास्त्रे- ऽरेचितं पुनरेकस्या ललितोत्क्षेपणं भ्रुवऽ इति। तादृशीभिर्भ्रूभिः चतुरैः सुन्दरैः। अत्र रेचितशब्देनैव भ्रूशब्दार्थे सिद्धेऽपि पुनर्वचनं करिकलभन्यायादिति मन्तव्यम्। अथवा आरेचिताभिः नर्तिताभिः। ऽआरेचितं नर्तितं स्यादिऽति भोजः। अयं तु पक्षो माधवोक्तः। विलासैः कटाक्षविक्षेपादिरूपैः बद्धः वशीकृतः चिरं चिरकालं तिष्ठतु त्वत्प्रसादपर्यन्तं स्त्रीजनपराधीन एव स्थितिं करोत्विति भावः। इत्थमेकवाक्यतापक्षे योजना। वाक्यभेदे पुनरुत्तरार्धे स इति कर्तृपदमध्याहृत्य पूर्वश्लोकवद् योजनीयम्।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+११
+पदमिति । पदमङ्घ्रिविन्यासप्रतिबिम्बम् । तस्य तुषारस्रुतिधौतरक्तत्वाददर्शनम् । कुटिलत्वात् सरन्ध्रेषु नखेषु लग्नानां मुक्तानां पदविन्यासवशाद् गलनमित्यवसेयम्। अत्र मुक्तासंपदुदात्तमलङ्कारः ॥५॥
+
+आमेखलमिति । अभिविधावाङ्। अद्रेर्मध्यसानुप्रदेशेष्वित्यर्थः । सिद्धाः प्राप्ताष्टगुणैश्वर्या विश्वावसुप्रभृतयो देवयोनयः । छायाया निषेवणं ग्रीष्म आतपोद्वेगाद्, यथा वर्षासु वृष्ट्युद्वेगादातपस्य ॥६॥
+हिमवतः सर्वकालरमणीत्वमाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 5. -The middle part of a mountain, Avya, comp.; of. पृथुनितम्बविलम्बिभिरम्बुदैः । Kir. V. 6. आतपवन्ति Perpetually exposed to the sun, being above the region of clouds, fagr:- 
+dìffaðar: A class of semi-divine beings characterised by great holiness and purity and possessing the eight superhuman faculties or Siddhis viz. अणिमा महिमा चैव लघिमा गरिमा तथा । प्राप्तिः प्राकाम्यमीशित्वं वशित्वं चाष्ट सिद्धयः ॥ Sometimes कामा- 
+is mentioned instead of fяr; see Apte's Dic. They are said to inhabit the region between the earth and the sun. According to some their region is below the world of the moon, while the V. P. makes them occupy the region north of the sun and south of the seven Rishis. The poet, however, seems to refer here probably to those who had partially or kully acqnired the eight (सिद्धिरेषां विद्यते) Siddhis mentioned above by the practice of Yoga and who lived on the mountain. 
+( 5 ) 
+धावू
+</details>
 </details>
 
 
@@ -315,20 +452,25 @@ Where the strong elephant, o'ermastered, fell,—
 पदं तुषार-स्रुति-धौत-रक्तं  
 यस्मिन्न् अदृष्ट्वा ऽपि हत-द्विपानाम्।  
 **विदन्ति मार्गं** नख-रन्ध्र-मुक्तैर्  
-मुक्ता-फलैः **केसरिणां** किराताः॥६॥+++(4)+++
+मुक्ता-फलैः **केसरिणां** किराताः ॥६॥ +++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(6.) Where the Kirâtas (mountaineers) track the spoor of the lions that have killed elephants by the pearls dropping from the cavities of their claws, though they do not see their foot-marks, the blood stains being washed away by the streamlets of melted snow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पदं तुषारस्त्रुतिधैतरक्तं यस्मिन्नदृष्ट्वापि हतद्विपानाम् ।  
-विदन्ति मार्गं नखरन्ध्रमुक्तैर्मुक्ताफलैः केसरिणां किराताः ॥ 1. 6 ॥   
+विदन्ति मार्गं नखरन्ध्रमुक्तैर्मुक्ताफलैः केसरिणां किराताः ॥ 1. 6 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यस्मिन् किराताः तुषारस्त्रुतिघौतरक्तं हतद्विपानां केसरिणां पदम् अदृष्ट्वा अपि नखरन्ध्रमुक्तैः मुक्ताफलैः मार्गं विदन्ति ।  
+यस्मिन् किराताः तुषारस्त्रुतिघौतरक्तं हतद्विपानां केसरिणां पदम् अदृष्ट्वा अपि नखरन्ध्रमुक्तैः मुक्ताफलैः मार्गं विदन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -347,14 +489,19 @@ Where the strong elephant, o'ermastered, fell,—
 ऽद्विपस्तव शत्रुभूतस्य कस्य अर्थधर्मौ अर्थं च धर्मं च पीडयानि विनाशयाम् । प्रश्ने लोट् । वद निर्देश । अत्र कस्यार्थधर्मौ पीडयानीति प्रश्नेनैव वदेत्येतस्य गतार्थत्वेनानुपयोगात् तव वचनविलम्ब एवात्र विलम्ब इत्येतस्मिन्नर्थे शब्दोऽयं सङ्क्रमितः । औद्धत्यपरिहारो व्यङ्ग्य इत्यर्थान्तरसङ्क्रमितवाच्यध्वनिः । न मे प्रभावो नीतिशास्त्रवेदिषु विहन्यत इत्याहौशनसा नीतिम् अध्यापितस्यापीति । उशनसा भार्गवेण । ऽउशना भार्गवः कविर्ऽइत्यमरः । नीतिं नीतिशास्त्रम् अध्यापितस्य अध्ययनं कारितस्यापि । उशनसा स्वयमेव शिक्षितनीतिशास्त्रस्यापीत्यर्थः । उशनस एव नीतिशास्त्रप्रवीणयमिति प्रसिद्धं ऽन कश्चिच्चापनयते पुमानन्यत्र भार्गवात्,ऽ ऽभार्गवेण समो नयेऽ इत्यादिषु । अर्थपालन इव धर्मपालनेऽपि नीतेरेव साधनत्वप्रसिद्धेरैयमुक्तम् । मम नीतिरौशनसीमपि नीतिं जेतुं क्षमेति भावः । आत्मनो नीतिविदां धर्मार्थविश्लेषे साधनसम्पत्तिं दर्शयति - प्रयुक्तरागमणिधिरिति ।
 प्रयुक्तः प्रेरितो रागो विषयाभिलाष एव प्रणिधिश्चरो येन स तथा । अतिप्रवृद्धो हि विषयाभिलाषः सर्वानपि पुरुषार्थान् विघटयितुं क्षम इति भावः । परनीतिविश्लेषणस्य प्रणिधिसाध्यत्वाद् रागोऽत्र प्रणिधित्वेन रूपितः । ‘प्रणिधिरपसर्पश्चरः स्पश’ इत्यमरः । ननु कथमेकस्यैवोभयविश्लेषणसामर्थ्यं युगपदेव सम्भवतीतीमामाशङ्कामुपमया परिहरति — प्रवृद्ध ओघः सिन्धोस्तटाविवेतिति । प्रवृद्धः प्रावृषि महतीं वृद्धिं प्राप्तः ओघः नदीवेगः । ‘ओघो वृन्देऽम्भसां रये’ इति सिंहः । सिन्धोः नद्याः तटौ तीरप्रदेशाविव । यथा प्रवृद्धो जलप्रवाहः सिन्धोस्तटद्वयं विघटयति, तथाहं कस्यार्थधर्मौ विघटयेयमिति त्वरितमेव वदेत्यर्थः । त्रैलोक्ये कः पुरुषो धर्मार्थाभ्यामुपायाभ्यां त्वां जेतुमुद्योगं करोति, अहं तस्यार्थधर्मयोः काम एवोपयोगं विधास्यामीति भावः ।
 </details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 6. -P. p. p. of ar 1 P. A. to wash, to ruu &c.. also vita. The option is allowed by the afara (not being absolutely binding) of the rule a Pán. VII 2. 15. (i. 8. any root which takes g optionally somewhere does not tako इ before त, नृती गात्रविक्षेपे इत्यत्र इंदित्करणं यस्य विभाषेत्यस्यानित्यत्वज्ञापनार्थम् । तेन धावितमिभराजधियेत्यादि सिध्यति | Bhattoji in his Manorama द्विपा: - द्वाभ्यां ( with his trunk and mouth ) पिवतीति f7: 1 Huge elephants are supposed to develop pearls in their hoads. See the verse quoted by Malli. fg &c. These pearls are often described by poets as sticking to the nails of lions splitting open the temples of elephants. विदन्ति - The root विs occurs in several conjugations; cf. सत्तायां विद्यते ज्ञानेति कित्ते विचारणे । विदन्ते विदन्ति प्राप्तौ यल्लक श्वम् शेष्विदं Fala || Kafrai-For Himálaya's being the home of lions of Rag. IV. 72. :-Name of a wild tribe or class of mountaineers like the Bhillas, Pulindas &c. and classed as Mlechchhas--भेदाः किरातशबरपुलिन्दा म्लेच्छजातयः । Amar. The characteristics of a म्लेच्छ are गोमांसभक्षको यस्तु लोकबाह्यं च भाषते । सर्वाचारविहानोसो म्लेच्छ इत्यभिधीयते ॥ The name is thus derived— fsi qüayfquafa uzoraîtâ who live on the borders of hills or mountains. Cf. पर्यन्ताश्रयिभिर्निजस्य सदृशं नानः किरातैः कृतम् । Rat. II. 3. For further particulars see notes on sl. 15.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न्यस्ताक्षरा धातु-रसेन यत्र  
-**भूर्ज-त्वचः** कुञ्जर-+++(वयोजन्य-पद्मकाख्य-)+++बिन्दु-शोणाः।  
+**भूर्ज-त्वचः** कुञ्जर- +++(वयोजन्य-पद्मकाख्य-)+++ बिन्दु-शोणाः।  
 **व्रजन्ति** विद्या-धर-सुन्दरीणाम्  
-अनङ्ग-लेख-क्रियया **+उपयोगम्**॥७॥
+अनङ्ग-लेख-क्रियया **+उपयोगम्** ॥७॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -386,15 +533,20 @@ Where the fierce elephant wounds the scented bough
 To ease the torment of his burning brow.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(7.) Where the barks of the birch trees, having characters written on them with mineral fluld, and so resembling the red spots on (the bodies of full grown) elephants, become useful to the Vidyadhara damsels for amatory correspondence.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न्यस्ताक्षरा धातुरसेन यत्र भूर्जत्वचः कुञ्जरबिन्दुशोणाः ।  
-व्रजन्ति विद्याधरसुन्दरीणामूनङ्गलेखक्रिययोपयोगम् ॥ 1. 7 ॥   
+व्रजन्ति विद्याधरसुन्दरीणामूनङ्गलेखक्रिययोपयोगम् ॥ 1. 7 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत्र धातुरसेन न्यस्ताऽक्षराः कुञ्जरबिन्दुशोणाः भूजत्वचः विद्याधरसुन्दरीणाम् अनङ्गलेखक्रियया उपयोगं व्रजन्ति ।  
+यत्र धातुरसेन न्यस्ताऽक्षराः कुञ्जरबिन्दुशोणाः भूजत्वचः विद्याधरसुन्दरीणाम् अनङ्गलेखक्रियया उपयोगं व्रजन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -412,6 +564,18 @@ To ease the torment of his burning brow.
 (विवरणम्) अनन्तरमिष्टप्राप्तिरूपः प्रश्नः क्रियते । स त्वत्र कामविषयः । इतरेषां कामदेवानधीनत्वात् । तत्र शृङ्गारत्मको हि कामः । शृङ्गारस्तु सम्भोगविप्रलम्भभेदेन द्विविधः । तत्र सम्भोगस्य अलब्धनायिकाविषयत्वाभावेन तत्सिद्ध्यर्थमात्मनः स्मरणानुपपत्तेस्तत्पक्षमपहाय विप्रलम्भविषयः प्रश्नः क्रियते । तत्र विप्रलम्भोऽपि द्विविधः । एकः प्रागसङ्गतजनितस्विनीविषयः, अन्यस्तु विप्रयुक्तनायिकाविषयः । तत्राद्यमधिकृत्याह-
 कामति । त्वम् एकपत्नीव्रतदुःख्शीलां कां नितम्बिनीं कण्ठे स्वयंग्राहनिषक्तबाहुम् इच्छसि । एकस्य पत्नी एकपत्नी पतिव्रतेत्यर्थः, तस्या व्रतं पुरुषान्तरादर्शनादिरूपं, तेन दुःख्शीलां दुर्धर्षस्वभावाम् । ऽशीलं स्वभावे सद्वृत्तेऽ इति सिंहः । नितम्बिनीं स्त्रियं कण्ठे स्वयंग्राहनिषक्तबाहुम् आलिङ्गनार्थं स्वयमेव ग्रहणं स्वयङ्ग्राहः । ग्रहणार्थे ग्राहशब्दप्रयोगो मुख्यः, जलचरे ग्राह इति नियमात् । स्वयङ्ग्रह इत्येव मुख्यः प्रयोगः । तथा च माघेन प्रयुक्तं ऽस्वयंग्रहाश्लेषसुखेन निष्क्रयम्ऽ (स. १. श्लो. ५०) इति । माधवस्तु णिजन्तत्वेन साधितवान् । नायिकायाः स्वयमेव स्वबाहुभ्यां यद् ग्रहणं स स्वयंग्राहः । ऽएरच्ऽ (३. ३. ५६) इत्यप्रत्यय इति । स्वयंग्रहणेन कण्ठे विषक्तौ विशेषेण सक्तौ बाहू यस्यास्तथाभूतां सतीम् इच्छसि अभिलषसि । वदेति शेषः । ननु महेन्द्रस्य कथं परस्त्रीसम्भोगलालसत्वमाशङ्क्यते, अत आह-चारुतया लोलं मनः प्रविष्टामिति । चारुतया चारुत्वेन सौन्दर्यातिशयेनेत्यर्थः । लोलं चञ्चलं मनः चित्तं प्रविष्टां प्राप्ताम् । रूपसौन्दर्याणां निरवधिकत्वाद् मनसः स्वभावलौल्याद् अहल्यावृत्तान्तस्य प्रसिद्धत्वाच्च न काचिदनुपपत्तिरिति भावः । अत्र मनः प्रविष्टामित्यनेन महेन्द्रस्य सङ्कल्पाभिधाना तृतीया कामावस्था दर्शिता । यथाह-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+न्यस्ताक्षरा इति । कुञ्जरा इव बिन्दुशोणाः । ' उपमानानि सामान्यवचनैः' (२.१.५५) इति समासः । कुञ्जरेषु पद्मकाख्यं बिन्दुजालकम्। 'बिन्दुः पद्मकं बिन्दुजालकम्' इति सिंहः । भूर्जत्वक्षु धातुद्रवबिन्दुर्बिन्दुः । कुञ्जरस्थानीया भूर्जत्वचः । बिन्दुजालकस्थानीया धातुद्रवविहिताक्षरबिन्दवः । अनङ्गसूचकं पत्रमनङ्गलेखः तस्य क्रियया करणेन उपयोगमङ्गभावम् अर्थात् प्रियतमाह्वानादौ । विद्याधराः खड्गगुलिकाञ्जनादिविद्याधारिणो जीमूतवाहनादयः ॥७॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 7. gorg-Elephants when about fifty years old पञ्चाशद्वर्षदेशीयाः ) are said to have red spots appearing on their (skin. The age of an elephant may be known from these. The characters on the barks resemble the red dots. विद्याधरसुन्दरी - विद्याया मन्त्रादेः गुटिकाअनादिविषयिण्याश्व धराः विद्याधराः kinds of demi-gods, thus described by Wilson-'A class of spirits who reside upon the loftiest peaks of the Himalaya mountains, who possess superhuman longevity and faculties and the knowledge of what is passing beyond their presence. They have in many cases been mortals and are constantly connected with human beings in friendship and enmity, love and hate." Wilson's works Vol. IV. p. 115. The Vidyadharas, the Kinnaras, the Kimpurushas and the Gandharvas, so often mentioned as residing on the peaks of the Himalayas and the mountain Hemakŝṭa, a hill to the North of the Himalayas, were probably some hardy races who on account of their superior strength, beauty of person and the knowledge of magic, were at first looked upon with admiration and after- 
+( 6 ) 
+wards magnified into semi-divine beings by the Aryas. अनक्रलेख - Epistles expressive of love, often in verse ( मदनावस्थासूचकाः श्लोकगाथाः ).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -420,7 +584,7 @@ To ease the torment of his burning brow.
 दरी-मुखोत्थेन समीरणेन।  
 उद्गास्यताम् **इच्छति** किन्नराणां  
 +++(स्वरान्तर-प्रवर्तको वंश-वाद्य-साध्य--स्वर-विशेष-)+++
-**तान-प्रदायित्वम्** इवोपगन्तुम्॥८॥
+**तान-प्रदायित्वम्** इवोपगन्तुम् ॥८॥
 +++(अ५)+++
 </details>
 
@@ -432,15 +596,23 @@ The bleeding pines their odorous gum distil,
 And breathe rare fragrance o'er the sacred hill.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(8.) Who, as if wishes to play an accompaniment to (swell the music of) the Kinnaras, singing in a high pitch, by filling the holes of the bamboos with the wind breathed from the mouths of the caves. 
+* 
+(*) 
+Where the odour, born of the milky juice flowing from the cedar (Sarala) trees, rubbed against by elephants to ease the itching sensation of their temples, makes the peaks fragrant.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यः पूरयन्कीचकरन्ध्रभागान्दरीमुखोत्थेन समीरणेन।  
-उद्गास्यतामिच्छति किंनराणां तानप्रदायित्वमिवोपगन्तुम् ॥ 1. 8 ॥    
+उद्गास्यतामिच्छति किंनराणां तानप्रदायित्वमिवोपगन्तुम् ॥ 1. 8 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यो दरीमुखोत्थेन समीरणेन कौचकरन्ध्रभागान् पूरयन् उद्गास्यतां किन्नराणां तानप्रदायित्वम् उपगन्तुम् इच्छति इव ।  
+यो दरीमुखोत्थेन समीरणेन कौचकरन्ध्रभागान् पूरयन् उद्गास्यतां किन्नराणां तानप्रदायित्वम् उपगन्तुम् इच्छति इव ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -459,6 +631,37 @@ And breathe rare fragrance o'er the sacred hill.
 द्विविधः । तदुक्तं - विप्रयोगस्तु विश्लेषो रूढविश्लेषयोर्द्विधा । मानप्रवासभेदेनेति । तत्र प्रवासनिमित्तः पुरःस्थिते पुरन्दरे न सम्भावित इति माननिमित्तमधिकृत्याह -
 कयासीति । कामिन् ! अपराधात् पादानतः त्वं कोपनया कया सहसा अवधूतः असि । कामिन्निति नर्मसचिवोचितं नर्मगर्भमामन्त्रणम् । अपराधपादप्रणोमादेः कामिन्येवोपपत्तेरेवमुक्तम् । अपराधात् सपत्नीजननामग्रहणादिरूपात् । पादानतः वध्वाः पादयोरनतः प्रणतः । कोपनया कोपशीलया सहसा अविचार्य त्वरितमेव अवधूतः निराकृतोऽसि । अथात्मनस्तद्विषयां प्रवृत्तिं दर्शयति - अहं यस्याः शरीरं प्रवालशय्याशरणं करिष्यामीति । यस्याः कामिन्याः शरीरं देहं प्रवालशय्याशरणं प्रवालैः पल्लवैः कृता शय्यैव शरणं रक्षिता यस्य तथाविधं करिष्यामि । यस्याः शरीरं मया प्रवालशय्यामात्रशरणं विधातव्यं, तथाभूतया कया त्वमवधूतोऽसीति पूर्वेण योजना । प्रवालशय्याशरणत्वमनुतापस्यानुभावः । तमेवानुतापमाहदृढानुतापमिति । दृढः स्थिरोऽनुतापः सन्तापो यस्य तत् तथा । अनेन तनुताख्या पञ्चमी कामावस्था दर्शिता । अत्र पुरुषार्थप्रकरणे धर्मार्थमोक्षाणां प्रतिबन्धकत्वेनोक्तिः, कामस्य तु साधकत्वेनेत्यात्मनः स्वभावो दर्शितः । अयं च स्वभावविशेषः ऽपुंसां ज्ञाताविशेषेऽ त्यामन्त्रणेनैव प्रतिपादितो वेदितव्यः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+य इति । कीचका वेणवः । 'वेणवः कीचकास्ते स्युर्ये स्वनन्त्यनिलोद्धताः ' इति सिंहः । किन्नरा अश्वमुखा देवगायना इति दक्षिणावर्तः । तत्र निरूप्यते । 'बिम्बोष्ठं बहु मनुते तुरङ्गवक्रश्चुम्बन्तं मुखमिह किन्नरं प्रियायाः' ( ४.३८) इत्यत्र माघप्रयोगे अश्वमुखादन्यः किन्नर इति प्रतीयते । भट्टमयूरप्रयोगे तु
+मार्गोपान्ते सुमेरोर्नुवति कृतनतौ नाकधाम्नां निकाये
+वीक्ष्य व्रीलावतीनां प्रतिकुहरमुखं किन्नरीणां मुखानि । सूतेऽसूयत्यपीषज्जलगति वहतां कन्धराधैर्वलद्भि-
+र्वाहानां व्यस्यताद्वः सममसमहरेर्हेषितं कल्मषाणि ॥
+इत्यत्राश्वमुखः किन्नर इति प्रतीयते। अत्र हि कुहरस्थानां तासां मुखमात्रदर्शने वाहानां स्वजातिभ्रमादभिलाषः, 'नान्ययोनिषु गन्धर्वा मनः कुर्वन्ति सङ्गम' इति वचनात्। तस्मादश्वमुखानश्वमुखभेदेन द्विधा किन्नरजातिः । सा च मुखमात्रे तद्व्यतिरिक्तगात्रमात्रे च नराकृतित्वात् किन्नरकिंपुरुषशब्दाभ्यां वितर्कव्युत्पादिताभ्यामुच्यत इत्यवसेयम् । तानो नामोद्गातव्यस्य स्वरादेरियत्तापरिच्छेदः । स चांशस्वर उच्यते। अत्राभिनवगुप्तः-
+द्विकत्रिकचतुष्काः स्युर्ज्ञेया वंशगताः स्वराः ।
+अधोऽधस्तारतां प्राप्तास्तानस्त्वंशस्वरो मतः । इति ।
+अंशस्वरलक्षणे भरतः-
+रागोऽस्मिन् निवसति यस्माच्चापि प्रवर्तते ।
+नेता च तारमन्द्राणां योऽत्यर्थं चोपलभ्यते ॥
+ग्राहोपन्यासविन्याससंन्यासन्यासगोचरः ।
+अनुवृत्तश्च यश्चेह सोऽशः स्याद् दशलक्षणः ॥ इति ।
+तानप्रदानं च वंशेनैव कार्यम् । 'गाता यं यं स्वरं गच्छेत् तं तं वंशेन वादयेदिति भरतः । अत्र सर्वो वाक्यार्थ उत्प्रेक्ष्यते । ननु पूरणादेर्वास्तवस्य किमुत्प्रेक्षया । न गिरेस्तत्र तावत् पूरणव्यापारासम्भवः । तत एव च तत्कारक-
+प्रथमः सर्गः
+१५
+वर्गस्याप्यसंभवः, क्रियापेक्षित्वात् कारकाणाम्। ततस्तत्सर्वमुत्प्रेक्षाप्राणकम् । तामेव च दरीमुखेति रूपकमुपस्करोति । यथा 'पिनष्टीव तरङ्गायैरुदधिः फेनचन्दनम्' इत्यत्र । एवं तत्कर्तृकायामिच्छायां तदङ्गभूतपदार्थवर्गे चोत्प्रेक्षा । तर्हीवशब्दः केनान्वयमुपेयात् । प्रधानभूतेनेच्छतिना । प्रधानभूततदर्थोत्प्रेक्षयैव सामर्थ्या दितरोत्प्रेक्षासिद्धेः । यथाह महिमा -
+इति||८||
+एकत्रोत्प्रेक्षितत्वेन यत्रार्था बहवो मताः ।
+1
+तत्रेवादिः प्रयोक्तव्यः प्रधानादेव नान्यतः ॥ (व्यक्तिविवेके पृ. ४५० )
+उद्दीपनसद्भावमप्याह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 8. कीचक - Bamboos with holes which, as the wind passes through them, produce musical sounds. For a similar idea of स कीचकैर्मारुतपूर्णरन्धेः कूजद्भिरापादितवंशकृत्यम् | Rag. II. 12; शब्दायन्ते मधुरमनिलैः कीचकाः पूर्यमाणाः संसन्ताभिस्त्रिपुरविजयो गीयते किन्नरीभिः ॥ Mog. I. 58. The bamboos are here compared to flutes or pipes which the mountain fills with his breath in the shape of the wind blown from the mouth-like caves. किन्नराः - कुरिसता नराः केषांचिन्नरमुखाश्वकायत्वादन्येषामश्वमुखनर शरीरत्वात्; A Nitya-samása. So called because some have a human figure with the head of a horse, while others have a human head with the form of a horse. See S'is. IV. 38. They are classed with the Gandharvas and are described as heavenly minstrels. Like the Yakshas, they are the attendants of Kubera and are described as the sons of Pulastya - राक्षसाश्व पुलस्त्यस्य वानराः किन्नरास्तथा । यक्षाश्व मनुजव्याघ्र पुत्रास्तस्य च धीमतः ॥ B. P. See Wilson's VP Vol. I pp. 82, 87. तान - A kind of protracted tone giving rise to different tones and on which depend the Rágas; soe Malli of यथा तानं विना राम: Bv, I. 119. The number of these is said to be 48. विस्तार्यन्ते प्रयोगा ये मूर्च्छना शेषस्थानप्र० --V. I wishes 
+संभवाः । तानास्ते प्यूनपञ्चाशत्सप्तस्वरसमुद्भवाः ॥ to take up the place of the singers i. e. wishes to relieve them by taking up the chorus &c.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,9 +669,8 @@ And breathe rare fragrance o'er the sacred hill.
 कपोल-कण्डूः करिभिर् विनेतुं  
 विघट्टितानां सरल-द्रुमाणाम्।  
 यत्र स्नुत-क्षीरतया प्र-सूतः  
-सानूनि **गन्धः सुरभी-करोति**॥९॥
+सानूनि **गन्धः सुरभी-करोति** ॥९॥
 +++(अ५)+++
-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -476,12 +678,12 @@ And breathe rare fragrance o'er the sacred hill.
 <details><summary>मूलम्</summary>
 
 कपोलकण्डूः करिभिर्विनेतुं विघट्टितानां सरलद्रुमाणाम् ।  
-यत्र स्नुतक्षीरतया प्रसूतः सानुनि गन्धः सुरभीकरोति ॥ 1. 9 ॥   
+यत्र स्नुतक्षीरतया प्रसूतः सानुनि गन्धः सुरभीकरोति ॥ 1. 9 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत्र करिभिः कपोलकण्डूः विनेतुं विघट्टितानां सरलद्रुमाणां स्त्रुतक्षीरतया प्रसुतो गन्धः सानूनि सुरभीकरोति ।  
+यत्र करिभिः कपोलकण्डूः विनेतुं विघट्टितानां सरलद्रुमाणां स्त्रुतक्षीरतया प्रसुतो गन्धः सानूनि सुरभीकरोति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -501,6 +703,23 @@ And breathe rare fragrance o'er the sacred hill.
 प्रसीदेति । वीर ! त्वं प्रसीद । अत्र वीरेति सम्बुद्ध्या त्वद्गतेन मया विजितेष्वपि शत्रुपु तव वीरत्वहानिर्नास्तीति द्योत्यते । प्रसीद मयि प्रसादं कुरु । शत्रुविजयाख्ये कार्ये मामाज्ञापयेत्यर्थः । नन्वहं वज्रपाणिः, ततो मत्सतिपक्षनिग्रहार्थं किमर्थमहं त्वामाज्ञापयामीत्यत आह — वज्रं विश्राम्यतु इति । त्रिभुवनकण्टकोद्धरणार्थमनवरतप्रवृत्तिकं तव वज्रमात्मभारं मद्वाणेषु निधाय परिश्रमापनोदनार्थं कञ्चित् कालं विश्राम्यतु विश्रान्तिं लभताम् । ननु कुसुममात्रायुधस्त्वं कथं वज्रसाध्यं शत्रुविजयं करिष्यसीतीमामाशङ्कां शत्रुविजयप्रकारकथनेन परिहरति — कतमः सुरारिः मदीयेः
 शरैः मोघीकृतबाहुवीर्यः स्त्रीभ्योऽपि विभेत्विति । कतमः ऽवा बहूनां जातिपरिप्रश्ने डतमच्ऽ (५. ३. ९३) । दैत्यराक्षसादीनां बहूनां जातिपरिप्रश्नस्यात्र विवक्षितत्वात् । सुराणामरिः सुरारिः मदीयैः मत्सम्वन्धिभिः शरैः बाणैः मोघीकृतबाहुवीर्यः मोघीकृतं निष्फलीकृतम्, अभूततद्भावे च्विः । बाहुवीर्यं बाहोर्वीर्यं यस्य तथाभूतः सन्, विषयाकृष्टतया निरुद्यमत्वान्निष्फलदोष्प्रतापो भूत्वा स्त्रीभ्योऽपि बिभेतु स्त्रीसकाशादपि भीतिमान् भवतु । किमतः परं तव रिपूणां क्लीबत्वं सम्पादयिष्यामीति भावः । स्त्रीणां भयजनकत्वमाह — कोपस्फुरिताधराभ्य इति । कोपेन निजशासनोल्लङ्घनसम्ववेन रोषेण स्फुरितः चञ्चलोऽधरो यासां तास्तथोक्ताः । रोषकृतेनाधरस्फुरणमात्रेणापि बिभेतु, किं पुनर्वचनादिनेति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+कपोलकण्डूरिति । विघट्टितानां कपोलकषणेन मृदितानां सरलद्रुमाणां गन्ध
+इत्यन्वयः ॥ ९ ॥
+FATEFRIESTS pysipps
+का
+प्रथमः सर्गः
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 9. कपोल० See Rag. II. 37. सरल देवदारुविशेषः । दुमाणां - सरलाश्व ते दुमाश्च । A Karm comp. According to some such & comp.is not desirable. We should say तक्षकः सर्पः, रामो जामदग्न्यः &c. The भाष्यकार 88y8 तर्हि इमौ द्वौ शब्दो एकस्मिन्नर्थे युगपदवरुध्येते । वृक्षः शिंशपात । नेतयोरावश्यकः समावेशः । &c. Some say such a comp. should be taken as of the शाकपार्थिवादि class; सरलनामानो द्रुमाः सरलद्रुमाः इति कथंचित् शाकपार्थिवादित्वम् । Kaiyata says such a comp. msy be allowed to make the sense clear; विशेषणविशेष्ययोः सम्बन्धिकतया अन्यतरोपादानमात्रेणेतराक्षेपसम्भवे उभयोपादानं स्पष्टार्थम् । The poets use such compounds and the later grammarians justify them. See further on स देवदारुद्रुमवेदिकाय &c. III. 44. Cf. अथ जयाय तु मेरुमहीसृतः &o Kir. V. 1. सुरभीकरोसिन सुरभीणि असुरभीणि सानि सुरभीणि सम्पद्यमानानि करोति. A Chot formation. 
+(Sl.) 10 वनितासखानां Mark the comp. which must be dissolved as Gen. Tat, according to Pân. V. 4. 91. Had it not 
+(7) 
+been for this restriction it would have been readily taken as a Bah. See our note on महिषीसखः Rag. I. 48 अप्रैल० - तैलेन पूर्यन्त इति तैलपूराः न तैल० अतैलपूराः । Cf. आसन्नोषधयो नेतुनं तमस्नेहदीप1: Rag. IV. 75. argo-Malli. takes this as a Loc. Tat.; the anthority for it is - सप्तमी (s noun may be compounded with another noun in the Loo.) detached from the Sūtra सप्तमी शौण्डेः Pán. II. 1. 40. It may also be taken 85 सुरतार्थ प्रदीपाः । Quoted in Sar. K. and S. D. as an instance of Vibhávanâ. Cf. श्रीमल्लता भवनमोषधयः प्रदीपाः शय्या नवानि हरिचन्दनपल्लवानि | अस्मिन्नतिभ्रमनुदश्व सरोजवाताः स्मर्तु दिशन्ति न दिवः सुरसुन्दरीभ्यः || Kir. V. 28.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,9 +728,9 @@ And breathe rare fragrance o'er the sacred hill.
 {caption="" class="thumbnail"}
 
 वने-चराणां वनिता-सखानां  
-दरी-गृहोत्सङ्ग+++(=अभ्यन्तर)+++-निषक्त-भासः।  
+दरी-गृहोत्सङ्ग +++(=अभ्यन्तर)+++ -निषक्त-भासः।  
 **भवन्ति यत्रौषधयो** रजन्याम्  
-अतैल-पूराः **सुरत-प्रदीपाः**॥१०॥+++(4)+++
+अतैल-पूराः **सुरत-प्रदीपाः** ॥१०॥ +++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,15 +744,20 @@ Lend a bright torch to guide the trembling maid
 Where waits her lover in the leafy shade.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(10.) Where the (phosphorescent) herbs with their lustre shed into the interior of the caves, serve, at night, as lights requiring no feeding of oil, at the time of the amorous sports of the forest dwellers accompanied by fair females.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वनेचराणां वनितासखानां दरीगृहोत्सङ्गनिषक्तभासः ।  
-भवन्ति यत्रौषधयो रजन्यामतैलपूराः सुरतप्रदीपाः ॥ 1. 10 ॥   
+भवन्ति यत्रौषधयो रजन्यामतैलपूराः सुरतप्रदीपाः ॥ 1. 10 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत्र रजन्यां दरीगृहोत्सङ्गनिषक्तभास ओषधयः वनितासखानां वनेचराणाम् अतैलपूराः सुरतप्रदीपा भवन्ति ।  
+यत्र रजन्यां दरीगृहोत्सङ्गनिषक्तभास ओषधयः वनितासखानां वनेचराणाम् अतैलपूराः सुरतप्रदीपा भवन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -552,6 +776,12 @@ Where waits her lover in the leafy shade.
 तवेति। अहं कुसुमायुधोऽपि तव प्रसादाद् मधुम् एकमेव सहायं लब्ध्वा पिनाकपाणेः हरस्यापि धैर्यच्युतिं कुर्याम्। कुसुमायुधः कुसुममेवायुधं यस्य तथाभूतः सन्नपि। अनेनात्यन्तदुर्बलसाधनत्वमात्मनो दर्शितम्। ननु तथाविधस्य तव कथं तादृशे कार्ये सामर्थ्यमित्यत्राह -- तव प्रसादादिति। तत्तादृशो हि प्रभूणां प्रभावः, यदेते नितान्तहीनबलमपि भृत्यं निजाज्ञया बलवत्तरं कुर्वन्ति। यथोक्तं शाकुन्तले -"सिध्यन्ति कर्मसु महत्स्वपि यन्नियोज्याः सम्भावनागुणमवेहि तमीश्वराणाम्। किं वाभविष्यदरुणस्तमसां निहन्ता तं चेत् सहस्रकिरणो धुरि नाकरिष्यत्॥" इति। अनेन वचनेनात्मप्रशंसानिमित्तकोपपरिहारार्थमौद्धत्यपरिहारः कृत इत्यवसेयम्। अस्मिन् कर्मणि सहायापेक्षापि नात्यन्तमस्तीत्याह -- मधुमेकं सहायं लब्ध्वा इति। मधुं वसन्तम् एकं निस्सहायम्। एवशब्दः सहायान्तरनैरपेक्ष्यमेव द्रढयति। लब्ध्वा सम्प्राप्य। पिनाकपाणेः, पिनाक इति हरचापस्य नाम। ऽपिनाकः शूलिनो धनुरिऽति भोजः। पिनाकः पाणौ यस्य तस्य। अनेन हरस्य प्रबलसाधनत्वमुक्तम्। हरस्य, हरतीति हरः, चतु-
 हेतुभुवनसंहर्तुरपीत्यर्थः । ऽप्रचुरतमसे तत्संहर्त्रे हराय नमो नमःऽ इति वचनात् । अपिशब्देन हरस्य लोकोत्तरत्वमुक्तम् । धैर्यस्य च्युतिं विश्लेषम् । कुर्यामिति सम्भावनायां लिङ् । इदानीमत्यन्तदुश्चरेऽपि तपसि वर्तमानस्य हरस्य धैर्यच्युतिमपि मयि सम्भावयामीत्यर्थः । धृतपिनाकस्य हरस्य भवेऽपि समर्थस्य ममान्येषां धन्विनां जयः पुनरुपल्कर एवेत्याह — समान्ये धन्विनः के इति । अन्ये हरव्यतिरिक्ताः धन्विनः धनुष्मन्तः । ऽधन्वी धनुष्मान् धानुष्कऽ इत्यमरः । के, किंशब्दः क्षेपे । न केऽपीत्यर्थः । अन्ये तृणसमाना एवेति भावः । अनेनान्यजयस्य दण्डापूपिकया सिद्धत्वमुक्तमित्यर्थापत्तिरलङ्कारः । दण्डापूपिकयार्थान्तरापातनमर्थापत्तिरिति । जयकारणानामायुधपौष्कल्यादीनामभावेऽपि जयोत्पत्तिवचनाद् विभावना च । कारणाभावे कार्योत्पत्तिर्विभावना चेति ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+'यथा
+वनेचराणामिति । 'तत्पुरुषे कृति बहुलम्' (६.३.१४) इत्यलुक्। इदं विशेषोक्तावुदाहृतं वामनेन । अस्मन्मते तु रूपकविशेष एवायम् ॥
+</details>
 </details>
 
 <div class="audioEmbed" caption="वेदभूमिपाठः" src="https://archive.org/download/kuMArasambhava-mUlam-vedabhoomi.org/KumaraSambhava-Sarga01-11-20.mp3"></div>
@@ -561,7 +791,7 @@ Where waits her lover in the leafy shade.
 **उद्वेजयत्य्** अङ्गुलि-पार्ष्णि-भागान्  
 मार्गे शिली-भूत-**हिमे ऽपि** यत्र।  
 **न** दुर्-वह-श्रोणि-पयो-धरार्ता  
-**भिन्दन्ति मन्दां गतिम्** अश्व-मुख्यः॥११॥  
+**भिन्दन्ति मन्दां गतिम्** अश्व-मुख्यः ॥११॥  
 +++(न शीघ्रं यन्तीति।)+++
 </details>
 
@@ -573,15 +803,21 @@ Yet hath he caves within whose inmost cells
 In tranquil rest the murky Darkness dwells,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(11.) 
+Where the As'vamukhi women do not leave off their lazy gait, bowed down as they are by (the weight of) the hips and full breasts difficult to bear, on the path on which the snow has formed into blocks, and which therefore bites the sides of the toes and the heels.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उद्वेजयत्यङ्गलिपार्ष्णिभागान्मार्गे शिलीभूतहिमेऽपि यत्र ।  
-न दुर्वहश्रोणिपयोधरार्ता भिन्दन्ति मन्दां गतिमश्वमुख्यः ॥ 1. 11 ॥   
+न दुर्वहश्रोणिपयोधरार्ता भिन्दन्ति मन्दां गतिमश्वमुख्यः ॥ 1. 11 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत्र शिलीभूतहिमे अङ्गुलिपार्ष्णिभागान् उद्रेजयति मार्गे अपि श्रोणिपयोधरार्ताः अश्वमुख्यः मन्दां गतिं न भिन्दन्ति ।  
+यत्र शिलीभूतहिमे अङ्गुलिपार्ष्णिभागान् उद्रेजयति मार्गे अपि श्रोणिपयोधरार्ताः अश्वमुख्यः मन्दां गतिं न भिन्दन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -598,15 +834,25 @@ In tranquil rest the murky Darkness dwells,
 
 (विवरणम्) अथ निजमनोरथपूरणक्षमेनैवममृतेन मदनवचनेन जनिताश्वासस्य वृत्रशत्रोः सङ्प्रग्रह-अथेति । अथ आखण्डलः ऊरुदेशात् पादमवतार्य काममिदं बभाषे। अथ हरविषयसामर्थ्यप्रतिपादनानन्तरम् आखण्डल इन्द्रः, अत्राखण्डलशब्देन विश्वोत्तरत्वमिन्द्रस्य द्योत्यते । अखण्डमैश्वर्यं ज्ञानं वा लाति गृह्णातीत्यखण्डलः, स एवाखण्डलः । ऽअन्येभ्योऽपि दृश्यतेऽ (६. ३. १३७) इति दीर्घः, पृषोदरादिसूत्रेण वा । ऊरुदेशात् पादमवतार्य आदरातिशयात् प्रसादातिशयाच्च ऊरुदेशस्थितं पादमधः प्रसार्येत्यर्थः । कामं कामदेवम्, अनेनात्र कान्तिमात्रसारत्वमुक्तम् । कमु कान्ताविति धातुः । अत्राखण्डलकामशब्दाभ्यां तयोः परस्परोपकार(क)त्वं सूचितम् । इदं वक्ष्यमाणं, बभाषे उक्तवान् । आखण्डलं विशिनष्टि - आक्रान्तिसम्भावितपादपीठः इति । आक्रान्त्या आक्रमणेन स्वपादविन्यासेनेत्यर्थः, सम्भावितं सम्मानितं पादपीठं येन स तथोक्तः । स्वस्मिन् स्वामिनः पादविन्यास एव हि पादपीठस्यानुग्रह इति भावः । कामविषया(दरा)तिशये हेतुमाह - सङ्कल्पितेऽर्थे विवृतात्मशक्तिमिति । सङ्कल्पिते मन्त्रकुशलैर्देवैः सह सम्मन्त्र्य तैः सम्यक्कल्पिते व्यवस्थापितेऽर्थे परमेश्वरचित्ताकर्षणरूपे विवृता प्रकाशिता आत्मनः शक्तिः सामर्थ्यं येन । हृदयस्थितं कार्यतत्त्वमवधार्य तत्सम्पादननिपुणा हि भृत्याः प्रभूणामादरपदमिति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+उद्वेजयतीति। उद्वेजयत्यपीत्यन्वयः । अङ्गुलिपाणिभागग्रहणं शैत्यभयादसमग्रपादतलार्पणं द्योतयति । अत्र शैत्यदुःखादपि श्रोणिपयोधरदुर्वहत्वदुःखस्य तत्कार्यभूतशीघ्रगतिविरुद्धस्वकार्यसम्पादनेन प्रबलतरत्वमुक्तम्॥११॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 11. शिलीभूत-न शिक्षा अशिलाः अशिला शिला सम्पन्नं शिलीभूतं Ches formation दुर्वहं दुःखेन वोढुं शक्यं दुर्वहं; now see com भार्ताः - i. a. by their weight. ; P. p. p. of ऋ with आ.
+</details>
 </details>
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिवा-कराद् **रक्षति** यो गुहासु  
-लीनं दिवा-भीतम् **इवान्धकारम्**।  
+लीनं दिवा-भीतम् **इवान्ध-कारम्**।  
 क्षुद्रे ऽपि नूनं शरणं प्रपन्ने  
-ममत्वम् उच्चैः-शिरसां सति+इव॥१२॥  
+ममत्वम् उच्चैः-शिरसां सति+इव ॥१२॥  
 +++(र५ अ५)+++
 </details>
 
@@ -618,15 +864,21 @@ And, like the night-bird, spreads the brooding wing
 Safe in the shelter of the Mountain-king,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(12.) Who protects from the sun (the maker of light) in his caves darkness, hiding there for shelter, being as it were afraid of light (like the night-bird); indeed, with the exalted, a feeling of kinship (that he is their own) extends to the lowliest suppliant seeking their protection as to the 
+(most) excellent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दिवाकराद्रक्षति यो गुहासु लीनं दिवाभीतमिवान्धकारम् ।  
-क्षुद्रेऽपि नूनं शरणं प्रपन्ने ममत्वमुच्चैःशिरसां सतीव ॥ 1. 12 ॥ 
+क्षुद्रेऽपि नूनं शरणं प्रपन्ने ममत्वमुच्चैःशिरसां सतीव ॥ 1. 12 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यो दिवाभीतम् इव गुहासु लीनम् अन्धकारं दिवाकरात् रक्षति । उच्चैःशिरसां शरणं प्रपन्ने क्षुद्रऽपि सति इव नूनं महत्त्वम् ।  
+यो दिवाभीतम् इव गुहासु लीनम् अन्धकारं दिवाकरात् रक्षति । उच्चैःशिरसां शरणं प्रपन्ने क्षुद्रऽपि सति इव नूनं महत्त्वम् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -645,6 +897,20 @@ Safe in the shelter of the Mountain-king,
 (विवरणम्) अथ स्तुत्या तस्य वीर्यं सन्धुक्षयन्नाह—
 सर्वमिति । सखे ! एतत् सर्वं त्वयि उपपन्नम् । हे सखे! आदरातिशयद्योतनार्थमिदमामन्त्रणम् । एतत् त्वदुक्तमर्थजातं सर्वं, नैवात्र किञ्चिदपीह्यांतमनुपपन्नमस्तीति भावः । त्वयि उपपन्नं युक्तं, त्वदुक्तं सामर्थ्यं सर्वमपि त्वय्यस्त्येवेत्यर्थः । उपपन्नत्वमेवोपपादयति — मम उभे अस्त्रे इति। विद्येते इति शेषः । के पुनस्ते इत्यत्राह — कुलिशं भवांश्चेति । कुलिशं वज्रम् । तयोरेकमस्त्रं कुलिशम्, एकस्तु भवानेवेत्यर्थः । उभयोर्मध्ये कुलिशस्य न्यूनतामाह — पूर्वं तपोवीर्यमहत्सु कुण्ठमिति । पूर्वं पूर्वोक्तं वज्रं तपोवीर्यं तपश्शक्तिः तेन महत्सु लोकोत्तरेषु । अस्त्रप्रयोगो हि वीर्यवत्सु कर्तव्य इति वीर्यपदप्रयोगः । कुण्ठमशक्तं, तद्विषये गमने स्वार्थसाधने चासमर्थमित्यर्थः । ‘कुण्ठो मन्दः क्रियासु य’ इति सिंहः । कामस्य व्यतिरेकमाह — त्वं सर्वतोगानि च साधकं चेति । त्वं त्वद्रूपमस्त्रं सर्वतोगामि सर्वतः तपोवीर्यमहत्स्वपि गन्तुं शीलमस्येति तथा । साधकं स्वार्थसाधकं च, न केवलं तत्प्राप्तिमात्रसमर्थम्, अपि तु स्वकार्यभूततत्समाधिभङ्गसमर्थं चेत्यर्थः । अस्त्रापेक्षया सर्वतोगमिशब्दस्य साधकशब्दस्य च नपुंसकलिङ्ग(त्व)मित्यवसेयम् । अनेन श्लोकेनानन्यसाध्ये असाध्ये च कर्मण्यहं कुशल इति यत् कामदेवेनोक्तं, तदेवानूदितमित्यवसेयम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+दिवाकरादिति । भीतमिव दिवा गुहासु लीनमित्यन्वयः । क्षुद्रोऽनार्यः । शरणं प्रपत्रे शरणत्वेनात्मानमुपसन्न इत्यर्थः । ममत्वं मदीयमित्यभिमानित्वम् । ममेत्यस्मच्छब्दप्रतिरूपकमव्ययमिति केचित् । अन्ये तु — सर्वेषां प्रायः शब्दानां प्रयोऽर्थाः - स्वरूपं व्यवहार्योऽर्थो बुद्धिश्च । तत्र स्वरूपं यथा - घटशब्दस्य धकारटकारसमुदायः । व्यवहार्योऽर्थो यथा - तस्य पृथुबुध्नोदराकारो मृदादिविकारः । बुद्धिर्यथा - तद्विषया तदाकारा च बुद्धिः । तत्र बुद्ध्यर्थत्वे शब्दशक्तिस्वाभाव्याद् इत्यवच्छिन्नत्वेन वृत्तिगतत्वेन वा केवलं प्रयोगः । यथा घट इति बुद्धिरिति, घटबुद्धिरिति वा, न तु स्वातन्त्र्येण प्रयोगः । तस्मान्ममशब्दस्य ममेति बुद्धिरर्थः, यथा 'निर्मम' इत्यत्र । तया चात्र तद्वाल्ँलक्ष्यते। तस्य भावो ममत्वमिति समर्थयन्ते । उच्चैश्शिरसाम् उन्नतानाम् । सति आयें। अत्र काव्यप्रकाशकृता दूषितम् । तद्यथाउत्प्रेक्षितमपि तात्त्विकेन रूपेण परिवर्जितत्वान्निरुपाख्यप्रख्यम्। तत्समर्थनाय यदर्थान्तरन्यासोपादानं, तद्वालेख्यमिव गगनतलेऽत्यन्तमसमीचीनमिति निर्विषयत्वमेव तस्य, अनुचितार्थतैव दोष इत्युक्त्वा इमं तु श्लोक - मुदाहृत्यात्राचेतनस्य तमसो दिवाकरात् त्रास एव न संभवतीति कुत एव तत्प्रयोजितमद्रिणा परित्राणम्। संभावितेन तु रूपेण प्रतिभासमानस्यास्य न काचिदनुपपत्तिरिति व्यर्थ एव तत्समर्थनायां यत्न इति [ काव्यप्रकाशान्ते ] । तदयुक्तम् । यतः परित्राणं वक्तुं प्रकृतम् । तत्र हेतुत्वेन केवलं भीतिरसंभविनी संभाव्यते । परित्राणं च नासंभवि । तद्धि नाम बाधकनिवारणम् । बाधकश्चात्र तमसोऽर्कालोकः । स च व्यवधीयतेऽस्य पातालकुक्षिकल्पाभिर्गुहाभिरिति ॥ १२ ॥
+२०
+आश्रितवात्सल्यमप्याह-
+कुमारसम्भवे
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 12. दिवाकर - Upapada Tat. दिवा भीतं - There is a side reference to the owl (दिवाभीत which also does not venture ont during day time. ममस्वं --मम इश्यस्य भावः । Fr. मम ( treated as an Avyaya ममेति विभक्तिरूपे निपातः) and त्वम्. (Oan it be originally & compound of मम त्वं thou art mine?) उचैः शिरसां--उच्चैः शिरो येषां ते उच्चैः शिरस : Whoever seeks their protection-whether a good or a bad man-the noble minded regard him as their own and extend their protection to him. Cf. Bg. V. 18, 
+This sl. is quoted in the K. Pr as an instance of अनुचितार्थता दोष or the fault in an Arthántaranyâsa called 'groundlessness' which amounts to improper signification. निर्विषयस्य ( अर्थान्तरन्यासस्य ) अप्युत्प्रेक्षा दूषणमनुचितार्थत्वमेव | Káv. Pradips. अत्र अचेतनस्य तमसो दिवाकरात् त्रास एव न संभवतीति कृत एव तत्प्रयोजितमद्रिणा परित्राणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,7 +918,7 @@ Safe in the shelter of the Mountain-king,
 लाङ्गूल-विक्षेप-विसर्पि-शोभैर्  
 इतस् ततश् चन्द्र-मरीचि-गौरैः।  
 **यस्यार्थ-युक्तं गिरि-राज-शब्दं**  
-कुर्वन्ति **वाल-व्यजनैश् चमर्यः**॥१३॥
+कुर्वन्ति **वाल-व्यजनैश् चमर्यः** ॥१३॥
 +++(अ५)+++
 </details>
 
@@ -691,15 +957,20 @@ Descending clouds hang fondly round to shade
 The blushing beauties of each mountain maid.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(13.) Where the yaks prove his title, the "Lord of the mountains," to be significant by (waving over him) the chauries (in the shape of their tails) as white as the rays of the moon, and having their beauty extended all round by the movements of the tails.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लाङ्गूलविक्षेपविसर्पिशोभिरितस्ततश्चन्द्र मरीचिगौरैः ।  
-यस्यार्थयुक्तं गिरिराजशब्दं कुर्वन्ति वालव्यजनैश्चमर्यः ॥ 1. 13 ॥   
+यस्यार्थयुक्तं गिरिराजशब्दं कुर्वन्ति वालव्यजनैश्चमर्यः ॥ 1. 13 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-चमर्यः इतस्ततः लाङ्गूलविक्षेपविसर्पिशोभैः चन्द्रमरीचिगौरैः वालव्यजनैः यस्य गिरिराजशब्दम् अर्थयुक्तं कुर्वन्ति ।  
+चमर्यः इतस्ततः लाङ्गूलविक्षेपविसर्पिशोभैः चन्द्रमरीचिगौरैः वालव्यजनैः यस्य गिरिराजशब्दम् अर्थयुक्तं कुर्वन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -719,6 +990,17 @@ The blushing beauties of each mountain maid.
 (विवरणम्) अपिच अहं ते सकलमपि वीर्यं जानामीति यदुक्तं, तत्र न केवलमुक्तिमात्रं प्रमाणम्, अन्यैरत्यन्तदुस्साधेऽर्थे मन्नियोगश्चेत्याह-
 अवैमीति । अहं ते सारम् अवैमि । सारं बलम् । ऽसारो बले स्थिरांशे च’ इत्यमरः । अवैमि जानामि । किं तर्हि तत्र प्रमाणमित्यत्राह — अतः खलु अहं त्वां गुरुणि कार्ये नियोक्ष्ये इति । अतः त्वद्वीर्यज्ञानात् । खलुशब्दोऽवधारणे । त्वद्वीर्यज्ञानादेव हेतोरित्यर्थः । नह्यज्ञातशक्तयो भृत्याः प्रभुणा गुरुणि कार्ये विनियुज्यन्त इति भावः । गुरुणि अनन्यसाध्ये कार्ये कर्तव्येऽर्थे नियोक्ष्ये नियोगं करिष्ये । ऽस्वरितञितः कर्त्रभिप्राये( १. ३. ७२ ) इत्यात्मनेपदम् । अस्मदभीष्टसाधनाय हि त्वामहं नियोक्ष्ये, न तु परीक्षार्थमित्यर्थः । न केवलं तव वीर्यवत्त्वमात्रम्, अपि तु
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+२१
+लाङ्गूलेति । लाङ्गूलं बालदण्डः 1 गिरिराजशब्दं बालव्यजनैरर्थयुक्तं चमर्यः कुर्वन्तीति । राजशब्दस्यार्थो हि सामान्येन प्रकृतिषट्कस्वामित्वम् । गिरिराजशब्दस्यापि तद्विशेष एव कश्चिदर्थः । तेनैव हि तस्यार्थयुक्तता युक्तिमती । एवं स्थितेऽत्र स्वार्थचिह्नभूतैर्बालव्यजनैर्गिरिराजशब्दस्यार्थयुक्तत्वकरणमुपचर्यते॥ १३ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 13. बालव्यजनै: These are part of the insignia of royalty. See Rag. III. 16. चमर्थ: - The Chamari is a kind of cow or the Yak of Tartary (Bos Grunnieus ) a deer according to Amara, from the bushy tails of which Châmaras are made. The Chamaris, by waving Chámaras over Himalaya, showed that he was really a King. Cf. व्याधूयन्ते निघुलतरुभिर्मअरीचामराणि । Vik. IV. 4.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -726,7 +1008,7 @@ The blushing beauties of each mountain maid.
 यत्रांशुकाक्षेप-विलज्जितानां  
 यद्-ऋच्छया किं-पुरुषाङ्गनानाम्।  
 दरी-गृह-द्वार-विलम्बि-बिम्बास्  
-**तिरस्करिण्यो जलदा** भवन्ति॥१४॥
+**तिरस्करिण्यो जलदा** भवन्ति ॥१४॥
 +++(र५)+++
 </details>
 
@@ -744,15 +1026,20 @@ Spread on the tranquil pool so sweetly sleep
 The Lotus-flowers upon Himálaya's steep,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(14.) Where the clouds, with their forms accidentally hanging over the entrances to the caverns serving as houses, become the screens for the women of the Kinnaras, shy at their garments being snatched away.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्रांशुकाक्षेपविलज्जितानां यदृच्छया किंपुरुषाङ्गनानाम् ।  
-दरीगृहद्वार विलम्बिम्बीम्बास्तिरस्करिण्यो जलदा भवन्ति ॥ 1. 14 ॥   
+दरीगृहद्वार विलम्बिम्बीम्बास्तिरस्करिण्यो जलदा भवन्ति ॥ 1. 14 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत्र अंशुकाक्षेपविलज्जितानां किम्पुरुषाऽङ्गनानां यदृच्छया दरीगृहद्वारविलम्बिम्बिम्बा जलदाः तिरस्करिण्यो भवन्ति ।  
+यत्र अंशुकाक्षेपविलज्जितानां किम्पुरुषाऽङ्गनानां यदृच्छया दरीगृहद्वारविलम्बिम्बिम्बा जलदाः तिरस्करिण्यो भवन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -764,27 +1051,48 @@ The Lotus-flowers upon Himálaya's steep,
 
 (विवरणम्) ‘कुर्यां हरस्यापि पिनाकपाणेः’(श्लो. १०)इति वदता त्वया मन्नियोगः प्रायेणाङ्गीकृत एवेत्याह-आशंसतेति । वृषाङ्के बाणगतिम् आशंसता त्वया नः कार्यं प्रतिपन्नकल्पम् । वृषाङ्के वृषध्वजे बाणगतिं बाणस्य गतिं प्रवृत्तिम् आशंसता ईषद् ब्रुवता । ईषद्वचनमत्र तदेव देवकार्यमिति निश्चयाभावात् । ‘शंसु स्तुतौ’ इति धातौराङ्पूर्वस्य शत्रन्तामिदं रूपं, न तु ‘आङः शासि इच्छायाम्’ इत्यस्य धातोः, तस्यात्मनेपदित्वात् । यथोक्तं देवेन — “आशंसते स्यादिच्छायां शंसतीति स्तुतौ भवेत् । हिंसायां शसतीच्छायामाशास्ते शास्ति शासने ॥” इति । त्वया भवता नः कार्यं हरवशीकरणरूपं प्रयोजनं प्रतिपन्नकल्पम् अङ्गीकृतप्रायं, न तु सर्वथैवाङ्गीकृतम्, अस्माभिरनुक्तत्वात् । अत एवाह— निबोधेत्यादिना । यज्ञांशभुजाम् इदानीम् उच्चैस्तराम् ईप्सितम् अर्थम् अत्र निबोध।(?) अनेन तारकासुरनिमित्तयज्ञविप्लवप्रवृत्त्यर्थोऽयं प्रयास इति सूचितम्। अत एवाह—इदानीमिति। प्रवृद्धतारकासुरोपद्रवेऽस्मिन् काले । उच्चैस्तरामिति ईप्साविशेषणम् । सातिशयमीप्सितमित्यर्थः । अर्थं प्रयोजनम् अत्र वृषाङ्के विषये निबोध जानीहि । ‘बुध अवगमने’ इति धातोर्लोटि रूपम् । सर्वदा सर्वविषयाणामीप्सितानामस्माकं त्वमेव साधकः । इदानीमत्यन्तीप्सितोऽर्थः परमेश्वरविषय इत्यवगच्छेत्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+यत्रेति । आक्षेपो हरणम् । यदृच्छया सङ्गत्या । बिम्बं शरीरम् । 'बिम्बोऽस्त्री मण्डलसमप्रतिमामुखलक्ष्मसु प्रतिबिम्बे तत्प्रकृतौ' इति यादवः । तिरस्करिण्यो
+२२
+कुमारसम्भवे
+यवनिकाः । अत्र लज्जया गुह्यगूहनाय करतलेषु व्यापार्यमाणेषु दैवोपनतेन जलदरोधतमसा समीहितसौकर्यमिति समाधिरलङ्कारः प्राधान्येन ध्वन्यते ॥ १४ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 14. अंशुक - अंशून सूत्राणि कायति or अंशवः विषयोऽस्य (अंशु+क) s thin garment of fine texture. For अंशुकाक्षेप of Meg. II. 7. यदृच्छया-या ऋच्छा अभिप्रायः (wish ) यदृच्छा तथा a Tat, of the मयूरव्यंसकादि class; accidentally ; hence without any effort on 
+(8) 
+the part of the women. 
+तिरस्करिण्यः - तिरस्करोतीति ( णिनिः ), तिरस्कियतेऽनया ( ल्युट् ) इति बा. There is no Vriddhi, by the परिभाषा - संज्ञापूर्वको विधिरनित्यः.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भागीरथी-निर्झर-सीकराणां  
 वोढा मुहुः कम्पित-देवदारुः।  
-**यद्-वायुर्** अन्विष्ट-मृगैः किरातैर्  
-**आसेव्यते** भिन्न-शिखण्डि-बर्हः॥१५॥
+**यद्-वायुर्** अन्विष्ट-मृगैः किर्-आतैर्  
+**आसेव्यते** भिन्न-शिखण्डि-बर्हः ॥१५॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(15.) From which the wind, which bears along with it the spray of the current of the Ganges and which ever and anon shakes the Devadârus (gods, trees) is enjoyed by the hunters who have done stalking the deer, agitating as it does the peacock's feathers (attached by them to their waists).
+</details>
+
 <details><summary>मूलम्</summary>
 
 भागीरथीनिर्झरसिकराणां वोढा मुहमः कम्पितदेवदारुः ।  
-यद्वायुरन्विष्टमृगैः किरातैरासेव्यते भिन्नशिशण्डिबर्हः ॥ 1. 15 ॥   
+यद्वायुरन्विष्टमृगैः किरातैरासेव्यते भिन्नशिशण्डिबर्हः ॥ 1. 15 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-भागीरथीनिर्झरसीकराणां वोढा मुहुः कम्पितदेवदारुः भिन्नशिखण्डिबर्हः यद्वायुः अन्विष्टमृगैः किरातैः आसेव्यते ।  
+भागीरथीनिर्झरसीकराणां वोढा मुहुः कम्पितदेवदारुः भिन्नशिखण्डिबर्हः यद्वायुः अन्विष्टमृगैः किरातैः आसेव्यते ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -803,12 +1111,26 @@ The Lotus-flowers upon Himálaya's steep,
 अमी इति । अमी देवाः जयाय हरस्य वीर्यप्रभवं सेनान्यम् उशन्ति हि। अमी देवाः, ये त्वत्प्रसादकाङ्क्षयात्र तिष्ठन्तः । जयाय तारकासुरविजयाय हरस्य जगत्संहर्तुः परमेश्वरस्य । अनेन तत्सुतस्य शत्रुनिग्रहसामर्थ्यं ध्वन्यते । वीर्यप्रभवं वीर्याद् रेतसः प्रभव उद्भवो यस्य तं सेनान्यं सेनानायकम् उशन्ति इच्छन्ति । ऽवश कान्तौऽ इति धातुः । ऽग्रहिज्या-ऽ(६.१.१६) इत्यादिना संप्रसारणम् । अस्यार्थस्य पूर्वोक्तमर्थं प्रत्युपपादकत्वं द्योतयितुं हिशब्दः । अत्र किं मया कर्तव्यमित्याह - स च त्वदे-
 केषुनिपातहार्य इति । सः हरः । चशब्देनास्य चित्ताकर्षणमन्यैरशक्यमिति द्योत्यते । सोऽपीत्यर्थः । त्वदेकेषुनिपातहार्यः त्वया ऽएकस्यैवेषोर्निपातेन निपतनेन हार्यः हर्तुं शक्यः । एकशब्देनात्र त्वया सुकरोऽयमर्थ इति द्योत्यते । चशब्दोक्तं हरस्य विशेषमेवाह - ब्रह्माङ्गभूरिति । ब्रह्मा सकलजगन्निर्माणकर्मठो विधिरेवाङ्गभूस्तनयो यस्य स तथा । श्रुतिप्रसिद्धश्चायमर्थः । वक्ष्यति च - ऽयमामनन्त्यात्मभुवोऽपि कारणमिऽति । पुराणपुरुषे तस्मिन्नन्ये प्रयासा निरर्थका एवेत्यर्थः । पुनरपीदानीमस्ति विशेष इत्याह - ब्रह्मणि योजितात्मेति । ब्रह्मणि परमात्मनि योजितः एकीभावमापादितः आत्मा जीवात्मा येन स तथा । जीवपरैक्यमवगम्य स्थित इत्यर्थः । अनेन तपोवीर्यमहत्त्वमुक्तम्। तेन चान्यैरसाध्यत्वं द्योत्यते। मदनेन साध्यत्वं तु ऽत्वं सर्वतोगामि च साधकं चऽ (श्लो.१३) इत्यत्रोक्तम् ॥
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+भागीरथीति। मुहुः सद्यः । 'पौनःपुन्ये भृशार्थे च सद्योर्थे स्यान्मुहुः पदम्' इत्यजयः। अत्रेदं च प्रमाणं 'भित्त्वा सद्यः किसलयपुटं देवदारुद्रुमाणाम्' (१०५) इति प्रयोगः । यद्वायुर्यत्सम्बन्धी वायुः। अन्विष्टमृगैरिति श्रमस्य विभावः, वायुसेवनमनुभावः । भिन्न इतस्ततो विकीर्णः शिरोभूषणं शिखण्डिबर्हो यैः ॥ १५ ॥
+प्रथमः सर्गः
+२३
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 15. भागीरथी - भगीरथस्येयः तस्येदमित्यण् ; so called becanse the river was brought down from heaven by Bhagiratha. edtsoqi àçı-This leads to the inference that the breeze was cool. are:-drops of water scattered by the wind; शीकरोम्बुकणाः सृताः । Amara. According to some सीकर also. sfaggi: faua:—The Kirâtas are hill men living by hunting and clad in a dress made of peacock's feathers. In the P'uránas they are mentioned along with the Mlechchhas and are described to be of a dark complexion, dwarfish in stature, with short arms and legs, projecting chin, broad flat nose, red eyes and twany hair. In some passages they are described as fierce bow-men, clad in hides and living upon fruits and rootsFraga-According to some commentators, Agitating the feathers of the peacocks (in the forests.) This sense is perhaps better. 
+The peacocks are particularly mentioned because they have a long plumage which can be easily acted upon by the wind. It also indicates the abundance of peacocks on the mountain and explains why the breeze was gentle. The wind having met with obstruction from the peacocks' feathers in its passage lost some of its force and became gentle. We have thus three different epithets to indicate respectively that the breeze was cool, fragrant and gentle. कविसमये वायुविविधा वर्ण्यत । शीतो मन्दः सुरभिश्व । भागीरथीस्पर्शाच्छीतः । Zagramafcgrin: 1 fuzimajosfq=sapna: 1 cf. Rag. I. 38, II. 13; Sak. III. 5. ( शक्यमरविन्दसुरभिः कणवाही मालिनीतरङ्गाणाम् । ... 947:0). Malli, says that the hunters wore girdles of peacocks' feathers round their waists to accelerate their motion and the wind broke through them. How far the feathers could have quickened their motion is a question. Perhaps the Kirátas wore the feathers for the sake of ornamentation. 
+सप्तर्षि०
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सप्तर्षिहस्तावचिता वशेषाण्यधो विवस्वान्परिवर्तमानः ।  
-पद्मानि यस्याग्रसरोरुहाणि प्रबौधयत्यूर्ध्वमुखैर्मयूखैः ॥ 1. 16 ॥   
+सप्तर्षि-हस्ता-वचिता वशेषाण्यधो विवस्वान् परिवर्तमानः ।  
+पद्मानि यस्याग्रसरोरुहाणि प्रबौधयत्यूर्ध्वमुखैर् मयूखैः ॥ 1. 16 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,15 +1144,20 @@ And when the Sun pours forth his morning glow
 In streams of glory from his path below,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(16.) Whose lotuses, growing in the lakes on the highest summits and left after being collected by the hands of the seven sages, the sun, moving on a lower level, blossoms by rays shooting upwards.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सप्तर्षिहस्तावचिता वशेषाण्यधो विवस्वान्परिवर्तमानः ।  
-पद्मानि यस्याग्रसरोरुहाणि प्रबौधयत्यूर्ध्वमुखैर्मयूखैः ॥ 1. 16 ॥   
+पद्मानि यस्याग्रसरोरुहाणि प्रबौधयत्यूर्ध्वमुखैर्मयूखैः ॥ 1. 16 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सप्तर्षिहस्ताऽवचिताऽवशेषाणि यस्य अग्रसरोरुहाणि पद्मानि अधः परिवर्तमानः विवस्वान् ऊर्ध्वमुखैः मयूखैः प्रबोधयति ।  
+सप्तर्षिहस्ताऽवचिताऽवशेषाणि यस्य अग्रसरोरुहाणि पद्मानि अधः परिवर्तमानः विवस्वान् ऊर्ध्वमुखैः मयूखैः प्रबोधयति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -848,6 +1175,27 @@ In streams of glory from his path below,
 ननु मया हरः कस्या योषितो वशं नेतव्य इत्याह-
 तस्मा इति̍। हिमाद्रेः तनूजां तस्मै रोचयितुं यतस्व। हिमाद्रेः हिमवतः तनूजां पुत्रीम् । अनेनाभिजात्ययुक्ततया पार्वत्याः परमेश्वरयोग्यता दर्शिता। तस्मै हराय । ऽरुच्यर्थानां प्रीयमाणःऽ (१.४.३३) इति सम्प्रदानसंज्ञा । रोचयितुं हरस्य तस्यां रुचिमुत्पादयितुमित्यर्थः। यतस्व यत्नं कुरु । ननु किमर्थं यतस्वेत्युक्तं, न रोचयेति । अत आह - यतात्मन इति । यतः संयतः आत्मा अन्तःकरणं येन तस्मै । विषयव्यावृत्तचित्तायेत्यर्थः । स्वगुणैरपि पार्वत्याः परमेश्वरयोग्यतामाह - प्रयतामिति । परिशुद्धान्तःकरणामित्यर्थः । किमर्थमस्यामन्यस्यां रुचिं नोत्पादयेयम्, अत आह - योषित्सु तद्वीर्यनिषेकभूमिः सा एव क्षमा इति आत्मभुवा उपदिष्टमिति। योषित्सु स्त्रीषु तस्य हरस्य वीर्यनिषेकस्य रेतस्सेचनस्य भूमिः अधिकरणं सा पार्वत्येव क्षमा योग्या, नान्याः स्त्रियः । स्त्रीणां मध्ये सैवै हरवीर्यनिषेकाधिकरणत्वयोग्येत्यर्थः । नन्वत्र किं प्रमाणमित्यत्राह - इत्यात्मभुवोपदिष्टमिति । साक्षात् परमेष्ठिनैवोपदिष्टोऽयमर्थ इत्यर्थः । नास्य कदाचिदप्यन्यथात्वं भविष्यतीति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+सप्तर्षीति । अवशिष्यत इत्यवशेषः । कर्मणि घञ्। 'त्रिष्वन्यत्रोपयुक्तत' इति केशवस्वामिवचनादुपयुक्तादन्यदभिदधानस्य शेषशब्दस्य विशेष्यलिङ्गत्वमवसेयम् । हस्तशब्दः स्वयङ्ग्रहणेनादरं द्योतयति । सप्तर्षीत्यादिपदेन विशिष्टोपयोगित्वमुक्तम् ।२४
+कुमारसम्भवे
+अथवा सप्तर्षिहस्तावचिताविति निमित्तसप्तमी । अशेषाणीति बोधनस्य प्रायत्निकत्वं ध्वनितम्। सप्तर्षिस्थानस्य सूर्यादुपरिवर्तित्वादियमुक्तिः । वक्ष्यति च नित्यमर्काच्च सोमाच्च परमध्यास्महे पदम्' (कुस. ६.१९) इत्यादि ॥ १६ ॥
+औन्नत्यमाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 16. -The names of the seven Rshis generally given are - मरीचिरत्रिः पुलहः पुलस्त्यः क्रतुरङ्गिराः । वसिष्ठश्व महाभागाः समेते agg: Bar: 11 The Kálikâ P. enumerates them thus-qवसिष्ठश्व विश्वामित्रोथ गोतमः । जमदग्निर्भरद्वाज एते सप्तर्षयो मताः ॥ They are described as fazfgfoga: Cf. Pratâpamártanḍaमरीचिरङ्गिरा अत्रिः पुलस्यः पुलहः क्रतुः । वसिष्ठश्वेति सप्तैते ज्ञेयाश्वित्रfafor: In the S'atapatha Bráh, and elsewhere they are(9) 
+उत्तमान्यरुणः प्रातर्म- 
+महान् ॥ 
+From (weaving a 
+mentioned as कश्यपोत्रिर्भरद्वाजो विश्वामित्रांथ गोतमः । जमदग्निर्वसिष्ठश्व ¤ÃÀ #qy: egar: 1 In another list Daksha is substituted for Vasistha. Astronomically represented the seven Rahis form the constellation Ursa Major or the Great Bear. The Rebis pluck the flowers for offering worship after they bathe in the Ganges. ('f our note on V. 37. हस्ताव० केचिदवचितावित्यत्र पदभङ्गं कुर्वन्ति हस्तावचिती अशेषाणि । तत्र चर्मणि द्वीपिनं हन्तीतिवत् 
+(1.) e. निमित्ते सप्तमी । But this is far-fetched. " 
+ध्यमानि च भास्करः । प्रबोधयति पद्मानि अधमान्यातपो Jin.'s com, as quoted by D. fasa-fañas varied garment of light or rays) or faatfæ rays з14¤ efa. wy: qiadna:-The late V. S. Chiplunkar finds fault with Malli.'s explanation and says that the peaks of the Him. need not be supposed to be above the sun's course. According to him the poet describes the sun who is yet below the horizon as touching the lotuses with his slanting rays and so causing them to bloom. (See Kavi, P. pp. 49, 50). Mr. Deshpande, too, endorses this view. But I think, Malli, gives us the poet's meaning. We in modern times may well be shocked at what might appear to be an extraordinary high flight of the poet's imagination. But in such cases, before we pronounce our judgment, we must look to the ideas that prevailed when a particular poet lived. In the first place to make the sun below the horizon emit rays that could reach the top of the mountain and not on the mountain itself, while there is no ground for such a supposition. Secondly such a description would apply more or less to any other monutaiu. Thirdly such descriptions are not rare. In the Van, P. of the Mah, Bhår. we are told that the mountain Vindhya also, in jealousy of Meru, once rose so high as to obstruct the path of the Sun and other heavenly bodies and the gods had to request Agastya to check the upward progress of the mountain. See our notes on Rag. VI. 61. Here the poet follows the Purâņas which confounded the mountain Himálaya with Meru and transferred their characteristics to either. Thus the Ganges is described as falling on the tops of both; the Gandharvas &c. are said to reside on both and so on. See our note on Meru, Supra I. 2. The course of the sun is described as below that of the Saptarshis. Cf. infra. अधःप्रस्थापिताश्वेन समावर्जितकेतुना । सहस्रcheer aigragonegatigar: « VI. 7). The seven Rahis pluck the lotuses in the lakes on the highest peaks (TE— 
+(10) 
+otherwise this will lose its propriety) of the Himalayas. Therefore the path of the sun must be below the peaks. See Prof. Tilak's A. II. V. p. 147.
+</details>
 </details>
 
 ## प्रतिष्ठा, परिवारः
@@ -855,7 +1203,7 @@ In streams of glory from his path below,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-+++(सोमादि-)+++यज्ञाङ्ग-योनित्वम् **अवेक्ष्य यस्य**  
++++(सोमादि-)+++ यज्ञाङ्ग-योनित्वम् **अवेक्ष्य यस्य**  
 सारं धरित्री-धरण-क्षमं च।  
 **प्रजापतिः** कल्पित-यज्ञ-भागं  
 **शैलाधिपत्यं** +++(अस्यास्त्व् इति)+++ स्वयम् **अन्वतिष्ठत्** ॥१७॥
@@ -863,15 +1211,23 @@ In streams of glory from his path below,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(17.) On observing him as the source of sacrificial requisites, and his strength as capable of holding up the earth,
+
+(3) 
+the Lord of creation himself conferred on him the sovereignty of the mountains with a share in the sacrificial offerings attached to it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यज्ञाङ्गयोनित्वमवेक्ष्य यस्य सारं धरित्रीधरणक्षमं च ।  
-प्रजापतिः कल्पितयज्ञभागं शैलाधिपत्यं स्वयमन्वतिष्ठत् ॥ 1. 17 ॥   
+प्रजापतिः कल्पितयज्ञभागं शैलाधिपत्यं स्वयमन्वतिष्ठत् ॥ 1. 17 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यस्य यज्ञाऽङ्गयोनित्वं धरित्रीधरणक्षमं सारं च अवेक्ष्य प्रजापतिः स्वयं कल्पितयज्ञभागं शैलाधिपत्यम् अन्वतिष्ठत् ।  
+यस्य यज्ञाऽङ्गयोनित्वं धरित्रीधरणक्षमं सारं च अवेक्ष्य प्रजापतिः स्वयं कल्पितयज्ञभागं शैलाधिपत्यम् अन्वतिष्ठत् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -891,6 +1247,38 @@ In streams of glory from his path below,
 ननु हिमाद्रौ वर्तते सा पार्वती, हरस्तु कैलासशिखरे। अतः कथं तयोः परस्परसन्दर्शनोपपत्तिः, कथं वा च परस्परसन्दर्शनेन विना रुचिमुत्पादयेयमित्यत्राह-
 गुरोरिति। नगेन्द्रकन्या अधित्यकायां तपस्यन्तं स्थाणुं गुरोः नियोगाद् अन्वास्ते इति मया अप्सरसां मुखेभ्यः श्रुतं च। नगेन्द्रकन्या पार्वती अधित्यकायां हिमवच्छिखरे। ऽउपत्यकाद्रेरासन्ना भूमिरूर्ध्वमधित्यकाऽ इत्यमरः। तपस्यन्तं तपश्चरन्तं स्थाणुं हरं गुरोः पितुः नियोगाद् निदेशाद् अन्वास्ते उपास्ते इति उक्तप्रकारेण अप्सरसामप्सरःस्त्रीणां मुखेभ्यः, अप्सरसां वचनादित्यर्थः। बहूनामप्सरसां मुखेभ्यो बहु श्रुतमिति बहुवचनस्यार्थः। इदं च निर्णये हेतुः। चकारः पूर्वोक्तसमुच्चयार्थः। नन्वनृतवादिन्यो हि स्त्रियः, अतः कथं तद्वचस्सु विश्वासः। अत आह-सः वर्गः मत्प्रणिधिः इति। स वर्गः अप्सरसां गणः मत्प्रणिधिः मम प्रणिधिः गूढपुरुषः। ऽयथार्हवर्णः प्रणिधिरपसर्पश्चरः स्पशऽ इत्यमरः। चारवचस्सु विश्वासो युक्त एव, ऽचारैः पश्यन्ति राजानऽ इत्युक्तत्वात्।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+यज्ञाङ्गेति । यज्ञाङ्गानि सोमलताप्रभृतीनि । अत्र पुराणवचनं ज्ञापकं -
+हिरण्यगर्भो भगवान् व्याजहार हरिं प्रति । देवतानां मुनीनां च समक्षं सर्वसाक्षिणम् ॥ अस्य देवस्य वामाङ्गाज्जातस्त्वमनया सह । दक्षिणाङ्गात् समुद्भूत सृष्ट्यर्थं जगतामहम् ॥ यज्ञाङ्गार्थं मया सृष्टो हिमवानचलेश्वरः । इति ।
+२५
+सारो बलम् । कल्पितो हस्तिरूपो यज्ञभागो येन । अत्र किल श्रुतिः प्रमाणम् । स्वयं आत्मना। अन्वतिष्ठद् अन्तर्भावितण्यर्थः प्रयोगः । 'अनुष्ठितानन्तरजाविवाहः ' (रघु. ७.३२) इतिवत्। यज्ञाङ्गयोनित्वाद् यज्ञभागं कल्पयित्वा तस्य साराधिकत्वाच्छैलाधिपत्यं प्रजापतिः स्वयमनुष्ठापितवानित्यर्थः । हिमवन्तमधिष्ठाय प्रजापतिः स्वयं शैलाधिपत्यमनुष्ठितवानिति पुराणवचनविरुद्धम् । तद् तथा ब्रह्माण्डे —
+शैलानां हिमवन्तं च नदानामथ सागरम् ।
+गन्धर्वाणामधिपतिं चक्रे चित्ररथं विधिः ॥ इति ।
+अत्र प्रकरणे 'यं सर्वे' त्यादिना
+स्वजातिश्रेष्ठत्वम्,
+'अनन्तरत्ने'-
+लाङ्गूले त्यादिना
+च
+रत्नसम्पद्,
+'आमेखलमि' त्यादिना सर्वकालसुखत्वं,
+'दिवाकरादि त्यादिना संश्रितरक्षणं,
+त्यादिनाभिगम्यत्वं 'पदं तुषारे' त्यादिना
+'सप्तर्षी' त्यादिना तुङ्गत्वं, 'यज्ञाङ्गे' त्यादिना देवत्वमैश्वर्यं च इतरैस्तु श्लोकैर्यथासम्भवं शृङ्गाराङ्गभूतपदार्थवत्तया रमणीयत्वं चोक्तम्॥ १७॥
+देवत्वमैश्वर्यं चाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 17. -The essential things at a sacrifice, such as the Soma plant, a Khadira post. Palâs'a sticks and others. arafa-Brahmâ. The name, however, is commonly applied to the ten patriarchs, the sons of Brahmâ, sprung from the different parts of his body while engaged in medidation, viz. मरीचिरत्र्यङ्गिरसी पुलस्त्यः पुलहः कतुः । भृगुर्वसिष्ठो वक्षश्व दशमस्तत्र नारदः ॥ B. P. III. 2. 22. See Manu, I 32. कल्पियज्ञभागं - This shows that the mountain was raised to the rank of the gods entitled to a share of the oblations offered at a sacrifice. 
+Sl. 
+• 
+(18.) İtag:-Because one of the three mind-born daughters of the Pitrs was given in marriage to Meru. fr- 
+मानसी The idea is something like that of the production of Minerva from the brain of Jupiter.' B. K. fi-The Pitṛs, as divine beings, possessed the power of creating with an effort of the mind alone; originally probably the deified ancestors of men to whom S’rádhas were offered and balls of rice presented. Seven Olasses of these are mentioned :अग्निष्वात्ताः सोमपाश्च हवि###789971: | Berfoài affez enega: faat: egen: || In the Veda पितृ is an epithet of बृहस्पति, वरुण, प्रजापति and ospecially of the heaven or sky. See note on fagot, infra. II. 14. faguri पितॄणां कम्यां - The Pitris meant are अग्निष्वात्त and बर्हिषद ; by them स्वभा had two daughters, both well acquainted with theological truth, given to meditation and accomplished in perfect wisdom. Mená became the wife of Himalaya and Dhárini was married to Meru, V. P.) fear?—Here fèqla may mean 'stability, perpetuality of the family by begetting progeny), cf. vanê geistai Rag. I. 7, 69; or the observance of duties proper for & family, मेन मेना, derived from मन् ; the other form मेनका (see com.) is ataw ( used in the Veda); if used in ordinary language it must be taken as a word of the gate class. 'छन्दसीति मनकेत्यपि भाषायां न प्राप्नोति । यदि स्विष्यते पूबोदरादित्वादविव्यति । Kaiyata. मुनीनामपि माननीयां - This shows that Mená was superior to the Munis by her Yaugic and ascetic practices. It was thus from her mother that Pârvati got the power both physical and mental to practise the kind of hard penance she did to propitiate S'iva. See infra. V. 28, 29. - 
+(11) 
+रूपां - अनुगतं रूपमस्या अनुरूपा आत्मनोनुरूपा आ० ताम् उपयेमे --यम् with 3 is Atm. in the sense of marrying or accepting in general. See Malli. Mark the alliterations in this Sloka.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,7 +1286,7 @@ In streams of glory from his path below,
 स मानसीं मेरु-सखः पितॄणां  
 कन्यां कुलस्य स्थितये स्थितिज्ञः।  
 **मेनां** मुनीनाम् अपि माननीयाम्  
-आत्मानुरुपां **विधिनोपयेमे**॥१८॥
+आत्मानुरुपां **विधिनोपयेमे** ॥१८॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -930,15 +1318,20 @@ Crowned with all bliss and beauty were the pair.
 He passing glorious, she was heavenly fair;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(18.) To maintain the continuity of his line, he, a kinsman of Meru, knowing rectitude, married, according to (proper) rites, Mená, the mind-born daughter of the Pitrs, equal to himself and respected of the sages.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स मानसिं मेरुसखः पितॄणां कन्यां कुलस्य स्थितये स्थितिज्ञः ।  
-मेनां मुनीनामपि माननीयामात्मानुरुपां विधिनोपयेमे ॥ 1. 18 ॥  
+मेनां मुनीनामपि माननीयामात्मानुरुपां विधिनोपयेमे ॥ 1. 18 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-मेरुसखः स्थितिज्ञः स पितॄणां मानसीं कन्यां मुनीनाम् अपि माननीयाम् आत्माऽनुरुपां मेना कुलस्य स्थितये विधिना उपयेमे ।  
+मेरुसखः स्थितिज्ञः स पितॄणां मानसीं कन्यां मुनीनाम् अपि माननीयाम् आत्माऽनुरुपां मेना कुलस्य स्थितये विधिना उपयेमे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -955,6 +1348,20 @@ He passing glorious, she was heavenly fair;
 
 (विवरणम्) प्रकृतमुपसंहरतितदिति । तत् त्वं सिद्धयै गच्छ । तद् यस्मात् सेनानीलाभरूपं देवकार्यं पार्वतीपरमेश्वरसङ्गममात्रलभ्यं, पार्वती च पितृनियोगात् परमेश्वरसन्निधावेव वर्तते, तस्मादित्यर्थः । अनेन सिद्धेः कालप्राप्तिरुक्ता । सिद्धयै कार्यसिद्धयर्थं गच्छ गमनं कुरु । त्वद्गमनं सिद्धये भूयादित्याशीर्वांदोऽनेन वाक्येन विवक्षितः । ऽअनुग्रहं संस्मरणप्रवृत्तमिच्छामि संवर्धितमाज्ञया तेऽ (श्लो. ३) इत्यत्राभ्यर्थितामाज्ञामेव करोति-देवकार्यं कुरु इति । देवानां कार्यं देवकार्यम् । तच्च परमेश्वरवशीकरणरूपम् । कुरु विधेहि । ननु यदि देवसन्निधावेव देवी विद्यते, तर्हि सा स्वभावसुभगया निजशरीरसुषमयैव देवहृदयमाक्रष्टुं क्षमा किमस्मद्गमनेन । अत आह-अर्थान्तरभाव्य एवायम् अर्थः उत्तमं प्रत्ययं त्वाम् अपेक्षत इति । अर्थान्तरभाव्यः अर्थान्तरेण त्वद्व्यतिरिक्तेन देवीसन्निधानादिलक्षणेन भाव्य उत्पाद्य एव सन्नपि । एवशब्दः कामदेवस्य प्रयासाधिक्यं वारयति । अयं हरवशीकरणरूपः अर्थः प्रयोजनम् । ऽअर्थोऽभिधेयरैवस्तुप्रयोजननिवृत्तिष्विऽत्यमरः । (उत्तमं प्रकृष्टं प्रत्ययं हेतुम् । ऽप्रत्ययोऽधीनशपथज्ञानविश्वासहेतुषुऽ इत्यमरः ।) त्वाम् अपेक्षते आकाङ्क्षते । हरचित्ताकर्षणरूपं देवकार्यं देवीसन्निधानादिभिः साध्यमपि उत्कृष्टकार (णे ? णार्वे) न त्वां प्रतिपालयतीत्यर्थः । त्वत्प्राप्य-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+स इति । मुनीनामपि माननीयां ब्रह्मवादयोगवत्तया । अत्र श्रीविष्णुपुराणवचनं -
+पितरौ ब्रह्मणा सृष्टां व्याख्याता ये मया तव। अग्निष्वात्ता बर्हिषदो नाग्नयः साग्नयश्च ये ॥
+तेभ्यः स्वधासुता जज्ञे मेना वैतरणी तथा ।
+ते उभे ब्रह्मवादिन्यौ योगिन्यौ चाप्युभे द्विज ! ॥ इति ।
+तस्या मानसीत्वे ब्रह्माण्डवचनं-
+प्रथमः सर्गः
+तेषां तु मानसी कन्या मेना नाम महागिरेः ।
+पत्नी हिमवतो यस्याः पुत्रो मैनाक उच्यते ॥ इति ।
+२७
+कुलस्य स्थितये, न तु कामाय । अनेनातिसत्त्वोत्तरत्वादस्य शान्तनायकत्वम् अस्याश्च मुनीनामपि माननीयत्वेन द्योतितम्। अत एवात्मानुरूपामित्युक्तिः । स्थितिर्मर्यादा, गृहीतविद्येन गुरुकुलनिवृत्तेन गार्हस्थ्यमङ्गीकार्यमिति या शास्त्रमर्यादा तस्या अभिज्ञः । विधिना शास्त्रतः । एवञ्च सदपत्येन कुलस्थितिः स्यात् । मेरुसख इत्यनेन वरणसंविधानादिषु तत्सहायत्वमुक्तम्॥ १८॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -962,7 +1369,7 @@ He passing glorious, she was heavenly fair;
 काल-क्रमेणाथ तयोः प्रवृत्ते  
 स्वरुप-योग्ये **सुरत-प्रसङ्गे**।  
 मनोरमं यौवनम् उद्वहन्त्या  
-**गर्भो ऽभवद्** भूधरराजपत्न्याः॥१९॥
+**गर्भो ऽभवद्** भूधर-राजपत्न्याः ॥१९॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -973,15 +1380,21 @@ Swiftly the seasons, winged with love, flew on,
 And made her mother of a noble son—
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(19.) In course of time, as they began to enjoy connubial life worthy of their respective) charms, the consort of the Mountain-lord, possessed of charming youth, conceived a 
+child.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालक्रमेणाथ तयोः प्रवृत्ते स्वरुपयोग्ये सुरतप्रसङ्गे ।  
-मनोरमं यौवनमुद्वहन्त्या गर्भेऽवद्भूधरराजपत्न्याः ॥ 1. 19 ॥  
+मनोरमं यौवनमुद्वहन्त्या गर्भेऽवद्भूधरराजपत्न्याः ॥ 1. 19 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अथ कालक्रमेण तयोः स्वरुपयाग्ये सुरतप्रसङ्गे मनोहरं यौवनम् उद्वहन्त्याः भूधरराजषत्न्याः गर्भः अभवत् ।  
+अथ कालक्रमेण तयोः स्वरुपयाग्ये सुरतप्रसङ्गे मनोहरं यौवनम् उद्वहन्त्याः भूधरराजषत्न्याः गर्भः अभवत् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1000,14 +1413,20 @@ And made her mother of a noble son—
 अस्मिन्निति । सुराणाम् अस्मिन् विजयाभ्युपाये तवैव अस्त्रगतिः नाम । सुराणां देवानाम् अस्मिन् इदानीं विचार्य कल्पिते विजयाभ्युपाये विजयस्तारकासुरजयः, तत्राभ्युपायश्च सेनानीलाभाय परमेश्वरचित्ताकर्षणं, तत्र । तवैवास्त्रगतिः अस्त्राणां प्राप्तिः, नान्येषामित्यर्थः । नामशब्दः सम्भावनायाम् । अस्मिन् कर्मणि तवैवास्त्रगतिः सम्भाव्यत इत्यर्थः । ततः किमित्यत्राह — त्वं कृती । कृती धन्य इत्यर्थः । धन्यत्वमेवोपपादयति — अनन्यसाधारणमेव कर्म अप्रसिद्धमपि पुंसां यशसे इति । अन-
 न्यसाधारणम् अन्येषां साधारणं समानं न भवतीति अनन्यसाधारणम् । एवशब्दः साधारणत्वलेशस्याप्यभावमाह । अन्यैः कदाचिदपि कर्तुमशक्यं कर्मेत्यर्थः । अप्रसिद्धं प्रसिद्धिरहितमपि पुंसां पुरुषाणां यशसे यशः सम्भावयितुं समर्थं भवतीत्यर्थः । अप्रसिद्धं यत्किञ्चित् कर्मापि तस्यैव तत्र सामर्थ्यमिति व्यवस्थिते सति तां यशस्करं भवति । परमेश्वरचित्ताकर्षणलक्षणमिदं तु कर्मान्यैर्दुष्करं सुप्रसिद्धं चेति भवानतिमहतो यशसो भाजनं भविष्यत्येवेति भावः ।
 </details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 19. कालक्रमण – May better be taken with गर्भोऽभवत्. The Inst. is explained by the Vártiks प्रकृत्यादिभ्य उपसंख्यानम् on कर्तृकरणयोस्तृतीया । Pán II. 3. 18. 
+स्वरूप० -स्वरूप or सौन्दर्य includes the idea of bodily make also. The second sense given by Malli. does not seem to be natural. मनोरमं - The Commentator अवचूरि as quoted by D. says - मनोरमाभिधानं यौवनम् । कामं मनोरमं चैव जवरं जावरं तथा । चतुर्धा यौवनं मोक्तं कामशास्त्रविशारदेः ॥ यौवनं -f1. युवन् + अ (अण्).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **असूत** सा नाग-वधू+उपभोग्यं  
 **मैनाकम्** अम्भो-निधि-बद्ध-सख्यम्।  
-क्रुद्धेऽपि पक्षच्छिदि वृत्र-शत्राव्  
-अ-वेदना-ज्ञं कुलिश-क्षतानाम्॥२०॥  
+क्रुद्धे ऽपि पक्षच्छिदि वृत्र-शत्राव्  
+अ-वेदना-ज्ञं कुलिश-क्षतानाम् ॥२०॥  
 +++(र५)+++
 </details>
 
@@ -1028,15 +1447,22 @@ He fled to Ocean, powerful to save,
 And hid his glory 'neath the friendly wave.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(20.) 
+She gave birth to Maináka, who wedded a Nága damsel, who contracted friendship with the ocean (to hide himself in) and who never experienced the pain of the wounds made by the thunderbolt even when the foe of Vitra, the cleaver of pinions, was enraged. 
+Then the chaste Satf, the daughter of Daksha and the former wife of Bhava (S′iva ), who, driven by the insult offered by her father (to her lord) had abandoned her body by (means of) yoga, resorted to the Mountain's consort for rebirth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 असूत सा नागवधूपभोग्यं मैनाकमम्भोनिधिबद्धसख्यम् ।  
-क्रुद्धेऽपि पक्षच्छिदि वृत्रशत्राववेदनाज्ञं कुलिशक्षतानाम् ॥ 1. 20 ॥  
+क्रुद्धेऽपि पक्षच्छिदि वृत्रशत्राववेदनाज्ञं कुलिशक्षतानाम् ॥ 1. 20 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सा नागवधूपभोग्यम् अम्भोनिधिबद्धसख्यं पक्षच्छिदि वृत्रशत्रौ क्रुद्धे अपि कुलिशक्षतानाम् अवदेनाज्ञं मैनाकम् असूत ।  
+सा नागवधूपभोग्यम् अम्भोनिधिबद्धसख्यं पक्षच्छिदि वृत्रशत्रौ क्रुद्धे अपि कुलिशक्षतानाम् अवदेनाज्ञं मैनाकम् असूत ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1054,6 +1480,32 @@ And hid his glory 'neath the friendly wave.
 (विवरणम्) न केवलं भवतो भावियशोभाजनतया धन्यत्वम्, अपि तु इदानीमपि त्वं धन्य एवेत्याह -
 सुरा इति । एते सुराः समभ्यर्थयितारः । एते सगौरवं त्वन्मुखमेवावलोक्य परितो वर्तमानाः सुराः देवाः समभ्यर्थयितारः सम्यगभ्यर्थयितारः याचितारः । याचने सम्यक्त्वं गत्यन्तराभावात् । ये देवाः सर्वेषामपि लोकानां वरदाः, ते त्वामभ्यर्थयन्त इत्यर्थः । प्रयोजनं तु न केवलं देवानामेवेत्याह - त्रयाणामपि विष्टपानां कार्यमिति । त्रयाणामपीत्यपिशब्देन लोकान्तरव्यवच्छेद उक्तः । तारकासुरपरिभूताः सर्वेऽपि लोकास्त्वयैवानुग्राह्याः सञ्जाता इत्यर्थः । एवं सर्वलोकानुग्रहे क्रियमाणे प्राणिहिंसाजनितोऽपि दोषस्तव न सम्भवतीत्याह - ते चापेन कर्म अतिहिंस्रं न चेति । ते तव चापेन धनुषा क्रियमाणं कर्म अतिहिंस्रम् अत्यन्तहिंसाशीलं न च । सर्वेषामपि चापेन क्रियमाणं कर्म शरीरनाशकत्वेन हिंस्रमेव भवति । तव तु तपोमात्रहिंसया नात्यन्तहिंस्रमिति भावः । फलितमाह - त्वं स्पृहणीयवीर्यः असि अहो बत इति । स्पृहणीयमभिलषणीयं वीर्यं यस्य स तथा । ममाप्येवंविधं वीर्यं भूयादिति सर्वैरप्यभिलषणीयवीर्योऽसीत्यर्थः । अभिनन्द्यवीर्योऽसीति वा । अहो इति विस्मये । बतेति सन्तोषे । ऽअहो हि च विस्मयेऽ इति, ऽखेदानुकम्पा सन्तोषविस्मयामन्त्रणे बतऽ इति च सिंहः । त्वद्वीर्यस्वरूपनिरूपणावस्थायां ममापि विस्मयसन्तोषौ जायेते इत्यर्थः । ऽअहो यथासीऽति पाठे यथाशब्दो योग्यतायाम् । युक्तमेव स्पृहणीयवीर्योऽसीत्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+असूतेति। नागवधूपभोग्यत्वं तत्परिणयनादिति दक्षिणावर्तः ।
+वयं तु समुद्रमग्नस्य नागलोकसन्निकर्षादिति मन्यामहे । तत्सख्यस्य फलमाह - क्रुद्धेऽपीति । अत्रेतिहासः सुलभः । ननु किमनेन मैनाकोत्पत्तिकथनेन कथानुपकारिणा । न। देव्याः सभ्रातृकत्वेन परिणेयत्वात् । अत्र मनुः -
+इति ॥ १९ ॥
+यस्यास्तु न भवेद् भ्राता न विज्ञायेत वा पिता । नोपयच्छेत तां प्राज्ञः पुत्रिकाधर्मशङ्कया॥ (३.११)
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 20. नागवधू - The Nagas, the offspring of Kashyapa and Kadru, are described as semi-divine beings having a human face and the tale of a serpent, and living in Pátála. They could also asume a perfect human form at will. Their chief town is called Bhogâvatî. The Nága damsels were known for their beauty. ०पभोग्य - ie who was to have a Nága damsel for his wife. भोग्य fr. भुज् + य ( ण्यत् ) ; the other form is भोज्य by the rule भोज्यं भक्ष्ये. मैनाकThe son of Menaká ( मेनकायां भवः । अण् ) ; said in the Mahabharata to be situated north of Kailása. According to some it stood in Central India and according to others between the Southern extremity of the Indian Peninsula and Ceylon. अम्भोनिधि : Whon Mainaka saw Indra lopping off the wings of mountains he fled to the sea for protection which the latter readily granted and so the two became friends. Indra's thunderbolt had no power over the waters of the sea. 
+पक्षच्छिदि - In the Krtayuga the mountains had wings-according to the Harivams's the demon Hiranyâksha endowed them with wings - कदाचिन सपक्षास्ते पर्वता धरणीधराः । प्रस्थिता धरणीं erreवा नूनं तस्यैव ( . ०. हिरण्याक्षस्य ) मायया ॥ ; according to the Agnipurána, Vishnu gave them the wings-(see below anteri &c.). Having got wings the mountains became refractory, moved from place to place and tormented the world and the people in general. On seeing this Indra clipped their wings with his thunderbolt and fixed them in their proper places. Cf. ततोऽद्रयो जातपक्षा विष्णोश्चैव तु मायया। प्रस्थिता मेदिनीं त्यक्त्वा यथापूर्व निवेशिताः ॥ घरण्यां तु गिरीन स्थाप्य स्वेषु स्थानेषु गोपतिः । चिच्छेद पविना पक्षान् सर्वेषां भुवि चारिणाम् ॥ एकः सपक्षो मेनाकः सुरैस्तत्समये कृतः 
+(12) 
+Agui P. also Rám. पूर्व कृतयुगे तात पर्वताः पक्षिणोऽभवन् । तेपि जग्मुदिशः सर्वा गरुडा इव वेगिनः । ततस्तेषु प्रयातेषु देवसंघा महर्षिभिः । भूतानि 
+क्रुद्धः सहस्राक्षः पर्वतानां शतक्रतुः Seo Sunder Kan I 115 - 119. 
+H. V. । 
+-Vṛtra, a 
++ 
+च भयं जग्मुस्तेषां पतनशङ्कया । ततः पक्षांविच्छेद वज्रेण ततः शतसहस्रशः ॥ एक: सपक्षी मैनाकः सुरस्तत्समयः छतः 
+mighty demon, the leader of the Káleyas. mighty power he discomfited the gods with Indra and drove The gods, however, instructed by 
+them out of heaven. 
+Endowed with 
+Brahmâ, got a mighty weapon with six sides, called Vajra, prepared out of the bones of Dadhichi, with which Indra killed Vṛtra, The Vedic conception of Vṛtra (lit, the coverer, obstructer) is that of an imaginary malignant influence, the demon of darkness and drought, supposed to take possession of the clouds, make them obscuro the sky and keep back the waters. He is variously designated as Vṛtra, Ahi, S'ambara Namuchi, Bala &c. Indra is represented as battling successfully with this influence and letting loose the pent up waters to the delight of the world. Vṛtra in the Veda also means a cloud. The stories about Indra cutting the wings of mountains (trains of clouds) or piercing with his bolt the aerial cities of the demons or killing Vrira and the Káleyas are probably due to the misconception of the phenomenon and the movements of the clouds, dissolving into rain, with thunder and lightening &c. Soe, however, Prof. Tilak's A. H. V. pp. 206, 206. अवेदनाशं कुलि०-कुलिनः पर्वतान् इयति इति कुलिश; also mas.; fr. शो + कः (अ) by आतोनुपसर्गे कः ( Roots in आ not preceded by a prep. take the aff, # ). dia is connected with कुलि०; 
+; the comp. (; see com.) is allowed by the authority of the भाष्यकार ( on Pan. II. 1. 1 ) who says भवति च प्रधानस्य सांपक्षस्यापि समासः । See Malli.; f, what another poet has got to say on this वरं पक्षच्छेदः समदमघवन्मूलकुलिशमहारैरुयच्छद्हलगहनाहारगुरुभिः । तुषारादेः सूनोरहह पितरि कुशविवशे न चासी संपातः पयति पयसां पत्युरुचितः ॥ Bh, N. 36.
+</details>
 </details>
 
 <div class="audioEmbed" caption="वेदभूमिपाठः" src="https://archive.org/download/kuMArasambhava-mUlam-vedabhoomi.org/KumaraSambhava-Sarga01-21-30.mp3"></div>
@@ -1063,7 +1515,7 @@ And hid his glory 'neath the friendly wave.
 अथावमानेन पितुः प्रयुक्ता  
 दक्षस्य कन्या भव-पूर्व-पत्नी।  
 **सती** सती योग-विसृष्ट-देहा  
-**तां जन्मने** शैलवधूं **प्रपेदे**॥२१॥
+**तां जन्मने** शैलवधूं **प्रपेदे** ॥२१॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1071,12 +1523,12 @@ And hid his glory 'neath the friendly wave.
 <details><summary>मूलम्</summary>
 
 अथावमानेन पितुः प्रयुक्ता दक्षस्य कन्या भवपूर्वपत्नी ।  
-सती सती योगविसृष्टदेहा तां जन्मने शैलवधूं प्रपेदे ॥ 1. 21 ॥  
+सती सती योगविसृष्टदेहा तां जन्मने शैलवधूं प्रपेदे ॥ 1. 21 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अथ दक्षस्य कन्या भवपूर्वपत्नी सती सती पितुः अवमानेन प्रयुक्ताः योगविसृष्टदेहा (सती) जन्मने तां शैलवधूं प्रपेदे ।  
+अथ दक्षस्य कन्या भवपूर्वपत्नी सती सती पितुः अवमानेन प्रयुक्ताः योगविसृष्टदेहा (सती) जन्मने तां शैलवधूं प्रपेदे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1094,14 +1546,44 @@ And hid his glory 'neath the friendly wave.
 (विवरणम्) अपिच सर्वेषां सर्वेषु कर्मसु भवता ममास्मिन् कर्मणि सहायेन भवितव्यमित्यभ्यर्थिताः सन्तोऽपि प्रत्युपकारलिप्सयैव बन्धवोऽपि सहायतां प्रतिपद्यन्ते। तव तु ‘सहायमेकं मधुमेव लब्ध्वा’ (श्लो. १०) इत्यत्रोक्तो मधुश्शक्तिमात्रमपि नापेक्षते । तस्माद् धन्यएवासीत्याह -
 मधुरिति । मन्मथ ! असौ मधुः च साहचर्याद् अनुक्तः अपि ते सहायः एव । मन्मथ ! हे मदन ! असौ तव समीप एव वर्तमानः मधुर्वसन्तः अपिशब्दार्थे चकारः । यस्त्वया पूर्वं पुरारिविजये सहायतया निर्दिष्टः, सोऽपीत्यर्थः । सहैव चरतीति सहचरः, तस्य भावः साहचर्यं, (तस्मात्) सख्यादित्यर्थः । अनुक्तोऽपि अनियुक्तोऽपि । अनेन साहचर्यस्य स्वाभाविकत्वमुक्तम्। तच वचनानपेक्षत्वे हेतुः । अत्र प्रतिवस्तूपमामाह - त्वं हुताशनस्य चोदयिता भव इति समीरणः केन व्यादिश्यते इति । हुताशनस्य अग्नेः चोदयिता प्रेरको भव । व्यादेशप्रकारश्चायम् । अत एवाह-इतीति । उक्तप्रकारेणेत्यर्थः । व्यादिश्यते नियुज्यते, न केनापीत्यर्थः । अत्रोक्तिभङ्गया वसन्तस्य नियोग एवोक्त इति पर्यायोक्तमलङ्कारः । तेन च प्रतिवस्तूपमायाः संसृष्टिः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+एवमाधिकारिकस्य पीठिकात्वेन प्रासङ्गिकमुपवर्ण्याधिकारिकं प्रस्तौति-
+अथेति । अथशब्दः प्रकरणान्तरोपक्रमद्योतकः । अवमानेन स्वभर्तुर्हविर्भागाप्रदानादिकृतेन प्रयुक्ता प्रेरिता । पितुरिति पितुः परमगुरुत्वात् तद्विषये प्रकारान्तरेण कोपप्रतीकारः कर्तुमनुचित इति द्योत्यते । सती इदं दक्षसुतात्वे नाम | सती भवन्ती ।
+३०
+कुमारसम्भवे
+योगविसृष्टदेहा सतीत्यन्वयः । शैलवधूमिति स्त्रीजनने स्त्रियाः प्राधान्यात्। अत्र भवपूर्वपत्नीत्यनेन परशक्तिरूपत्वं ध्वनयता भुवनैकमातुः स्वेच्छया विग्रहत्यागस्वीकारावुपपादितौ ॥ २०॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 21. sæâa &c.—Daksha once performed a sacrifice but he did not invite his daughter, Sati, nor her husband Siva, to be present at it. Sati, however, went to the sacrifice against the advice of her husband, but as she was not taken notice of there by her father she felt greatly insulted and threw herself into firo (see however below) and porished. For fuller particulars see B. P. IV. 4; and in Apte's Dic. Cf. 
+(13) 
+. 
+Rat I. 3. दक्षस्य - Daksha, the chief of the ton Prajapatis, was born from the thumb of Brahma (दक्षस्वजायताङ्गष्टादक्षिणाद्भगवानृषिः । ब्रह्मणः पृथिवीपाल शान्तात्मा सुमहातपाः ॥ ). He had many daughters by different wives. According to one account he had sixteen by his wife Prasúti, daughter of Manu. Out of these he gave one in marriage to 8 iva ( प्रसूति मानवीं दक्ष उपयेमे ह्यजात्मजः । तस्यां ससर्ज दुहितुः षोडशामललोचनाः ॥ त्रयोदशादाद्धर्माय तथैकामनये विभुः । पितृभ्य एका युक्तेभ्यो भवायेका भव च्छिदे ॥ B. P. VI. 1. 47, 48. योगविसृष्टदेहा-who relinquished the body by generating fire into it by concentrating her mind on the firy element. hore means sitting in a steady posture and fixing the mind on one particular object having withdrawn it from others ( सर्वविषयेभ्यान्तः करणवृत्तेनिरोधः ) The following extract from B P will explain the process. - इत्यध्वरे दक्षमनूद्य शत्रुहन् क्षितावुदीच निषसाद शान्तवाक् । स्पृष्ट्वा जलं पीतदुक्कलसंवृता निर्माल्य हग्योगपथ समाविशत् ॥ कृत्वा समानावनिलो जितासना सोदानमुत्थाप्य च नाभिचक्रतः । शनैर्हृदि स्थाप्य धियोरसि स्थितं कण्ठाद् भ्रुवोर्मध्यमनिन्दितानयत् । एवं स्वदेहं महतां महीयसा मुहुः समारोपितमङ्कमादरात्। जिहासती दक्षरुषा मनस्विनी दधार गात्रेष्वनिलाग्निधारणाम् ॥ ततः स्वभर्तुश्वरणाम्बुजा सर्व जगद्रुरोश्विन्तयती न चापरम् । ददर्श देहे हतकल्मषा सती सद्यः प्रजज्वाल समाघिनाग्निना ॥ IV. 4. 24-27. Cf. समानजयाज्ज्वलनम् । Pat. Y, B. III. 40 also एवं दाक्षायणी हित्वा सती पूर्वकलेवरम् । जज्ञे हिमवतः क्षेत्र मेनायामिति शुश्रुम । B. P. IV. 7. 58. 
+• 
+(Sl.) 22 समाधिमती - Samadhi means here a religious obser vance or vow ; मत् shows excellence; hence she who led & perfectly pious life. This is put in to explain why she was accepted as her mother by the Mother of the universe (Sati). Malli says संतत्यर्थं ; but this does not seem to be necessary as she already had a son. She did not live a life of perfect austerity with a particular object in view but did it as a duty and so won the admiration and praise of even the sages: ( मुनीनामपि माननीया ) 1. 18. This epithet corresponds to अपरिक्षता in the similo. What the poet means is that just as policy rightly employed and never marked by a wrong step naturally leads to prosperity so she whose virtuous life was never disfigured by a blemish or breach of duty was naturally blessed with the birth of such a daughter. The student should mark the different senses in which the word Samadhi has been used in this poem; of I, 59, III, 40, 50, V. 2. 6, 24 &c. भण्याThe blessed one; one who oxists and exists pre-eminently; 
+K. N. 2 
+( 14 ) 
+whose life is a blessing. The af, यत् is added कर्तरि by Phn. III. 4. 68. अपरिक्षता - not frustrated or checkmeted. नीति-statesmanship, state policy. उत्साहगुण - The chief of the three Saktis or powers which a king must pos8988. शक्तयस्तिस्रः । प्रभावोत्साहमन्त्रजाः viz. (1) The power or pre-eminent position of a king by virtue of good a treasury and good government ( कोषदण्डजं तेजः ); ( 2 ) the personal energy or valour (विक्रमबलमुत्साहशक्ति: ); ( 3 ) the power arising from good counsel, diplomacy ( सन्ध्यादीनां सामादीनां च यथावरस्थापनं न तु केवलं ज्ञानम् ). Cf. उत्साहामन्त्रमूलं स्यादिति नीतिविदां मतम् । 
+" 
+61 23. पुष्पवृत्ति - The gods showered down flowers, delighted at the birth of one whose son was to kill their onemy. स्थावर-Fr. स्था and वर one that stands by habit (स्थानशीलः) स्थशभासपिसकसी वरच "80 ईश्वर, भास्वर, पेस्वर &c. ' By here is meant such of the mountains as have presiding deities and trees which are considered as living bodies (i. e. having sensation) though fixed (which alone are capable of feeling the pleasure ). जङ्गम - The opposite of स्थावर; जङ्गम्यन्तं वक्रं गच्छन्ति इति जङ्गमाः । गत्यर्थानां नित्यं कौटिल्ये इति यङ् (Freq.) स्वाम्यादिमते भृशार्थं यह which is better. C. दिशः प्रसेदुः पवनः सुखं वौ शङ्कान्निदध्मुर्गगनेचरास्तथा । पपात मोलो कुसुमाअलिस्तदा बभ्रुव तञ्जन्मदिनं सुखपदम् ॥ 8. P. The birth of great men is similarly described; cf. दिशः प्रसेदुर्मरुतां ववुः सुखा: &c, and निर्दोषमभवत्सर्वमाविष्कृतगुणं जगत् । Rag. III. 14, X 72 वाता ववुः स्पर्शसुखा मनोज्ञा दिव्यानि स्नान्यवपातयन्तः । सूर्यः स एवाभ्यधिकं चकासे जज्वाल सौम्याचिरनीरिताग्निः ॥ Bud ch, I. 41. 
+sl. 24. सुतरां - अत्यन्तं; compar of सु. स्फुरत्प्रभा० 
+Heaven- 
+ly beings are described as having a halo of light about them; ef. स्फुरत्प्रभामण्डलमध्यवर्ति कान्तं वपुन्यमचरं प्रपेदे | Rag. V. 61., XIV. 14. विदूर - Name of mountain (said to be in 
+• Ceylon. D. ) from which the jewel sapphire or the Lapis lazili is brought उद्भिन्नया - The idea is when it thunders, the ground where the sapphires lie, splits up and reveals the streaks or germs of the gems. What Vidura is cannot be definitely known. बालवाय is another name (or वैदूर्य and the ancients believed that it was the hill बालवाय or the region about it that produced these gems and they were refined or polished at Vidura. Katyayana thus justifies the use of the two terms—बालवयो विदुरं च प्रक्कत्यन्तरमेव वा। न वै तत्रेति चेद्रयाज्जि - 
+( 15 ) 
+त्वरीवदुपाचरेत् .. as merchants call the city of Varanasi by the name जिल्लरी) | See Malli. on S'is. III 45. For the idea cf. मेना तथा पूर्णनिशेशवक्रया स्फुरत्मभामण्डलया रराज है । यथा विदूराचकभूमिराजसा घनोत्थया रत्नशलाकया मुने । S. P.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **सा** भू-धराणाम् अधिपेन तस्यां  
-समाधिमत्याम्+++(=नियमवत्याम्)+++ **उदपादि** भव्या।  
+समाधिमत्याम् +++(=नियमवत्याम्)+++ **उदपादि** भव्या।  
 सम्यक् प्रयोगाद् अ-परिक्षतायां  
-**नीताव् इवोत्साहगुणेन संपत्**॥२२॥  
+**नीताव् इवोत्साह-गुणेन संपत्** ॥२२॥  
 +++(अ५ र५)+++
 </details>
 
@@ -1113,15 +1595,20 @@ A gentle daughter came at length to bless
 The lady mother with her loveliness—
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(22.) That blessed one (Uma) was begotten on her (Menâ), who was always self-restrained (or, devoted to the performance of holy rites), by the Mountain-lord, as prosperity is produced by the quality of energy from policy not failing in its operation on account of its being well directed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा भूधराणामधिपेन तस्यां समाधिमत्यामुदपादि भव्या ।  
-सम्यक्प्रयोगादपरिक्षतायां नीताविवोत्साहगुणेन संपत् ॥ 1. 22 ॥  
+सम्यक्प्रयोगादपरिक्षतायां नीताविवोत्साहगुणेन संपत् ॥ 1. 22 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-भव्या सा भूधराणाम् अधिपेन समाधिमत्यां तस्यां सम्यक् प्रयोगात् अपरिक्षतायां नीतौ उत्साहगुणेन सम्पत् इव उदपादि ।  
+भव्या सा भूधराणाम् अधिपेन समाधिमत्यां तस्यां सम्यक् प्रयोगात् अपरिक्षतायां नीतौ उत्साहगुणेन सम्पत् इव उदपादि ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1139,6 +1626,16 @@ The lady mother with her loveliness—
 (विवरणम्) अथ महेन्द्रेण तथा नियुक्तस्य मदनस्य प्रवृत्तिमाह -
 तथेति । मदनः भर्तुः आज्ञां शेषामिव तथा इति मूर्ध्ना आदाय प्रतस्थे । मदनः कामदेवः भर्तुः स्वामिनः आज्ञां नियोगं शेषां माल्याक्षतादिदानम् । ऽमाल्याक्षतादिदाने स्त्री शेषाऽ इति केशवः । तामिव । तथेत्यभ्युपगमवाचकमव्ययम् । मूर्ध्ना नम्रेण शिरसा । आदाय स्वीकृत्य । प्रतस्थे गन्तुमारेभे । अत्राज्ञायाः शेषोपमया मदनस्य तस्यामादरातिशय उक्तः । मदनो महेन्द्राज्ञां प्रस्थानादिसमये बन्धुभिर्दीयमानं माल्याक्षतादिकमिव शिरसा समादाय प्रस्थानोद्यमं चकारेत्यर्थः । शेषां चाज्ञां चादायेति वा । अभ्युपगतनियोगं मदनं प्रति महेन्द्रस्यादरातिशयमाह - इन्द्रः तदङ्गं हस्तेन पस्पर्शोति । इन्द्रो देवेन्द्रः तदङ्गं तस्य मदनस्य अङ्गं शरीरं हस्तेन पस्पर्श हस्तेनैव स्पृष्टवान् । अर्थात् प्रणामसमय इति सिध्यति । महेन्द्रहस्तस्य विशेषमाह - ऐरावतास्फालनकर्कशेनेति । ऐरावतस्य आत्मनो वाहनभूतस्य गजस्य आस्फालनेन । गजाश्वानां युद्धारम्भादावुद्धर्षणार्थं यदाहननं तदिहास्फालनशब्देनोच्यते । तेन कर्कशेन कठिना । अनेन विशेषणेनात्रापि स्पर्शनस्योद्धर्षणार्थत्वं द्योत्यते ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+३१
+सेति । समाधिमत्यां तपस्विन्याम् । वक्ष्यति च 'अलं समाधिना' (५.४५) इति । कथमन्यथा परमेश्वरीजन्माधिकरणतेति भावः । उदपादि अजनि । कर्मण्ययं प्रयोगः । उत्पत्तिश्चात्र-
+सुराणां कार्यसिद्ध्यर्थमाविर्भवति सा यदा ।
+उत्पन्नेति तदा लोके सा नित्याप्यभिधीयते ॥
+इति दुर्गासप्तशतीन्यायेन द्रष्टव्या । भव्या कल्याणी । अपरिक्षतायाम् अविहतायाम्। नीतौ सन्ध्यादिप्रयोगे । उत्साहस्य गुणेनासंमोहाध्यवसायादिस्वकारणसामग्रीलक्षणेन । कर्मधारयपक्षे गुणशब्दो गतार्थः । अत्रोपमायामधिकरणयोर्विशेषणे बिम्बप्रतिबिम्बभावेन स्थिते । भव्येति तु कर्मणोः साधारणम्। उपमया च तल्लाभेन मेनाहिमवतोः कृतार्थता द्योत्यते ॥ २१ ॥
+अथ देव्या उत्पत्तिं वर्णयति-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1146,20 +1643,25 @@ The lady mother with her loveliness—
 प्रसन्न-दिक् पांसु-विविक्त-वातं  
 शङ्ख-स्वनानन्तर-पुष्प-वृष्टि।  
 शरीरिणां स्थावर-जङ्गमानां  
-**सुखाय तज्-जन्म-दिनं** बभूव॥२३॥
+**सुखाय तज्-जन्म-दिनं** बभूव ॥२३॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(23.) Her birthday conduced to the happiness of embodied beings, both movable and immovable; a day when the quarters brightened, when the wind blew but without dust, and wherein there was a shower of flowers following close upon the music of conches.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रसन्नदिक्पांसुविविक्तवातं शङ्खस्वनानन्तरपुष्पवृष्टि ।  
-शरीरिणां स्थावरजङ्गमानां सुखाय तज्जन्मदिनं बभुव ॥ 1. 23 ॥  
+शरीरिणां स्थावरजङ्गमानां सुखाय तज्जन्मदिनं बभुव ॥ 1. 23 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-प्रसन्नदिक् पांसुविविक्तवातं शङ्खस्वनाऽनन्तरपुष्पवृष्टि तज्जन्मदिनं स्थवरजङ्गमानां शरीरिणां सुखाय बभूव ।  
+प्रसन्नदिक् पांसुविविक्तवातं शङ्खस्वनाऽनन्तरपुष्पवृष्टि तज्जन्मदिनं स्थवरजङ्गमानां शरीरिणां सुखाय बभूव ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1177,6 +1679,11 @@ The lady mother with her loveliness—
 (विवरणम्) अथ प्रस्थितस्य मदनस्य हरपदप्राप्तिमाह - स इति । सः हैमवतं स्थाण्वाश्रमं जगाम । सः मदनः हैमवतं हिमवत्सम्बन्धि, हिमवत्प्रस्थगतमित्यर्थः । स्थाणोः शिवस्य आश्रमं जगाम गतोऽभूत् । परमेश्वरपदप्राप्तौ मदनस्य सहायसमृद्धिं दर्शयति - अभिमतेन सख्या माधवेन अनुप्रयातः इति । अभिमतेन अभिमानविषयभूतेन । अस्मिन् सुहृदि मम सन्निधौ वर्तमाने किं मया दुष्करमित्यभिमानस्य पात्रभूतेनेति यावत् । सख्या बन्धुना माधवेन वसन्तेन अनुप्रयातः अनुगतः । पतिदेवता रतिश्च नैनं तत्याजेत्याह - रत्या चेति । अनुप्रयात इति योज्यम् । रतेरनुप्रयाणे हेतुमाह - साशङ्कमिति । अनुप्रयाणक्रियाविशेषणं चेदम् । आशङ्कासहितं यथा भवति तथा अनुप्रयात इत्यर्थः । अत्र पतिव्रतात्वात् परमेश्वरप्रभावज्ञानं, तेन च परमेश्वरतपोविघ्नमाचरन्नयं मे भर्ता कथं भविष्यतीत्याशङ्का, तया चानुप्रयाणम् । एवंविधे महति जीवितसंशये नैनमहं जहाम् । यद्यसावसून परित्यक्ष्यति, तर्हि तदैव मत्प्राणनाथमनुकर्तुमनुजानातु मां परमेश्वर इत्यादिचिन्ताकुलया रत्या
 च शनैः शनैरनुगत इत्यर्थः । अथ कवीश्वरः परमेश्वरतपोविघाताय प्रवृत्तस्य मदनस्याज्ञतां स्वयमेव सोपहासमनुसन्दधाति — अङ्गव्ययप्रार्थितकर्मसिद्धिरिति । अङ्गव्ययः शरीरनाशः, तदर्थमेव प्रार्थिता अभ्यर्थिता कर्मणः स्वव्यापारस्य सिद्धिः हरसमाधिभङ्गलक्षणं फलं येन स तथा । यः सकृदपि ध्यातः कीर्तितो वा जन्मसहस्रसञ्चितमपि पापमपहाय मुक्तिमेव प्रयच्छति, यो वा स्वपरिपन्थिनस्त्रिपुरादीनपि क्षणेन भस्मसादकरोत्, तस्य देवस्य समाधिभङ्गे प्रवृत्तस्य मदनस्य स्वशरीरनाशादन्यत् किं वा फलं भविष्यति । तस्मादङ्गव्ययार्थमेवास्य तत्समाधिभङ्गाकाङ्क्षा । अहो महानस्य मोहातिशय इति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+प्रसन्नदिगिति । विविक्तो रहितः । शङ्खस्वनेति । उत्सवशङ्खस्वनं श्रुत्वा देवैर्भक्त्या कृतपुष्पवर्षमित्यर्थः । भवो हि लोकाभ्युदयाय तादृशाम् ' (रघु. ३.१४) इतिवन्नात्रोपपादनं, तज्जन्मेतिविशेषणबलादेव तदनपेक्षत्वात् । या सर्वस्यात्मभूता, सा हि भगवती जन्मावलम्बते ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,21 +1691,26 @@ The lady mother with her loveliness—
 तया दुहित्रा सुतरां **सवित्री**  
 स्फुरत्-प्रभा-मण्डलया **चकासे**।  
 विदूर-भूमिर् नव-मेघ-शब्दाद्  
-उद्भिन्नया रत्न-शलाकयैव॥२४॥  
+उद्भिन्नया रत्न-शलाकयैव ॥२४॥  
 +++(अ५)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(24.) The mother (lit. the progenitor) shone very brightly by her daughter, having a halo of refulgent lustre ; as shines the land adjoining the Turquoise hills by the rays of gems shooting up at (responsive to ) the roar of the new clouds.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तया दुहित्रा सुतरां सवित्री स्फुरत्प्रभामण्डलया चकासे ।  
-विदूरभूमिर्नवमेघशब्दा दुद्भिन्नया रत्नशलाकयैव ॥ 1. 24 ॥  
+विदूरभूमिर्नवमेघशब्दा दुद्भिन्नया रत्नशलाकयैव ॥ 1. 24 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-स्फुरत्प्रभामण्डलया तया दुहित्रा सवित्री विदूरभूमिः नवमेघशब्दात् उद्भिन्नया रत्नशलाकया इव सुतरां चकासे ।  
+स्फुरत्प्रभामण्डलया तया दुहित्रा सवित्री विदूरभूमिः नवमेघशब्दात् उद्भिन्नया रत्नशलाकया इव सुतरां चकासे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1217,6 +1729,16 @@ The lady mother with her loveliness—
 तस्मिन्निति । मधुः सङ्कल्पयोनेः अभिमानभूतम् आत्मानम् आदाय तस्मिन् वने जजृम्भे । मधुर्वसन्तः सङ्कल्पयोनेः कामस्य अभिमानभूतं, तस्मिन् सति किं मया दुष्करमित्यभिमानमेव मूर्तिमवलम्ब्यावस्थितमित्यर्थः । अत्र पुराणवचनं— ‘‘सङ्कल्पप्रभवं कामं रतिं प्रीत्यभिमानिनीम् । अभिमानात्मकं तस्य मधुं मदनविग्रहम् ॥ आराधयेयुः क्षितिपाः सस्त्रीका रूपकाङ्क्षिणः ।’’
 इति । आत्मानं स्वरूपम् आदाय स्वीकृत्य , ऋतुस्वभावमादायेत्यर्थः । तस्मिन् वने स्थाणुतपोवने । वनशब्देन वसन्तविजृम्भणाधिकरणत्वयोग्य(तां) दर्शयति । जजृम्भे मदनहृदयानुरूपं स्वरूपमादाय हरतपोवने कुसुमपल्लवकोकिलकूजितादिलिङ्गबाहुल्येन प्रकटोऽभूदित्यर्थः । मधोः स्वभावमाह— संयमिनां मुनीनां तपःसमाधिप्रतिकूलवृत्तिरिति । संयमो निगृहीतेन्द्रियत्वमस्त्येषामिति संयमिनः, तेषां जितेन्द्रियाणामित्यर्थः । मुनीनां महर्षीणां तपसि यः समाधिः चित्तैकाग्र्यं तस्य प्रतिकूला विरोधिनी वृत्तिर्यस्य स तथा । अनेन मधोर्मुनिसामान्यसमाधिभेदनसामर्थ्यप्रतिपादनेन परमेश्वराख्यविषयः प्रयासो निष्फल एवेति व्यज्यते । अन्यथा मुनिशब्दमपहाय तपःसमाधिप्रतिकूलवृत्तिरित्येवोच्येत ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तयेति । विदूरो नाम पर्वतः । मेघशब्दाद् वैदूर्यमुत्पद्यत इति प्रसिद्धम्। यथाह माघकविः -
+उरगेन्द्रमूर्धरुहरत्नसन्निधेर्मुहुरुन्नतस्य रसितैः पयोमुचः ।
+अभवन् यदङ्गणभुवः समुल्लसन्नववालवायजमणिस्थलाङ्कुराः ॥' (१३.५८)
+इति ॥ २३ ॥
+L३४
+कुमारसम्भवे
+</details>
 </details>
 
 ## पार्वतीवर्धनम्
@@ -1226,7 +1748,7 @@ The lady mother with her loveliness—
 दिने दिने सा परिवर्धमाना  
 लब्धोदया चान्द्रमसीव लेखा।  
 **पुपोष** लावण्यमयान् **विशेषाञ्**  
-ज्योत्स्नान्तराणीव कलान्तराणि॥२५॥+++(5)+++
+ज्योत्स्नान्तराणीव कलान्तराणि ॥२५॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1276,15 +1798,23 @@ As yet the maiden was unknown to fame,
 And Mountain-lady was her only name;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(25.) As days rolled by, she, who had got her birth, growing, developed extraordinary graces as does the newly risen crescent of the moon waxing day by day other digits hidden in her lustre.
+
+(4) 
+(26.) Her, the darling of her relatives, they called by the patronymic name of Párvatf; the maiden of a pleasing face came to be called Umà (only) afterwards, when forbidden by her mother to do penance with the words "U ma' (0, do not ).”
+</details>
+
 <details><summary>मूलम्</summary>
 
 दिने दिने सा परिवर्धमाना लब्धोदया चान्द्रमसीव लेख ।  
-पुपोष लावण्यमयान्विशेषाञ्जयोत्स्नान्तराणीव कलान्तराणि ॥ 1. 25 ॥  
+पुपोष लावण्यमयान्विशेषाञ्जयोत्स्नान्तराणीव कलान्तराणि ॥ 1. 25 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-लब्धोदया दिने दिने परिवर्धमाना सा चान्द्रमसी लेख इव लावण्यमयान् विशेषात् ज्योत्स्नान्तराणि कलान्तराणि इव पुपोष ।  
+लब्धोदया दिने दिने परिवर्धमाना सा चान्द्रमसी लेख इव लावण्यमयान् विशेषात् ज्योत्स्नान्तराणि कलान्तराणि इव पुपोष ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1302,14 +1832,24 @@ And Mountain-lady was her only name;
 (विवरणम्) अथ वसन्तागमनकोलाहलं सविस्तरं वक्तुमुपक्रान्तः प्रथमं मलयमारुतप्रवृत्तिं वर्णयति —
 कुबेरेति । उष्णरश्मौ समयं विलङ्घ्य कुबेरनाथां दिशं गन्तुं प्रवृत्ते दक्षिणा दिग् मुखेन गन्धवहम् उत्ससर्ज । उष्णा रश्मयः किरणाः यस्य तस्मिन् आदित्ये समयं पूर्वव्यवस्थापितं गमनकालं विलङ्घ्य अक्रमेण वसन्तागमनादतिक्रम्य । कुबेरो वैश्रवणो नाथोऽधिपो यस्याः ताम् उत्तरां दिशं गन्तुं प्रवृत्ते गमनाय कृतोत्साहे सति दक्षिणा दिग् मुखेन पुरोभागेन । गन्धं वहतीति गन्धवहो वायुः तम् उत्ससर्ज उत्सृष्टवती । अत्रोत्प्रेक्षते — व्यलीकनिःश्वासमिवेति । व्यलीकमपराधः । ऽपीडार्थेऽपि व्यली-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+दिने दिन इति । लब्ध उदयः सूर्यात् पृथगुपलम्भो यया प्रतिपदि । लावण्यमयान् लावण्योत्तरान् । लावण्यं हि नामावयवसंस्थानाभिव्यङ्ग्यं निखिलावयवव्यतिरिक्तं किञ्चिदेव तत्त्वान्तरमिति [१.४. ध्वन्यालोकलोचने] ध्वनिकारः [अभिनवः ]। विशेषान् अवयवान्। 'विशेषोऽवयवे व्यक्तौ पुण्ये शेषविवर्जिते' इत्युत्पलमालायाम् । ज्योत्स्नया अन्तरं व्यवधानं येषामिति विग्रहः । कलान्तराणि कलाविशेषान् । अत्र हलायुधः-
+प्रथमः सर्गः
+मध्ये वस्त्रे तथा छिद्रे व्यवधानेऽन्तरात्मनि ।
+३५
+अवकाशे बहिर्योगे विशेषेऽवयवेऽन्तरम्॥ इति ।
+दक्षिणावर्त ः - मयटोऽन्तरशब्दस्य चावयवार्थत्वं तु न युक्तम्। नन्वत्रैकेनैवेवशब्देन किं न चरितार्थत्वम्, न प्रतिपदार्थमुपमितिविवक्षणात् । वाक्यार्थोपमाव्यवहारस्त्वीदृशे विषये, वाक्यार्थव्यापित्वात् । ज्योत्स्नालावण्ययोस्तु वृत्त्यन्तर्भावान्नेवशब्दस्तद्विषयः । अर्थतस्तूपमितिः । तदेवमन्वयः - लब्धोदया चान्द्रमसी रेखेव दिने दिने परिवर्धमाना सा ज्योत्स्नान्तराणि कलान्तराणीव लावण्यमयान् विशेषान् पुपोषेति ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां **पार्वतीत्य्** आभिजनेन नाम्ना  
 बन्धु-प्रियां बन्धु-जनो **जुहाव**।  
-"उ+++(विस्मये)+++ मे"ति मात्रा तपसो निषिद्धा  
-पश्चाद् **उमाख्यां** सुमुखी **जगाम**॥२६॥
+"उ +++(विस्मये)+++ मे"ति मात्रा तपसो निषिद्धा  
+पश्चाद् **उमाख्यां** सुमुखी **जगाम** ॥२६॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1338,12 +1878,12 @@ He loves his own—his darling Mango—best.
 <details><summary>मूलम्</summary>
 
 तां पार्वतीत्याभिजनेन नाम्ना बन्धुप्रियां बन्धजनो जहाव ।  
-उमेति मात्रा तपसो निषिद्धा पश्चादुमाख्यां सुमुखो जगाम ॥ 1. 26 ॥  
+उमेति मात्रा तपसो निषिद्धा पश्चादुमाख्यां सुमुखो जगाम ॥ 1. 26 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-बन्धुप्रियां तां बन्धुजनः आभिजनेन नाम्ना 'पार्वती' इति जुहाव । पश्चात् मात्रा 'उमा' इति तपसो निषिद्धा (सती) उमाऽऽख्यां जगाम ।  
+बन्धुप्रियां तां बन्धुजनः आभिजनेन नाम्ना 'पार्वती' इति जुहाव । पश्चात् मात्रा 'उमा' इति तपसो निषिद्धा (सती) उमाऽऽख्यां जगाम ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1361,14 +1901,32 @@ He loves his own—his darling Mango—best.
 अथाशोकपुष्पोद्गमं वर्णयति —
 असूतेति । अशोकः सद्यः स्कन्धात् प्रभृत्येत्र कुसुमानि असूक्त। अशोकः अशोकतरुः सद्यः अक्रमं स्कन्धात् प्रभृति स्कन्धदेशादारभ्य, सर्वत इत्यर्थः । आदौ शाखाग्रे काचिन्मञ्जरी सञ्जाता, पुनश्च शाखान्तर इत्यादिक्रममतिक्रम्य स्कन्धदेशादारभ्य सर्वेष्वप्यवयवेषु युगपदेव कुसुमानि बभूवुरित्यर्थः । ऽततः प्रभृतीऽति भाष्यकारवचनात् प्रभृतिशब्दयोगे स्कन्धादिति पञ्चमी । एवशब्देन कुसुमपल्लवरहितस्यांशस्याभाव उक्तः । कुसुमानि पुष्पाणि असूत्त उत्पादितवान् । अपिच ऽकुसुमजन्म ततो नवपल्लवंऽ इत्यादिषु प्रसिद्धः क्रमोऽपि तत्र नासीदित्याह — सपल्लवानीति पल्लवसहितानि । अशोकतरुः सद्य एव कुसुमपल्लवैराचितोऽभूदित्यर्थः । ऋतोरक्रमपरिपूर्तिः क्रमातिक्रमे हेतुरित्यवसेयम् । “आलिङ्गनात् कुरवको बकुलो मुखशीधुना । कामिनीनां पदाघातादशोकः पुष्यति द्रुतम् ॥” इत्यादिवचनसिद्धः सहकारिनियमोऽपि वसन्ते मूर्तिमति स्वयमेवागते तत्र नासीदित्याह — सुन्दरीणां पादेन सम्पर्कं नापेक्षतेति । सुन्दरीणां सर्वावयवसुन्दरीणाम् । अनेनान्यसां तत्रानुपयोगित्वमुक्तम् । पादेन चरणेन सम्पर्कं संयोगं नापेक्षत नापेक्षते स्म । इतः पूर्वं चरणस्यापीतिकर्तव्यतांशोऽस्तीत्याह— आशिञ्जितनूपुरेणेति । आभीक्ष्ण्येन शिञ्जितं शब्दितं नूपुरं मञ्जीरं यस्य तेन । तत्कालविशेषणं चेदम् । अत्र कामिनीसम्पर्करूपप्रसिद्धकारणविरहेऽपि पुष्पोद्गमरूपकार्योत्पत्तिप्रतिपादनाद् विभावनालङ्कारः । सा चात्रानुक्तनि(युक्ता?मित्ता) ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तां पार्वतीति । आभिजनेनाभिजनमिमित्तेन । जुहाव आकारितवान् । उ इति तपोवाचकमव्ययम्। मा निषेधे । तपसे मा भवेति निषिद्धेत्यर्थः ॥ २५ ॥
+नामकरणप्रकारमाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+SI. 26. चान्द्रमसी लेखा - The comparison implies lustrous beauty and the capacity to develop more. लावण्यं -लावण्य is defined as the appearance in the bodily complexion of a quivering lustre like that of pearls. See Malli; लवणस्य भावः लावण्यम् this shows that beauty (lustrous complexion) hss certainly to do with a proper consumption of salt विशेषान्अवयवान्; the शब्दार्णव also confirms this meaning -विशेषावयवे द्रव्ये द्रष्टव्योत्तमवस्तुनि । ज्योत्रान्तराणि - i e blending of additional light (shed by the new digit every day) with the light of the previous digits: what is meant is 'Pärvati's bodily com - plexion appeared more and more lustrous evey day. कलान्तराणि - additional Kalas. Malli. takes the comp. सुप्सुपा; but ĦĦaĦy includes such compounds under the head of the मयूरव्यंसकादि Tatpurushas. Cf यथा चान्द्री लेखा ज्योत्स्नायुक्ताः कलाः प्रत्यहं वर्धयति तथा । चान्द्रीलेखा कलान्तराणीवेत्युपमानोपमेयसिद्धौ । यद्वितीयमिव शब्दोपादानं तम पौनरुत्तयं न चिन्त्यम् । यद्वा कर्तृकर्मणोपम्ये क्रियाभेदादयोपादानम् । तत्र वृद्धिक्रियया सहदेव्याश्वन्द्रले खोपमा । पोषणक्रियया च विशेषणं कलान्तरोपमानम् | Chár. 
+S1. quoted in S. K. as an instance of वाक्योपमा Kalidásn often uses this उपमान (the waxing or waning of the moon) to express उत्कर्ष or अपकर्ष; cf. Rag. V. 16.
+
+(Sl.) 26. बन्धुप्रियां - बन्धूनां प्रिया बन्धुप्रिया ताम् । अभिजनेन-has its root meaning hore; derived from the parent. उमा - is also derived as महेशस्य मा लक्ष्मी: Kali. probably refers here to S. P. – उमा गच्छ वनं घोरं सर्वविघ्नास्पदं सदा । Cf तपसो वारयामास उमेत्येवात्रवीच सा । तदेव माता नामास्याश्व के पितृसुता शुभा || Vámana P. ; तां पार्वतीत्याभिजनाच्च नामतो जुहाव तद्भन्धुजनः स्वभावतः । मात्रा निषिद्धा तपसे यदा तु सा ययावुमाख्यां भवभक्तिभाविनी । S. P. 
+
+(Sl.) 27 अपत्य न पतन्ति पितरोऽनेनेति (अ + पत् + य); or अपततं भवति पितुः सकाशादेत्य पृथक्ततं भवति । अनेन जातेन सता पिता नरके न पतति इति वा । Yaska. The birth of a child is considered as preventing the parents from falling into hell. द्विरेफ 8 term derived from the word war which contains two TB. Probably so called from having two 7 like hairs one on each side of its mouth. •माला - This represente the eye of Madhu. 
+(16) 
+Sl. cited in the K. P. VII, as an instance of the violation of the uniformity (प्रक्रमभङ्ग ) of a synonym', to avoid which the reading महीभृतोपस्यवतोपि is suggested. अत्रापत्येषु बहुषु सत्स्वपि तस्मिन्नपत्ये स्नेहानिशयविवक्षणादपत्यशब्दे प्रयोक्तव्ये पुत्रशब्दप्रयोगापयायमक्रमभङ्गः | Pra. अनन्तपुष्पस्य - Nágojibhatts in his Uddyota remarks on this पूर्वार्धे उत्तरं दृष्टान्तः । अनन्तपुष्पविशिष्ट मधुसम्बन्धिन्यपि द्विरेफमाला चूतपुष्पे सर्विशेषसङ्गेत्यर्थः । अत्र द्विरेफमाल सादृश्याद्वसन्तदृष्टिखेताध्यवसिता बोध्या । For a similar idea of निवातपद्मस्तिमितेन चक्षुषा नृपस्य कान्तं पित्रतः सुताननम् । महोदधेः पूर इवेन्दुदर्शनाद्गुरुः प्रहर्षः प्रयभूव नात्मनि ॥ Rag. III. 17.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महीभृतः पुत्रवतो ऽपि दृष्टिस्  
+मही-भृतः पुत्रवतो ऽपि दृष्टिस्  
 तस्मिन्न् अपत्ये **न जगाम तृप्तिम्**।  
-अनन्त-पुष्पस्य मधोर्+++(=वसन्तस्य)+++ हि चूते  
-द्विरेफ-माला स-विशेष-सङ्गा॥ १.२७॥  
+अनन्त-पुष्पस्य मधोर् +++(=वसन्तस्य)+++ हि चूते  
+द्विरेफ-माला स-विशेष-सङ्गा ॥ १.२७॥  
 +++(अ५)+++
 </details>
 
@@ -1380,15 +1938,20 @@ The Gods' bright river bathes with gold the skies,
 And pure sweet eloquence adorns the wise;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(27.) The eyes of the Mountain-lord, though having a son, were never satiated with resting on this his child; the row of bees, indeed, is more fondly attached to the mango tree (blossoms), though the vernal season blooms with countless flowers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 महीभृतः पुत्रवतोऽपि दृष्टिस्तस्मिन्नपत्ये न जगाम तृप्तिम् ।  
-अनन्तपुष्पस्य मधोर्हि चूते द्विरेफमाला सविशेषसङ्गा ॥ 1.27 ॥  
+अनन्तपुष्पस्य मधोर्हि चूते द्विरेफमाला सविशेषसङ्गा ॥ 1.27 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-पुत्रवतोऽपि महीभृतो दृष्टिः तस्मिन् अपत्ये तृर्प्ति न जगाम । हि अनन्तपुष्पस्य मधोः द्विरेफमाला चूते सविशेषसङ्गा ।  
+पुत्रवतोऽपि महीभृतो दृष्टिः तस्मिन् अपत्ये तृर्प्ति न जगाम । हि अनन्तपुष्पस्य मधोः द्विरेफमाला चूते सविशेषसङ्गा ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1405,28 +1968,44 @@ And pure sweet eloquence adorns the wise;
 
 (विवरणम्) चूतपुष्पोद्गमं वर्णयति — सख्युरिति । मधुः समाप्तिं नीते नवचूतबाणे द्विरेफान् निवेशयामास । मधुर्वसन्तः समाप्तिं सम्पूर्णतां नीते प्रापिते नवचूतबाणे नूतने चूतकुसुम एव बाणे शरे । अधिकरणसप्तमी चेयम् । द्विरेफान् मधुकरान् निवेशयामास निवेशितवान् । अत्रोत्प्रेक्षते — सख्युः मनोभवस्य नामाक्षराणीवेति । सख्युः निजपरमसखस्य मनोभवस्य कामदेवस्य नामाक्षराणि नामद्योतकान्यक्षराणीव । अक्षराणां मषीरूषितत्वेन वर्णसाम्यं सन्निवेशसाम्यं चोत्प्रेक्षाहेतुः । उद्दीपनत्वप्रतीतिः फलम् । चूतपुष्परूपस्य बाणस्य तत्किसलयरूपं पत्रमप्याह — प्रवालोद्गमचारुपत्रे इति । अत्रोद्गमशब्द उद्गमनक्रियावाचकोऽपि उद्गमनक्रियायाः पत्रत्वानुपपत्तेः कार्यकारणभावसम्बन्धादुद्गतं द्रव्यं लक्षयति । किसलयानां तात्कालोपपन्नत्वप्रतिपादनमुखेनातपादिभिरपरिक्लिष्टताप्रतीतिश्च फलम् । उद्गतं प्रवालमेव चारु सुन्दरं पत्रं यस्य तस्मिन् । अत्र किसलयानां सन्निवेशादिसाम्यात् पत्रत्वरूपणम् । उत्तेजनवाजरचनादिभिः सम्पूर्णतां नीते हि शरे नामाक्षराणि लिख्यन्त इति लोकप्रसिद्धः क्रमः समाप्तिं नीते इत्यनेनोक्तः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+एक
+-म
+३७.
+महीभृत इति । अत्र पर्यायप्रक्रमभङ्गदोषं पश्यन् काव्यप्रकाशकृदुक्तवान्अपत्यवतोऽपीति युक्तम्। अत्र सत्यपि पुत्रे कन्यारूपेऽपत्ये सस्नेहोऽभूदिति केचित् ' समर्थयन्त इति । तस्य चान्यदीयं समर्थनमपि नानुमतम्। अनुमतत्वे पाठान्तरं न दद्यात् । दत्त्वा वा यद्वेत्यादि विकल्पवाचि पदमनन्तरवाक्ये प्रयुञ्जीत । न च केचिदित्येकीयमतत्वेन निर्दिशेत्। युक्तं चैतत् । तथाहि – प्रतिवस्त्वलङ्कारे दृष्टान्तदाष्टन्तिकयोर्वाक्यार्थयोर्बिम्बप्रतिबिम्बभावेन भाव्यम् । अन्यथा तद्भावासंभवात् तदसम्भवे च भवत्येकवाक्यता न स्यात् । एवं स्थितेऽत्र दृष्टान्ते पुष्पशब्देन सामान्यवाचिनोपक्रमे चूतशब्देन विशेषवाचिनोपसंहारः । दाष्टन्तिके पुत्रशब्देन विशेषवाचिनोपक्रमे अपत्यशब्देन सामान्यवाचिनोपसंहारः, सर्वनामवशाद्वा विशेषान्तरवाचिनोपसंहारः । ततश्च न बिम्बप्रतिबिम्बभाव इति । ननु - आत्मजस्तनयः सूनुः सुतः पुत्रः स्त्रियान्त्वमी।
+आहुर्दुहितरं सर्वेऽपत्यं तोकं तयोः समे॥
+इत्यमरसिंहवचनाद् विशेषवाचिनः पुत्रशब्दस्य कथमपत्यपर्यायत्वम् । भिन्नव्युत्पत्तिनिमित्तयोः प्रवृत्तिनिमित्तैक्ये हि पर्यायत्वम् । नैवम्। सामान्यवाच्यपि पुत्रशब्दोऽस्ति । तथाश्वलायनगृह्ये दर्शनाद् 'यदि कामयते पुमांस एव मे पुत्रा जायेरन्निति । एवञ्च सामान्यविशेषरूपोभयार्थवाचिनः पुत्रशब्दस्य सामान्यार्थत्वे पर्यायप्रक्रमभङ्गः । तत्परिहाराय तु विशेषार्थत्वे वाक्यार्थयोरनन्वयः । तत्रानन्वयात् पर्यायप्रक्रमभेदो वरम्। तदपेक्षयाल्पदोषत्वात् । महाकविप्रयोगे चासंभावनीयस्तादृशो वाक्यार्थदोषः । न हि मन्दचक्षुरपि पुरःस्थं द्विरदवरं न पश्येत् किमुत चक्षुष्मान् । अनयैव खलु युक्त्या व्यक्तिविवेककाव्यप्रकाशकारौ महामती प्रक्रमभेदमेवाङ्गीचक्रतुः ॥ २६॥
+पितुस्तस्यां स्नेहातिशयमाह-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभा-महत्या शिखयेव दीपस्,  
-त्रिमार्गयेव त्रिदिवस्य मार्गः।  
+त्रिमार्गयेव त्रि-दिवस्य मार्गः।  
 संस्कारवत्य् एव गिरा मनीषी +++(हिमवान्)+++  
-**तया स पूतश्** च विभूषितश् च॥२८॥  
+**तया स पूतश्** च विभूषितश् च ॥२८॥  
 +++(अ५ र५)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(28.) By her he received (additional) sanctity and was also glorified, even as the lamp is by its exceedingly brilliant flame or the heavenly path by the Ganges (lit. the river of three courses) or the wise by refined speech.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रभामहत्या शिखयेव दीपस्त्रिमार्गयेव त्रिदिवस्य मार्गः ।  
-संस्कारवत्येव गिरा मनीषी तया स पूतश्च विभूषितश्च ॥ 1. 28 ॥  
+संस्कारवत्येव गिरा मनीषी तया स पूतश्च विभूषितश्च ॥ 1. 28 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-प्रभामहत्या शिखया दीप इव, त्रिमार्गया त्रिदिवस्य मार्ग इव, संस्कारवत्या गिरा मनीषी इव, तया स पूतो विभूषितश्च ।  
+प्रभामहत्या शिखया दीप इव, त्रिमार्गया त्रिदिवस्य मार्ग इव, संस्कारवत्या गिरा मनीषी इव, तया स पूतो विभूषितश्च ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1444,6 +2023,24 @@ And pure sweet eloquence adorns the wise;
 (विवरणम्) कर्णिकारपुष्पोद्गमं वर्णयति — वर्णेति । कर्णिकारं वर्णप्रकर्षे सति निर्गन्धतया चेतः दुनोति स्म । कर्णिकारं कर्णिकारकुसुमं वर्णप्रकर्षे वर्णस्य प्रकर्षे उत्कर्षे कान्त्यतिशये सत्यपि निर्गन्धतया निर्गतो गन्धो यस्मात् तन्निर्गन्धं, तस्य भावस्तत्ता, तया सौरभ्याभावेन हेतुनेत्यर्थः । चेतः चित्तं दुनोति स्म अपीडयत् । सहृदयानामिति शेषः । नात्र काचिदनुपपत्तिरित्याह — विश्वसृजः प्रवृत्तिः गुणानां सामग्र्यविधौ प्रायेण पराङ्मुखीति । विश्वं सृजतीति विश्वसृग् ब्रह्मा, तस्य । प्रवृत्तिः व्यापारः गुणानां सामग्र्यविधौ सम्पूर्णताविधाने प्रायेण प्रायशः पराङ्मुखी विमुखी । अस्य वाक्यस्य कर्णिकारकुसुमानां निर्गन्धतया सहृदयहृदयपीडाविधाने तात्पर्यमिति प्रतिभाति । तच्चायुक्तम् । तथा सति प्रकृष्टशृङ्गारोद्दीपनवर्णनानुगुणत्वभङ्गप्रसङ्गात् । तस्मादेवमत्र तात्पर्यं वर्णनीयम् । कर्णिकारकुसुमं तथा नामात्युज्ज्वलं यूनां हृदयहारि जातं, यथा तेषां निर्ग-
 न्धतामवधार्य सहृदयहृदयैर्दूयत इति पूर्वार्धे वाक्यार्थः । तथा च सति सर्वपदार्थेषु विधातृदौश्शील्यादेवमेव गुणसामग्र्याभाव इति नात्र काचिदनुपपत्तिरित्यर्थान्तरन्यासोऽपि सुघटो भविष्यति ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+३९
+प्रभेति । दीपो नाम स्निग्धवर्त्यादिगतो वह्निः । शिखा तु तस्य • क्षणनश्वरोऽवयवप्रसरः । त्रिदिवस्य मार्ग आकाशः । संस्कारवत्या लक्षणानुसारिण्या । दीपस्य पूतत्वमवतमसमेलनाभावः । आकाशस्य तच्छीकरादिसम्पर्कात् तत्रत्यानां दुरितक्षयः । मनीषिणः पुण्यलाभः । तदुक्तम्— 'एकः शब्दः सम्यग् ज्ञातः सुष्ठु प्रयुक्तः स्वर्गे लोके कामधुग् भवतीति । महीभृतस्त्वनुग्रहोन्मुखया तया मलमायाकर्मतत्कार्याणां दग्धप्रायता । विभूषितत्वं तु सर्वत्र जनितशोभत्वम् । अत्र व्यङ्ग्येनापि केनचित् साधारणधर्मेण प्रत्युपमानं भिन्नेनावश्यं भवितव्यमिति केचिन्मन्वते। न तदलङ्कारकृतामनुमतम् । अनुमतं चेन्मालोपमाप्रस्तावेऽभिदध्युः । ते तु प्रत्युतास्या अभिन्नभिन्नधर्मत्वेन द्वैविध्यमूचुः ।
+अधनस्येव दातृत्वं क्लीबस्येवास्त्रकौशलम् ।
+अज्ञस्येव प्रगल्भत्वमकवेः शास्त्रवेदनम् ||
+इत्यत्र त्वश्रूयमाणत्वात् साधारणधर्मस्याक्षेपे कर्तव्ये औचित्यादनेक आक्षिप्यते, न तु व्यज्यते । यत्र तु महाकविप्रयोगे क्वचिद् व्यङ्गयेनापि भूयेत तत्राधिकं चारुत्वमस्तु। न त्वेतावता तन्नियमः । न चैकस्मिन्नुपमान उपात्ते उपमानान्तरवैयर्थ्यशङ्कया यव्यङ्ग्यधर्मभेदो मृग्यः । उपमानान्तरम्य सौन्दर्यातिशयहेतुत्वात् । यथालङ्कारान्तरस्य चन्द्र इव वदनकमलमस्या इति ॥ २७॥
+चाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 28. त्रिमार्गगा - Lit. flowing in three courses; the river (Ganges, respectively called Mandakini. Bhágirthi and Bhogavati, as it flows in heaven, on earth and in the nether world. त्रिदिव-mark the comp; here त्रि is equivalent to तृतीय ; the third world. See also Malli संस्कारवस्था - P08808sed of grammatical purity refined ; polished. मनीषी -मनीषा talent अस्यास्ति Here Malli explains this word as the Sid. Kau. does (fr. मनस + ईषा + इन् ), according to the Vart. शकन्ध्यादिषु पररूपं वाच्यम् । Here अस् +ई (in मनम् + ईषा) are combined into ई and thus thoro is पररूपसन्धि. Elsewhere ( Rag I. 11. ) he follows the Bhá. (which is perhaps better as the word here is a and the meaning is more directly got.) and says मनसः इंषिणः धीराः विद्वांस इति यावत् with the remark पृषोदरादिश्वात्साधुः - Note Malli's remarks on the use of the at js प्रभामहत्या and संस्कारवत्या.
+
+(Sl.) 20. मस्दाकिनी - मन्दमकितुं शीलमस्या : lowing gently; here refers to the Ganges on earth ; ( भूगङ्गा ) the current flowing down the valley of Badarikedar in the Himalayas. The heavenly Gauges fell on the peak of the mount Meru (Hima. laya) and thence flowed to the nother world (then called पाताखगङ्गा ) Originally the name of a tributary of the Ganges, but afterwards identified with the Ganges. Ste Rag. XIII. 48. Handicrafभ: - This shows the religious tendency of her mind from girlhood, Young girls are described as fond of sports of this kind ; of तत्र स्खलु मन्दाकिन्याः पुलिनेषु सिकतापर्वतकेलिभिः क्रीडन्ती &e. Vik. IV. p. 93. मन्दाकिन्याः .........अन्बेष्टम्येः कनकसिकतामुष्टिनिक्षेपगूढः संकीढन्ते मणिभिरमरमार्थिता यत्र कन्याः ॥ Mog. II. 6. कन्दुकै: This is also a favourite pastime of young maidens; cf. कराभिघातोत्थितकन्दुकेचं &e. Rag. XVI. 83. Sl. quoted in the Sar, K, as an instance of #fam or sportiveness. 
+(17)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1451,7 +2048,7 @@ And pure sweet eloquence adorns the wise;
 मन्दाकिनी-सैकत-वेदिकाभिः  
 सा कन्दुकैः कृत्रिम-पुत्रकैश् च।  
 **रेमे** मुहुर् मध्यगता सखीनां  
-**क्रीडा-रसं निर्विशतीव** बाल्ये॥२९॥
+**क्रीडा-रसं निर्विशतीव** बाल्ये ॥२९॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1465,15 +2062,20 @@ Shedding new lustre on his old descent,
 His loveliest child, his richest ornament.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(29.) In childhood surrounded by her companions, she, entering, as it were, into the spirit of sport often played with balls and dolls (made of cloth &c.) and with altars built on the sands of the Ganges.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्दाकिनीसैकतवेदिकाभिः सा कन्दुकैः कृत्रिमपुत्रकैश्च ।  
-रेमे मुहिर्मध्यगता सखीनां क्रीडारसं निर्विशतीव बाल्ये ॥ 1. 29 ॥  
+रेमे मुहिर्मध्यगता सखीनां क्रीडारसं निर्विशतीव बाल्ये ॥ 1. 29 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सा बाल्ये क्रीडारसं निर्विशती इव सखीनां मव्यगता (सती) मन्दाकिनीसैकतवेदिकाभिः कृत्रिमपुत्रकैश्च मुहुः रेमे ।  
+सा बाल्ये क्रीडारसं निर्विशती इव सखीनां मव्यगता (सती) मन्दाकिनीसैकतवेदिकाभिः कृत्रिमपुत्रकैश्च मुहुः रेमे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1490,6 +2092,14 @@ His loveliest child, his richest ornament.
 
 (विवरणम्) पलाशकुसुमोद्गमं वर्णयति-बालेति । पलाशानि बभुः । (पलाशानि) पलाशकुसुमानि बभुः शुशुभिरे । अत्रोत्प्रेक्षते -- वसन्तेन सद्यः समागतानां वनस्थलीनां नखक्षतानीवेति । वसन्तेन सद्य एव समागतानां सङ्गतानाम् । प्रवासप्रत्यागमनसमये हि नखक्षतानि बहुलानि भवन्तीति सद्य इत्युक्तम् । वनस्थलीनां वनराजीनां नखक्षतानि नखव्रणानीव । सद्यो नखक्षतानीति वान्त्रयः । सद्यः समुत्पन्नानि नखक्षतानीवेत्यर्थः । तेषामेवातिलोहितत्वोपपत्तेः । पलाशकुसुमानां नखक्षतत्वोत्प्रेक्षायां हेतुमाह -- बालेन्दुवक्राणीत्यादिना विशेषणद्वयेन । अविकासभावाद् बालेन्दुवक्राणीति । अविकासभावाद् विकासराहित्याद् बालचन्द्रवद्वक्राणि कुटिलानि । अविकसितानामेव वक्रत्वाद्, वक्राणामेव नखक्षतसादृश्यादविकासभावादित्युक्तम् । तथा अतिलोहितानि अत्यन्तरक्तवर्णानि ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+मन्दाकिनीति । क्रीडारसादिति पाठः । निर्विशतीति हेत्वर्थे शता । यथा राजानमाराधयन् धनं विन्देतेति । यथा क्रीडारसहेतुकमस्या बाल्यग्रहणं तद्धेतुकं च रमणमित्युत्प्रेक्ष्यते, तथा सातिशयं रेम इत्यर्थः । ननु बाल्यग्रहणस्य रमणे हेतुत्वं नोत्प्रेक्ष्यं, वास्तवत्वात्। न क्रीडारसहेतुकस्य तस्य तदसिद्धेः । लोकानुजिघृक्षया हि सर्वो व्यापारो भगवत्याः । तर्हि तदेवोत्प्रेक्ष्यं, न तु बाल्यग्रहणस्य रमणे हेतुत्वमपि । नैवम्। बाल्यग्रहणस्यैवासिद्धायमानत्वात् । यथा विधिवाक्ये चारेण पश्येदित्यादौ प्रधानभूतदर्शनादिक्रियाभिनिर्वर्तकस्वक्रियाभिसंवन्धाच्चारादेः साध्याय-
+प्रथमः सर्गः
+४१
+मानता, तथेहाप्यसिद्धक्रीडारसहेतुकत्वान्वयाद् बाल्यग्रहणस्यासिद्धायमानता । तत्र च यथा चारादेः करणत्वादिमात्रं विधेयं, तथात्र बाल्यग्रहणस्य हेतुत्वमात्रम् । यथा च प्रमाणान्तरसिद्धत्वाद् दर्शनादेर्न विधेयत्वं, तथा प्रकृतत्वाद् रमणस्य नोत्प्रेक्ष्यत्वम् । न चानैकान्तिकः प्रकृतत्वहेतुः । प्रकृतस्य ह्यतिशयाधानाय तत्राप्रकृतमुत्प्रेक्ष्यते । प्रकृतं तु तस्य विषयत्वेनावतिष्ठते। तस्येहोत्प्रेक्ष्यत्वे मिथ्यात्वंमनलङ्कारत्वं च स्यात्। अलङ्कारान्तरेष्वप्ययं न्यायोऽनुसन्धेयः । तर्हि 'त्वन्मुखमिव कमलमि' त्यत्र कथं प्रकृतस्योपमानत्वम्। न तत्रोपमानत्वं वास्तवम् । इह तूत्प्रेक्ष्यत्वं वास्तवमेवेति विशेषः । एवञ्चोक्तन्यायेन रमणस्याप्यसिद्धायमानत्वं स्यादिति चोद्यमपि परिहृतम् । अथवा क्रीडारसहेतुकत्वविशिष्टस्य बाल्यग्रहणस्यासिद्धत्वं यथा 'कपालेनोन्मुक्तः स्फटिकधवलेनाङ्कुर इवेत्यत्र कपालोन्मुक्तत्वविशिष्टस्याङ्करस्य । क्रीडारसमिति पाठे क्रीडया क्रीडारसेन रसो यत्रेति विग्रहेऽप्ययमेवार्थनिर्वाहः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1497,7 +2107,7 @@ His loveliest child, his richest ornament.
 **तां** हंस-मालाः शरदीव गङ्गां,  
 महौषधिं नक्तम् इवात्म-भासः।  
 स्थिरोपदेशाम् उपदेश-काले  
-**प्रपेदिरे प्राक्तन-जन्म-विद्याः**॥३०॥  
+**प्रपेदिरे प्राक्तन-जन्म-विद्याः** ॥३०॥  
 +++(र५ अ५)+++
 </details>
 
@@ -1509,15 +2119,20 @@ The sparkling Ganga laved her heavenly home,
 And o'er her islets would the maiden roam
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(30.) To her, whose impressions (of the previous life) were pernianent, the lores, acquired in the past life, came at the time of instructing her, as do the flocks of swans to the Ganges, in autumn, or their own lustre to the medical herbs at night.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां हंसमालाः शरदीव गङ्गां महौषधिं नक्तमिवात्मभासः ।  
-स्थिरोपदेशामुपदेशकाले प्रपेदिरे प्राक्तनजन्मविद्याः ॥ 1. 30 ॥  
+स्थिरोपदेशामुपदेशकाले प्रपेदिरे प्राक्तनजन्मविद्याः ॥ 1. 30 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-स्थिरोपदेशां ताम् उपदेशकाले प्राक्तनजन्मविद्याः शरदि गङ्गां हंसमाला इव नक्तं महौषधिम् आत्ममास इव प्रपेदिरे ।  
+स्थिरोपदेशां ताम् उपदेशकाले प्राक्तनजन्मविद्याः शरदि गङ्गां हंसमाला इव नक्तं महौषधिम् आत्ममास इव प्रपेदिरे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1535,6 +2150,19 @@ And o'er her islets would the maiden roam
 (विवरणम्) तिलककुसुमोद्गमं चूतपल्लवोद्भवं च युगपद् वर्णयति — लग्नेति । मधुश्रीः मुखे तिलक प्रकाश्य बालारुणकोमलेन रागेण चूतप्रवालोष्ठम् अलञ्चकार । मधुश्रीः वसन्तलक्ष्मीः मुख एव मुखे प्रारम्भे वदने च तिलकमेव तिलक तिलककुसुमं विशेषकं च । ऽतिलकः क्षुरकः श्रीमानिऽति, ऽतमालपत्रतिलकचित्रकाणि विशेषकमिऽति चामरः । प्रकाश्य अतिशयेन सम्पाद्य । बालः अभिनवोदितः अरुणः सूर्यः । ऽअरुणो भास्करेऽपि स्यादिऽत्यमरः । बालश्चासावरुणश्चेति बालारुणः, तद्वत्कोमलेन मनोहरेण रागेणैव रागेण रक्तवर्णेन लाक्षारसेन च । ऽरक्तवर्णेऽनुरागे च रागो लाक्षारसेऽपि चेऽति भोजः । चूतस्य प्रवालं चूतप्रवालं, चूतप्रवालमेवोष्ठं चूतप्रवालोष्ठम् अलञ्चकार अलङ्कृतवती । मुखे तिलकयोग्यतां दर्शयति — लग्न-
 द्विरेफाञ्जनभक्तिचित्रे इति । लग्नैः सक्तैः द्विरेफैः भ्रमरैरेवाञ्जनैः कृतया भक्त्यैव भक्त्या भागेन विन्यासेन च पत्रभङ्गेन च चित्रे आश्चर्यभूते । अत्र प्रवादादीनामोष्ठत्वादिरूपणानि शब्दैरेवोक्तानि । मधुश्रियः प्रसाधनप्रवृत्तनायिकात्वरूपणं पुनरर्थसामर्थ्यात् प्रतीयते इत्येकदेशविवर्तिरूपकमिदम् । ऽश्रौता आर्थाश्च ते यस्मिन्नेकदेशविवर्ति तद्दिऽति । अरुणाचलनाथस्तु-मुखतिलकरागशब्दानां वदनविशेषकलाक्षावाचित्वेन लिङ्गविशेषेण च प्रसाधनप्रवृत्तनायिकात्वप्रतीतौ समासोक्तिः। तामेव च रूपकमुपस्करोतीत्युक्तवान्। तत्कथमिति (न) ज्ञायते, एकदेशविवर्तिरूपकेणैव वसन्तलक्ष्म्या नायिकात्वप्रतीतौ सिद्धायां समासोक्त्या निरर्थकत्वात् । एतदलङ्कारसर्वस्वे प्रपञ्चितम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तामिति । स्थिरो वासनारूपेण उपदेशः पूर्वजन्मकृतो यस्याः । उपदेश आचार्यैः कृतः, तस्य काले यौवनादर्वाचि वयसि । यदाह मुनिः प्राग् यौवनाद् युवतिरि'ति । न च विद्यासु स्त्रिया नाधिकारः । तस्यापि मुनिना समर्थितत्वात् । अत्र स्थिरोपदेशामिति उपदेशकाल इति च विद्याविनयस्य स्वाभाविकः कृतकश्चेति यावंशावुक्तौ तयोः प्रत्येकं प्रतिविम्बनायोपमानद्वयं दत्तमित्यवसेयम्। आचार्याणामनतियत्नश्च द्योत्यते ॥ २९ ॥
+,
+अथ देव्या विद्याग्रहणप्रकारमाह-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 30. स्थिरोंपदेशi - With whom instruction ( knowledge acquired) was permanent i, e, who retained a permanent impression of what she had learnt (in her former existence) and hence ( उपदेशकाले ) at the time of her education, the different lores of her past life manifested themselves to Pár. withont being taught soe Malli. प्राक्तन-प्राग्भवं प्राक्तने, प्रात: नं च तज्जन्म च तस्य विद्योः । Cf. Rag. III. 30. The sons of Ráma 
+had the knowledge of the use of the Jṛmbhaka missiles manifested to thom without instruction. See Uttar. II. p. 52. of. गङ्गां यथा हंसखगाः शरत्सु व रात्री स्वभासस्तु यथा महौषधीः । गुरूपदेशापदेशपण्डितां तां पूर्वसंस्कारगणा यमुर्मुदा ॥ S. I'.
+</details>
 </details>
 
 ## यौवनम्
@@ -1544,9 +2172,9 @@ And o'er her islets would the maiden roam
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अ-सम्भृतं **मण्डनम्** अङ्ग-यष्टेर्,  
-अनासवाख्यं+++(=सुरा-रहिताख्यम्)+++ **करणं** मदस्य।  
+अनास-वाख्यं +++(=सुरा-रहिताख्यम्)+++ **करणं** मदस्य।  
 कामस्य पुष्प-व्यतिरिक्तम् **अस्त्रं**  
-बाल्यात् परं +++(यौवनाख्यं)+++ साथ **वयः प्रपेदे**॥३१॥
+बाल्यात् परं +++(यौवनाख्यं)+++ साथ **वयः प्रपेदे** ॥३१॥
 +++(अ५)+++
 </details>
 
@@ -1561,15 +2189,21 @@ As swans in autumn in assembling bands
 Fly back to Ganga's well-remembered sands:
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(31.) 
+Now she reached an age, beyond childhood, which is in itself an embellishment, not artificial, to the slim body, a cause of exhilaration not known as wine, a missile of Káma (but) other than the flowery one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 असंभृतं मण्डनमङ्गयष्टेरनासवाख्यं करणं मदस्य ।  
-कामस्य पुष्पव्यतिरिक्तमस्त्रं बाल्यात्परं साथ वयः प्रपेदे ॥ 1. 31 ॥  
+कामस्य पुष्पव्यतिरिक्तमस्त्रं बाल्यात्परं साथ वयः प्रपेदे ॥ 1. 31 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अथ सा अङ्गयष्टेः असंभृतं मण्डनम्,अनासवाख्यं मदस्य करणं, कामस्य पुष्पव्यतिरिक्तम् अस्त्रं बाल्यात् परं वयः प्रपेदे ।  
+अथ सा अङ्गयष्टेः असंभृतं मण्डनम्,अनासवाख्यं मदस्य करणं, कामस्य पुष्पव्यतिरिक्तम् अस्त्रं बाल्यात् परं वयः प्रपेदे ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1587,14 +2221,27 @@ Fly back to Ganga's well-remembered sands:
 (विवरणम्) इत्थं वसन्तागमनवेलायां स्थावराणां विकारं प्रतिपाद्य जङ्गमानां विकारमप्याह मृगा इत्यादिभिस्तिसृभिः श्लोकैः-मृगा इति । मृगाः मदोद्धताः प्रत्यनिलं वनस्थलीः विचेरुः । मृगाः एणादयः मदोद्धताः मदेनोद्धताः अतिगर्विताः सन्तः । प्रत्यनिलमित्यव्य-
 यीभावः । अनिलो वायुः । अनिमभिमुखीकृत्येत्यर्थः । वनस्थलीः वनभूमीः । अत्यन्तसंयोगे द्वितीया । विचेरुः विविधं चेरुः । अत्र मदोद्धतत्वमनिलाभिमुखप्रसरणे हेतुः । मदोद्धतानां मृगाणां स्वभावश्चायम् । अनिलाभिमुखगमनस्य फलमाह — प्रियालद्रुममञ्जरीणां रजःकणैः विघ्नितदृष्टिपाता इति । प्रियालसंज्ञो द्रुमः प्रियालद्रुमः । ऽराजादनः प्रियालः स्यादिऽत्यमरः । तेषां मञ्जर्यः प्रियालद्रुममञ्जर्यः । तासां रजःकणै रजसां रेणूनां कणैः लेशैः । ऽलवलेशकणाणवःऽ इत्यमरः । विघ्निताः सञ्जातविघ्नाः दृष्टिपाता नेत्रप्रचाराः येषां ते तथा। रजःकणप्रतिहतावलोकनसामर्थ्या इत्यर्थः । मदोद्धतानां स्वनाश एव फलमिति भावः । वनस्थलीनां तत्कालविशेषणमाह — मर्मरपत्रमोक्षाः इति । मर्मरो मर्मरध्वनियुक्तः पत्राणां मोक्षो मोचनं यासां तास्तथा । ऽमर्मरः पर्णशब्दे स्यादिऽति भोजः । मृगाणां धावने पादाभिघातवशात् प्रसार्यमाणानां पर्णानां मर्मरध्वनिरत्र विवक्षितः । अथवा मर्मरः पत्रमोक्षो यासामिति विग्रहः । अत्र तु शुष्कतया वृक्षात् पततां पर्णानां ध्वनिर्विवक्षितः । वसन्ते हि पुराणानि पर्णानि पतन्ति, अभिनवानि चोत्पद्यन्ते । अत्र स्वभावोक्तिः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+४३
+असम्भृतमिति । असंभृतमसंपादितं मण्डनमलङ्क्रियासाधनम्। अनासवाख्यं आसवत्वशून्यमित्यर्थ । अस्त्रं जयसाधनम् । अथानन्तरं, कालक्रमेणेत्यर्थः । अत्र संभृतत्वादिर्मण्डनादेः प्रसिद्धो हेतुर्व्यावर्त्यते, हेत्वन्तरं च स्तनोद्भेदधातूपचयलावण्यलक्ष्मीलाभादिर्विभाव्यत इति विभावनात्रालङ्गार इति भोजः । कश्चित् तु विभावनायाममुं श्लोकमुदाहृत्य 'अत्र द्वितीये पादे मदस्य प्रसिद्धं यदासवाख्यं करणं तदभावेऽपि यौवनहेतुकत्वेनोपनिबन्धः कृत' इति योजनां कृत्वा 'असंभृतं मण्डनमिति कामस्य पुष्पव्यतिरिक्तमस्त्रमिति चात्र विवदन्ते - इयमेव विभावनेति केचित् । संभरणस्य पुष्पाणां च मण्डनमस्त्रं च प्रत्यकारणत्वाद् वार्तमेतद्' इति पादद्वये विभावनां निराकृतवान् । तत्र च रूपकमुत्कटत्वेन प्रतीयते ॥ ३०॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+SI. 31. असंभूतं - ( अकृत्रिम ) lit, not brought about by outer ( artificial ) monns. अङ्गयष्टे:अहं यष्टिरिव & slim or slender body. अनासवाख्यं -आसव इति आख्या यस्य तदासवारव्यं तन्न भवतीति चेताविकारजनकं, Chár; Cf तस्या उन्मादयितु रूपं प्रेक्ष्य | Shk, I. p. 31; or मद may moau here मदविकारs to which youth gives rise ; Cf. मधु नयनयोर्विभ्रमादेशदक्षं । Meg. II. 12; see also infia. IV. 12. पुष्पव्यतिरिक्त ० पुष्पेभ्यः (ie tho flowers forming his arrows ) व्यतिरिक्तमधिकं (in excess over, other than ) अभ्रम् । 
+The five flowers forming the arrows of Káma are अरविन्दमशोकं च सूतं च aefaer | नीलोत्पलं च पञ्चैते पञ्चवाणस्य सायकाः ॥ Some substitute शिरीष for नवमल्लिकाअरवि०. शिरीषं नीलमुपलम् । तं चेति प्रकीर्त्यते पञ्च० ॥ बाल्यात्परं - So in Bag. बाल्यात्परामिव दशां V. 63. 
+Sl quoted in 8. D. as an instance of योवनशोमा, and in Sar. K. as of चित्रा नाम कारणान्तरविभावना.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उन्मीलितं तूलिकयेव चित्रं,  
 सूर्यांशुभिर् भिन्नम् इवारविन्दम्।  
-बभूव तस्याश् चतुर्-अस्र+++(=कोण)+++-शोभि  
-**वपुर् विभक्तं** नवयौवनेन॥३२॥
+बभूव तस्याश् चतुर्-अस्र +++(=कोण)+++ -शोभि  
+**वपुर् विभक्तं** नवयौवनेन ॥३२॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1605,15 +2252,20 @@ As herbs beneath the darksome shades of night
 Collect again their scattered rays of light:
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(32.) Her body, charming in its perfect symmetry, was unfolded ( developed) by fresh youth like a painting gradually growing under the brush (of a painter), or like a lotus blooming under the ( influence of the) rays of the sun.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उन्मीलितं तूलिकयेव चित्रं सूर्यांशुभिर्भिन्नमिवारविन्दम् ।  
-बभूव तस्यश्चतुरस्त्रशोभि वपुर्विभक्तं नवयौवनेन ॥ 1. 32 ॥  
+बभूव तस्यश्चतुरस्त्रशोभि वपुर्विभक्तं नवयौवनेन ॥ 1. 32 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-नवयौवनेन विभक्तं तस्या वपुः तूलीकया उन्मीलितं चित्रम् इव, सूर्यांऽशुभिः भिन्नम् अरविन्दम् इव चतुरस्त्रशोभि बभूव ॥ 1. 32 ॥  
+नवयौवनेन विभक्तं तस्या वपुः तूलीकया उन्मीलितं चित्रम् इव, सूर्यांऽशुभिः भिन्नम् अरविन्दम् इव चतुरस्त्रशोभि बभूव ॥ 1. 32 ॥
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1631,6 +2283,20 @@ Collect again their scattered rays of light:
 
 (विवरणम्) कोकिलकूजितं वर्णयतिचूतेति । पुंस्कोकिलः मधुरं चुकूज यत् तदेव स्मरस्य मनस्विनीमानविघातदक्षं वचनं जातम् । पुमान् कोकिलः पुंस्कोकिलः । कूजनसामर्थ्यप्रतिपादनार्थं पुंस्त्वविशेषणम् । मधुरमिति कूजनक्रियाविशेषणम् । चुकूज कूजनं कृतवान् यत्, तदेव कूजनं स्मरस्य मदनस्य मनस्विनीनां प्रणयिनीनां मानस्याभिमानस्य विघाते उन्मूलने । अत्र मनस्विनीत्वं मानोत्पत्तौ हेतुः । दक्षं विदग्धं वचनं वाक्यं जातम् । वसन्तागमनवेलायां यत् कोकिलकूजनं जातं, तदेव प्रत्युपस्थितं तृतीयंपुरुषार्थं मा परित्यजत, अलमभिमानविलम्बनेनेत्यादिरूपं मदनवचनमासीदित्यर्थः । अनेन कोकिलालापस्योद्दीपकत्वं प्रतिपादितम् । निरर्थकस्यापि कोकिलालापस्य कामिजनबन्धुभूतस्य विदग्धतरस्य स्मरस्य (च?) प्रियतमाभिमानविघातदक्षवचनत्वेन रूपणाद्रूपकम् । अत्र स्वरमाधुर्यमुद्दीपनत्वे हेतुः । स्वरमाधुर्यहेतुमाह - चूताङ्कुरास्वादकषायकण्ठ इति । चूतानामङ्कुरस्याभिनवोद्भिद्यस्य पुष्पस्यास्वादेनादनेन कषायो रक्तः कण्ठो यस्य स तथा । ऽकषायस्तुवरेऽ इत्यारभ्य ऽरक्तेऽ इति केशवः । रक्तत्वं च सुस्वरता । सुस्वरकण्ठ इत्यर्थः । अनेन चूताङ्कुरास्वादनस्य गलामोद्भूतदोषनिरासकत्वमुक्तम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+उन्मीलितमिति । उन्मीलितं स्फुटीकृतम् । तूलिकया चित्रलेखनशलाकया। भिन्नं विकासितम्। चतुरस्रा शोभा यस्य । चतुरस्रब्दोऽयं निरूढलक्षणया समग्रार्थः । चतुरस्रशोभीति पाठे चतुरस्रं शोभितुं शीलमस्येति णिनिरिति वामनः । विभक्तं व्यक्तीकृतस्तनजघनादिसंस्थानमित्यर्थः । तूलिकयोन्मीलितं चित्रमिव सूर्यांशुभिर्भिन्नमरविन्दमिव च नवयौवनेन विभक्तं तस्या वपुश्चतुरश्रशोभं बभूवेत्यन्वयः । अत्रोन्मीलितभिन्नत्वे विभक्तत्वं च दृष्टान्तलङ्कारवदन्योन्यं बिम्बप्रतिबिम्बभावेन
+प्रथमः सर्गः
+४५
+स्थितानि यथास्वं धर्मिणि साधारणधर्मभूतस्य चतुरश्रशोभत्वस्य हेतवः । प्रथमेनोपमानेन सातिशयचमत्कारहेतुत्वं द्वितीयेन तु विशिष्टोपयोगयोग्यत्वं च वपुषः प्रत्याय्यते । नवशब्देन त्वापातत एवेदृशकार्यकारि यौवनं लब्धप्रतिष्ठत्वे किं किं न कुर्यादिति द्योत्पते । ननु लिङ्गवचनकालभेददोषाः कथमत्र न स्युः । उच्यते। दष्टताहेतोः साधारणधर्मभेदस्याभावादाद्ययोर्न दुष्टत्वम् । तृतीयस्तु कविप्रभावेण निराक्रियते ॥ ३१ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 32. उन्मीलित---gradually untolded ( like a flower opening up ). भिन्न — split up into its different parts, opened. अरविन्द - अराकाराणि पत्राणि विन्दति इति ; lit, having petals resembling the spokes of a wheel ; अर + विड् + अ ( : ) by Vartika on Pán. III. 1. 138. चतुरस्रशोभि - beautiful in (the four, hence ) all parts. चतुरस्र -Seo com.; the final अ is added by the Sttra सुप्रात सश्व सुदिव शारिकुक्ष चतुरस्रएणी पदाजपदप्रोष्ठपदाः । Pán. V. 4120. विभक्तं —the different parts being brought into bold reliet ; symmetrically developed. Quoted in Sar. K. as an instance of यौवनसम्पत्. 
+{
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1638,7 +2304,7 @@ Collect again their scattered rays of light:
 अभ्युन्नताङ्गुष्ठ-नख-प्रभाभिर्  
 निक्षेपणाद् रागम् इवोद्गिरन्तौ।  
 **आजह्रतुस् तच्-चरणौ** पृथिव्यां  
-**स्थलारविन्द-श्रियम्** अ-व्यवस्थाम्॥३३॥
+**स्थलारविन्द-श्रियम्** अ-व्यवस्थाम् ॥३३॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1664,15 +2330,20 @@ Ne'er pictured lily more divinely fair
 Unclosed her beauty to the morning air.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(33.) Her feet, while treading, gave to the earth the ever-sbifting beauty of land-lotuses in the shape of the radiance of her raised great toe and nails emitting, as it were, red colour.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अभ्युन्नताङ्गुष्ठनखप्रभाभिर्निक्षेपणाद्रागमिवोद्गिरन्तौ ।  
-आजह्रृतुस्तच्चरणौ पृथिव्यां स्थलारविन्दश्रियमव्यवस्थाम् ॥ 1. 33 ॥  
+आजह्रृतुस्तच्चरणौ पृथिव्यां स्थलारविन्दश्रियमव्यवस्थाम् ॥ 1. 33 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अभ्युन्नताङ्गुष्ठनखप्रभाभिः निक्षेपणात् रागम् उद्गिरन्तौ इव तच्चरणौ पृथिव्याम् अव्यवस्यां स्थलाऽरविन्दश्रियम् आजह्रृतुः ।  
+अभ्युन्नताङ्गुष्ठनखप्रभाभिः निक्षेपणात् रागम् उद्गिरन्तौ इव तच्चरणौ पृथिव्याम् अव्यवस्यां स्थलाऽरविन्दश्रियम् आजह्रृतुः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1701,6 +2372,25 @@ Unclosed her beauty to the morning air.
 
 कालशब्दस्याकालिकडादेशः । पूर्वव्यवस्थापितकालात् प्रागेव सञ्जातां सद्यो विनाशवतीं चेत्यर्थः । तां पूर्वप्रतिपादितां मधोर्वसन्तस्य प्रवृत्तिं विजृम्भणरूपं व्यापारं वीक्ष्य सम्यगवलोक्य कथञ्चिद् यथाकथञ्चिद् मनसामीशाः स्वामिनो बभूवुः । अत्र तपस्विन इति मतुबन्तेन स्थाणुवनौकस इति परमेश्वरसान्निध्यप्रतिपादनेन च मनोविक्रियाहेतुः प्रतिपादितः । आकालिकत्वादनिरूपि(तत्त्वा ? ता)गतत्वेन तु मनोविकारोत्पत्तौ हेतुः प्रतिपादितः । अत एव कथञ्चिदीशा बभूवुरित्युक्तम् । मनोविकारप्रशमनप्रकारमाह — प्रयत्नसंस्तम्भितविक्रियाणामिति । प्रयत्नैः प्रत्याहारादिरूपैर्व्यापारैः संस्तम्भिता सम्यक् स्तम्भिता विक्रिया वासनारूपेण वर्तमाना हर्षादिर्येषाम् । सपरिग्रहाणां तु तादात्विकी रतिः । हर्षादिरतीनां वासनारूपेण वर्तमानत्वमुक्तं शाकुन्तले— ‘‘रम्याणि वीक्ष्य मधुरांश्च निशम्य शब्दान् पर्युत्सुकीभवति यत् सुखितोऽपि जन्तुः । तच्चेतसा स्मरति नूनमबोधपूर्वं भावस्थिराणि जननान्तरसौहृदानि ॥ ’’ इति । महर्षयः कृतबहुविधप्रशस्ततपस्त्वात् परमेश्वरसान्निध्यवशाच्च प्राणायामप्रत्याहारादिभिरात्मनो मनोविकारं कथमपि निवारयामासुरित्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+यस्या रक्तनखौ पादावुन्नताग्री तलस्पृशौ ।
+निगूढगुल्फौ निचितौ सा स्यान्नृपतिसम्मता ॥
+साधारणधर्मभूतस्य
+T
+४६
+कुमारसम्भवे
+इति सामुद्रिकवचनाद् अभ्युन्नतत्वविशेषणम् । स्त्रीनखानां रक्तत्वमुचितम्। तथा चास्यान्यः प्रयोगः ‘अग्रे स्त्रीनखपाटलं कुरवकं श्यामं द्वयोर्भागयोरि'[विक्रमोर्व. २.७ ]ति । विक्षेपणात् सवेगप्रेरणात्, तज्जनितात् खेदादित्यर्थः । रागं लाक्षाम् । 'रागोऽनुरागे लाक्षायामिति यादवः । अव्यवस्थां सञ्चारिणीम्। अतः सविशेषेयं निदर्शना। 'हस्ती हि जङ्गमं दुर्गमिति सशिषरूपकवत् ॥ ३२ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 33. उरिम्सौ - The use of this word ( which primarily means-vomiting ) is vulgar; but it is not so here as it is used in a metaphorical sense: see Malli. This shows the extreme delionoy of her foot. Cf. विद्रुमरसनदीमिव चरणाभ्यां प्रवर्तयन्ती Kad 
+( 18 ) 
+अव्यवस्थाम्-अविद्यमाना व्यवस्था यस्यास्ताम् । Not fixed or stationary, moving about. This is necessary to bear out the comparison to which is stationary. Whenever she walked such a scene was displayed. Cf. arggrärayal fam मुने स्थलारविन्दच्छविरूपनिन्दनम् । 8. P. 
+Q
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1726,15 +2416,23 @@ Whilst of the maiden they would fondly learn
 Her anclets' pleasant music in return.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(34.) She, with a body stooping (on account of the weight of her breasts), was instructed, as it were, in the matter of her gait, wherein the tread appeared graceful through playful gestures, by the royal swans, themselves desirous of receiving instruction in return as they wanted to learn the music of her anklets.
+
+(5) 
+(35.) The Creator, after he had fashioned her beautiful thighs, not very long, rounded and symmetrical, had to make an effort, as it were, for the production of excellent beauty when forming her other limbs.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा राजहंसैरिव संनताङ्गी गतेषु लीलाञ्चितविक्रमेषु ।  
-व्यनीयत प्रत्युपदेशलुब्धै रादित्सुभिर्नूपुरसिञ्जितानि ॥ 1. 34 ॥   
+व्यनीयत प्रत्युपदेशलुब्धै रादित्सुभिर्नूपुरसिञ्जितानि ॥ 1. 34 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-प्रत्युपदेशलुब्धैः नूपुरसिञ्जितानि आदित्सुभिः राजहंसैः संनताङ्गीसा लीलाञ्चितविक्रमेषु गतेषु व्यनीयत इव ।  
+प्रत्युपदेशलुब्धैः नूपुरसिञ्जितानि आदित्सुभिः राजहंसैः संनताङ्गीसा लीलाञ्चितविक्रमेषु गतेषु व्यनीयत इव ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1755,14 +2453,29 @@ Her anclets' pleasant music in return.
 तपस्विन इति । स्थाणुवनौकसः तपस्विनः आकालिकीं तां मधुप्रवृत्तिं वीक्ष्य कथञ्चिद् मनसाम् ईशाः बभूवुः । स्थाणोः शिवस्य वनं तपोवनमेव ओको गृहं येषां ते तपस्विनः वानप्रस्थाः आकालिकीं सद्यस्समुत्पन्नसमाप्तिमतीम् । ऽआकालिकट्ठञन्तावचनेऽ (५. १. ११४) इत्य-
 हिमव्यपत्ययवर्तिनीनां किम्पुरुषाङ्गनानामपि तत्कालसुलभं विशेषं वर्णयतिहिमेति । किम्पुरुषाङ्गनानां पत्रविशेषकेषु स्वेदोद्गमः पदं चक्रे । किम्पुरुषाङ्गनानां किन्नरस्त्रीणां पत्रेषु विशेषकेषु च कपोलगतेषु पत्रभङ्गेषु ललाटतटघटितेषु तिलकेषु च स्वेदोद्गमः उद्भूतस्वेदः पदं चक्रे स्थानं कृतवान् । आतपकृतः स्वेदविन्दवः किन्नराङ्गनानां पत्रभङ्गतिलकेषु किञ्चिदुच्छूनतामजनयन्नित्यर्थः । स्वाभाविकमङ्गसौन्दर्यमपि तासां तदानीमभिव्यक्तमासीदिति विशेषणद्वयेन दर्शयति — हिमव्यपायदित्यनेन । हिमव्यपायाद् विशदाधराणां हिमस्य तुषारस्य व्यपायादपगमाद् विशदो निर्मलोऽधरो यासां तासाम् । शीतकाले एव हि श्शीणामधरेऽवलक्तकार्पणम्, अलक्तकस्योष्णस्वभावत्वात् । अलक्तकरसाभावात् स्वाभाविकेन रागेण मनोहराधराणामित्यर्थः । विशेषणान्तरमाह — आपाण्डरीभूतमुखच्छवीनामिति । अत्रापि हि मुख्येवाय एव हेतुः । उष्णस्वभावकुङ्कुमर्पणाभाव्यादापाण्डरीभूता मुखच्छविर्यासां तासाम् । मुखेष्वपि स्वाभाविकी शोभेव प्रकटीभूतेति भावः । अनेन श्लोकेन तासां तत्कालसुलभशोभातिशाय उक्तः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+सा राजहंसैरिति । सन्नतांसेति राजहंससाम्यप्रतिपत्त्यर्थम् । ते हि तथा प्रसिद्धाः
+प्रथमः सर्गः
+४७
+प्रयोगेषु यथा— 'स्मर्तव्याः शिथिलांसहंसरुचयो गोदावरीवीचयः 'इति । यथा वा 'वक! यदि तथा वेत्सि किञ्चिच्छ्लथांसस्तूष्णीमेवासितुमपि सखे! त्वं कथं मे न हंस' इति । अञ्चितः पूजितः विक्रमः पदविन्यासः । इदं तदीयगतसाम्यसिद्ध्यर्थम्। अत्र देव्या गतेषु विषयभूतेषु राजहंसकर्तृकं विनयनं तद्धेतुतया प्रत्युपदेशलोभः, तद्धेतुतया नूपूरशिञ्जितादित्सा चोत्प्रेक्ष्यते । तत्र च तद्गमनसंवादिनो देव्यास्तथाविधस्य गमनस्य, तन्नूपुरशिञ्जितसंवादिनस्तद्रुतस्य चोपलम्भो हेतुः । प्रत्युपदेशश्चार्थादादित्सासमानविषयोऽवसेयः ॥ ३३ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 34. सनताड़ी Soe Malli / स्तांकनम्रा स्तनाभ्याम् Mog. II, 22. ft-in which the stoppings were graceful on account of sportiveness or dalliance. Lit, that which is worshipped or respected; hence beautiful; charming. Cf. उभावलं चक्रतुरञ्चिताभ्यां तपोवनावृत्तिपथं गताभ्यां । Rag. II. 18. लीलाfaaygar D. K. The gait of beautiful women is often compared to that of royal swans. Cf. भवनदीर्घिकामत्तमरालिकागमनरीत्या लीलालसगतिविलासम् &c. DK व्यनीयत - Was taught or given instruction in. For the reverse of this idea cf. Vik. IV. 16 ( मदखेलपदं कथं नु तस्याः सकलं चोर गतं त्वया गृहीतम् । ). प्रत्युपदेश ० &c.—The royal swans taught her how to stop beautifully because they themselves longed to learn from her in return how to utter notes sweet like the jingle of her foot-ornaments. 
+•fnafa—must be taken in the secondary sense of 'cooings beautiful like the jinglings &c. Malli. commenting on Meg. II. 19 Baye शिअिधातुरयं तालव्यादिनं तु दन्त्यादिः (ie, should not be written as fĦ57); but according to Nageshbhatta it is gagne also. Cf. S. P. सुनूपुरभ्राजितपादपद्मयोरादित्सवा हंसगणा गतं ययुः ॥ 
+•
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृत्तानुपूर्वे+++(=वृत्तानुकारिण्योः)+++ च न चातिदीर्धे  
+वृत्तानुपूर्वे +++(=वृत्तानुकारिण्योः)+++ च न चातिदीर्धे  
 **जङ्घे शुभे** सृष्टवतस् तदीये।  
 शेषाङ्ग-निर्माण-विधौ विधातुर्  
-लावण्य+++(य्)+++ उत्पाद्य+++(य्)+++ इवास **यत्नः** ॥३५॥  
+लावण्य +++(य्)+++ उत्पाद्य +++(य्)+++ इवास **यत्नः** ॥३५॥  
 +++(उत्प्रेक्षा ४)+++
 </details>
 
@@ -1771,12 +2484,12 @@ Her anclets' pleasant music in return.
 <details><summary>मूलम्</summary>
 
 वृत्तानुपूर्वे न च चातिदीर्धे जङ्घे शुभे सृष्टवतस्तदीये ।  
-शेषाङ्गनिर्माणविधौ विधातुर्लावण्य उत्पाद्य इवास यत्नः ॥ 1. 35 ॥   
+शेषाङ्गनिर्माणविधौ विधातुर्लावण्य उत्पाद्य इवास यत्नः ॥ 1. 35 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-वृत्ताऽनुपूर्वे न च अति दीर्धे शुभे तदीये जङ्घे सृष्टवतः विधातुः शेषाङ्गनिर्माणविधौ उत्पाद्ये लावण्ये यत्न आस इव ।  
+वृत्ताऽनुपूर्वे न च अति दीर्धे शुभे तदीये जङ्घे सृष्टवतः विधातुः शेषाङ्गनिर्माणविधौ उत्पाद्ये लावण्ये यत्न आस इव ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1796,13 +2509,30 @@ Her anclets' pleasant music in return.
 (विवरणम्) इत्थं वसन्तागमनप्रभावमुक्त्वा मदनागमनप्रभावमेवाह -
 तमिति । रतिद्वितीये मदने तं देशं प्रपन्ने द्वन्द्वानि भावं क्रियया विवव्रुः । रतिद्वितीये रतिरेव द्वितीया यस्य तस्मिन् । अनेन मदनस्य तस्यां प्रीत्यभिमानित्वात् सहायसम्पदुक्ता । भावमभिलाषं, सम्भोगेच्छामित्यर्थः । क्रियया इच्छायाः कार्यभूतेन व्यापारेण, आलिङ्गनादिभिरित्यर्थः । विवव्रुः प्रकाशयामासुः । मदनागमनानन्तरं सर्वाणि मिथुनान्यपि स्वात्मनि सञ्जातां सम्भोगेच्छां तत्कालभूतैर्व्यापारैः प्रकाशयामासुरित्यर्थः । मदनस्योद्योगमाह - आरोपितपुष्पचाप इति । आरोपितं सज्जीकृतं पुष्पमयं चापं शरासनं येन तस्मिन् । भावस्योत्कर्षमाह - काष्ठागतस्नेहरसानुविद्धमिति । काष्ठामुत्कर्षम् । ऽकाष्ठोत्कर्षे स्थितौ दिशीऽत्यमरः । गतेन प्राप्तेन । ऽद्वितीया श्रितातीत-ऽ (२.१.२४) इत्यादिना समासः। तत्कालविशेषणं चेदम् । स्नेह एव रसनियतत्वाद्वसः स्नेहरसः, स्नेहातिशयो वा, तेनानुविद्धं विजृम्भितमित्यर्थः । द्वन्द्वानि मदनागमनवशात् परमकाष्ठामधिष्ठितं परस्परातुरागं तत्प्रकाशकैः कर्मभिः प्रकाशयाञ्चकुरित्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+वृत्तेति । वृत्ते अनुपूर्वे अनुगतपूर्वे पूर्वानुरूपे च ये भवतः, ते तथा । शुभे लावण्यमय्यावित्यर्थः । शेषाङ्गनिर्माणविधौ 'निमित्तात् कर्मसंयोगे - (वा. २.३.३६) इति सप्तमी, 'चर्मणि द्वीपिनं हन्तीतिवत् । शेषाङ्गनिर्माणेन हि निमित्तेन लावण्यमुत्पाद्यते । अनादरे सप्तमीति तु न युक्तं, निमित्तस्य रमणीयत्वात्। अत्रासेति प्रयोगं समर्थयितुं वामनसूत्रम् 'आसेत्यसतेः' ( ५.२.२७) । वृत्तिश्चास्य सूत्रस्य ‘लावण्यमुत्पाद्यमिवास यत्न इत्यत्रासेत्यसतेर्धातोः अस गतिदीप्त्यादानेष्विति प्रयोगः, नास्तेः, भू-भावविधानाद्' इति । दक्षिणावर्तेन तु धातुप्रदीपकारमतमनुसरता 'लावण्य उत्पाद्य इवास यत्न' इति पाठोऽङ्गीकृतः, गत्यर्थत्वं च । तत्र विसन्धिदोषोऽर्थासङ्गतिश्च, गत्यर्थयोगे कर्मणोऽपेक्षितत्वात् । उत्पत्तुमिति पाठेऽप्यन्तर्भावितण्यर्थत्वेन धातोर्दीप्त्यर्थत्वेन च निर्वाहः शक्य इव प्रतिभाति । नातिदीर्घे इति प्रसज्यप्रतिषेधो न युक्तः । तत्र हि क्रियापदसम्बद्धेन नञा भाव्यम्। तदा च विवक्षितार्थवैपरीत्यं स्यात् । पर्युदासेन तु भाव्यम् । यतस्तत्र प्रतिषेधवाचिनः समासे गुणीभावात् क्रियाया न निषेधः । इत्थञ्च प्रसज्यप्रतिषेधपर्युदासयोर्नैकविषयत्वम्। तयोश्च लक्षणं कृतं भर्तृहरिणा-
+इति ॥ ३४ ॥
+प्रधानत्वं विधेर्यत्र प्रतिषेधेऽप्रधानता ।
+पर्युदासः स विज्ञेयो यत्रोत्तरपदेन नञ् ॥ अप्राधान्यं विधेर्यत्र प्रतिषेधे प्रधानता ।
+प्रसज्यप्रतिषेधोऽसौ क्रियया सह यत्र नञ् ॥
+जङ्घाद्वयं वर्णयति-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 35. garg¶4-The thighs of beautiful ladies are often compared to plantain stems or the trunks of elephants, but the poet does not use that comparison here for reasons given in the next sloka. Cf. such expression as Ìs:, $7Ĥa: &c. to be met with in Sans. works, and used by the poet himself elsewhere (# ag ritmiar z Vik. IV. p. 96. Rag. VI. 3. ; अङ्कं निधाय करभोरु यथासुखं ते & Sak III 9 ) विधातु:-is used in a different sense in 57. mravà 37¶à—The meaning of Malli.'s remark on this is this-A ¶ cannot be produced without its zurzo ( material cause, as earth in the case of a घट ); now लावण्य the उपादानकारण of her limbs was exhausted in the creation of hor thigh, and so Brahmá had to make an effort &c. gara :—may also mean.-In fashioning her thighs so beautifully the Creator made a preliminary attempt, as it were, to see how he was to create exquisite beauty in her other parts. SITE- 
+The root s to be is defective in the Perfeot, and yet Káli. is found using the form sŋe in the sense(19) 
+of बभूव प्रादुरास बहुलक्षयाछवि: : निष्प्रभश्व रिपुरास भूभृताम् ; Rag. XI. 1. 81; तेनास लोक पितृमान् विनेत्रा | Thid. XIV. 23; &c. So Malli. ( see com. ) tries to defend it by gnoting शाकटा० who says that it is a verbal indecl in the sense of बभूव. This 3r is a different root altogether, according to Vámana, अस गतीदिपत्यादानेषु इति भ्वादेः (अम् of the 1st. conj. meaning to go, to shine, to take &c.) स्वरितेत : ( Malli's अनुदात्तेत् seems to be an oversight) लिटि रूपम् . Cf निर्माय पङ्केरुहसंभवं मुखं जानू तदीये ह्यनुवृत्तपूर्वके । शेषाङ्गनिर्माणविधी जहांऽभवद्विमोहितस्तन्मुखदर्शनेच्छया ।। 8. P.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **नागेन्द्र-हस्तास्** त्वचि कर्कशत्वाद्,  
 एकान्त-शैत्यात् **कदली**-विशेषाः।  
-लब्ध्वापि लोके परिणाहि+++(=वैपुल्यवद्)+++ रूपं  
+लब्ध्वापि लोके परिणाहि +++(=वैपुल्यवद्)+++ रूपं  
 जातास् **तद्-ऊर्वोर् उपमान-बाह्याः** ॥३६॥  
 +++(४)+++
 </details>
@@ -1818,15 +2548,20 @@ In full fair symmetry each rounded limb
 Grew neatly fashioned and approved by Him:
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(36.) The trunks of lordly elephants through toughness of skin and the plantain-stalks through their extreme coldness were unfit as standards of comparison for her thighs, though having a plump, rounded shape.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नागेन्द्रहस्तास्त्वचि कर्कशत्वादेकान्तशैत्यात्कदलीविशेषाः ।  
-लब्ध्वापि लोके परिणाहि रूपं जातास्तदूर्वेरुपमानबाह्याः ॥ 1. 36 ॥   
+लब्ध्वापि लोके परिणाहि रूपं जातास्तदूर्वेरुपमानबाह्याः ॥ 1. 36 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-नागेन्द्रहस्ताः त्वचि कर्कशत्वात्, कदलीविशेषाः एकान्तशैत्यात् लोके परिणाहि रूपं लब्ध्वा अपि तदूर्वोः उपमानबाह्याः जाताः ।  
+नागेन्द्रहस्ताः त्वचि कर्कशत्वात्, कदलीविशेषाः एकान्तशैत्यात् लोके परिणाहि रूपं लब्ध्वा अपि तदूर्वोः उपमानबाह्याः जाताः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1840,6 +2575,26 @@ Grew neatly fashioned and approved by Him:
 अथ क्रियया भावप्रकाशनमेव प्रपञ्चयति चतुर्भिः श्लोकैः । तत्रादौ भ्रमरद्वन्द्वानां मृगद्वन्द्वानां च प्रकाशनप्रकारमाह—
 मध्विति । द्विरेफः स्वां प्रियां अनुवर्तमानः कुसुमैकपात्रे मधु पपौ । द्विरेफो भ्रमरः स्वां प्रियां आत्मीयां वल्लभां अनुवर्तमानः अनुसरन् कुसुमैकपात्रे कुसुममये एकस्मिन् पात्रे साधारणे पात्रे मधु पपौ पीतवान् । अत्र नागरिकवृत्तं भ्रमरैरशिक्षितमपि मदनसान्निध्यवशादुद्बुद्धमभूदित्युक्तं भवति । नागरिका ह्येकस्मिन्नेव पात्रे सम्भृतं मद्यं वल्लभां पाययन्ति, स्वयं चानुपिबन्ति । ‘पाययेयुरनुपिबेयुश्चे’ति वचनात् । कृष्णसारः शृङ्गेण मृगीम् अकण्डूयत । कृष्णसारो मृगविशेषः शृङ्गेण स्वेनैव विषाणेन मृगीं वल्लभां अकण्डूयत कण्डूयितवान् । कृष्णसारः स्वां वल्लभां कण्डूयनादिभिरनुवर्तितवानित्यर्थः । मृग्या अपि भावविशेषप्रकारमाह—संस्पर्शानिमीलिताक्षीमिति । संस्पर्शन समीचीनेन स्पर्शनेन, स्पर्शसुखेनेति यावत् । निमीलिते अक्षिणी यया ताम् । अत्राक्षिनिमीलनं स्पर्शसुखस्यानुभावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+त्यजेद'
+नागेन्द्रहस्ता इति । त्वचिकर्कशत्वादिति 'अमूर्धमस्तकात् स्वाङ्गाद् —'
+५०
+कुमारसम्भवे
+(६.३.१२) इत्यलुक्। एकान्तं नियतम् । अनेन धर्मकाल एव तदूर्वोः शीतलत्वमिति ध्वन्यते । कदलीविशेषा विशिष्टकदल्यः । यथा 'पुरुषविशेष ईश्वर' [ योगसूत्रे | इति । लोके लोकदृष्टौ । यथा लोकवृत्तं लोक इति । उपमानमुपमितिः, तत्र बाह्या अनुपयोगिनः, अर्थादुपमानत्वेन । लोक उपमानबाह्या जाता इत्यन्वयः । नागमात्रहस्तस्य कदलीमात्रस्य च नैतदूरुतुल्यपरिणाहिरूपत्वमपीतीन्द्रविशेषशब्दौ प्रयुक्तौ । व्यतिरेकश्चात्रालङ्कारः । तस्य चाङ्गं विरोधः । तथाहि – प्रसिद्धः साधारणधर्म उपमानत्वं प्रयोजयति। एवं स्थिते परिणाहिरूपत्वलक्षणसाधारणधर्मे सत्युपमानत्वाभावो विरुद्धः । विरोधे सत्यपि स्वधर्मनिकर्षहेतोः कर्कशत्वशीतलत्वलक्षणधर्मद्वयस्य प्राबल्यात् तत्कार्यभूतस्योपमेयाधिक्यस्य लब्धप्रतिष्ठत्वम्। आधिक्यमेव चास्मन्मते व्यतिरेकः । तं चात्र सन्नप्यसत्कल्पो विरोधः पुष्णाति । यथा बाध्यत्वेन निबद्धो रसोऽङ्गिनं रसम् । ननु तदूर्वोरिति विधेयाविमर्शदुष्टं वर्णनीयतया तदर्थस्य प्राधान्यात्, समासे च तस्य गुणीभावात् । न। ऊर्वोरिव वर्णनीयत्वेन संरम्भविषयत्वात्। न च तत्सम्बन्धनिबन्धन ऊर्वोरतिशयो विवक्षितः । यथा रामस्य बाहुरसीत्यादौ बाहोर्निर्दयत्वम् । किन्तु सम्बन्धमात्रम् । तस्मान्न विधेयत्वम् । तदुक्तं—
+सम्बन्धमात्रमर्थानां समासो ह्यवबोधयेत् ।
+नोत्कर्षमपकर्षं वा वाक्यात् तूभयमप्यदः ॥
+इति [व्यक्तिविवेके महिम्ना पृ. २६५ - ६ ]॥३५॥
+ऊरुद्वयं वर्णयति—
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+Sl. 36. एकान्त० - Always cold, never changing their na ture. कक्लीविशेषाः - may also mean 'सरसकदल्यः यास्यत्युरुः मरसकदली स्तम्भगौरवलत्वम् | Meg. II. 36 where Malli. saya सरसो रसाई : न परिपक्कः शुष्कश्व । तत्रैव पाण्डिमसम्भवात् । परिनाहि - परिणाह: hugeness, bulk, अस्यास्तीति. उपमानउपमाने उपमायां बाह्याः, where उप० means comparison ; or उपमानेषु बाह्याः excluded from i, e, could not be used as standards of comparison. That with which the thing in hand is compared is उपमान or sampler ( येन सादृश्यज्ञानं भवति ) 88 चन्द्र, कमल &. as opposed to उपमेय or the thing compared as मुख, पद &c. 
+(Sl.) 37 एतावता -एतत्परिमाणमस्य तत्तेन । 
+अनु०-may also be explained as अनुमया शांभा अनुमेयशोभा साऽस्यास्तीति ; but Malli's way is better. For the Matub aff. is not allowed after a Karm, by the rule न कर्मधारयान्मत्वर्थीयः बहुव्रीहिश्वेत्तदर्थप्रतिपत्तिकरः । (although it may be used in exceptional cases, the rule being supposed not to be all-binding ). Some explain it as अनुमेयं यथा तथा शोभि; cf. supra. चतुरस्रशोभि. It may also be explained as अनुमेयेन शोभते इति तच्छीलम् पश्चात् - e. after her marriage with S'iva; one can easily infer how beautiful her Broni was from the fact that it could attract even S'iva &c. अतिक्रम्य - goes with both, राजि and अर्चि: सिसे०-सितादितरस्तस्य ; Abl. Tat.
+</details>
 </details>
 
 ![](../../images/kAnchI-guNam_sAnubandham.jpg)
@@ -1850,7 +2605,7 @@ Grew neatly fashioned and approved by Him:
 एतावता नन्व् अनुमेय-शोभि  
 काञ्ची-गुण-स्थानम् +++(नितम्बसहितम्)+++ अनिन्दितायाः।  
 **आरोपितं** यद् +++(तपस्विना)+++ **गिरिशेन** +++(अपि)+++ पश्चाद्  
-अनन्य-नारी-कमनीयम् **अङ्कम्**॥३७॥
+अनन्य-नारी-कमनीयम् **अङ्कम्** ॥३७॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1867,15 +2622,20 @@ What thing of beauty may the poet dare
 With the smooth wonder of those limbs compare?
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(37.) The beauty of the resting place of the zone of her, who was faultless, could, indeed, be inferred from this that it was placed, in after times (i. e. after her austerities were over), by Girisha, (S'iva) on his lap, which it was not possible even to be coveted by another female.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतावता नन्वनुमेयशोभि काञ्चीगुणस्थानमनिन्दितायाः ।  
-आरोपितं यद् गिरिशेन पश्चादनन्यनारीकमनीयमङ्कम् ॥ 1. 37 ॥   
+आरोपितं यद् गिरिशेन पश्चादनन्यनारीकमनीयमङ्कम् ॥ 1. 37 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यत् पश्चत् गिरिशेन अनन्यनारीकमनीयम् अङ्कम् आरोपितम्, अनिन्दितायाः काञ्चीगुणास्थानम् एतावता अनुमेयशोभि ननु ।  
+यत् पश्चत् गिरिशेन अनन्यनारीकमनीयम् अङ्कम् आरोपितम्, अनिन्दितायाः काञ्चीगुणास्थानम् एतावता अनुमेयशोभि ननु ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1893,14 +2653,21 @@ With the smooth wonder of those limbs compare?
 (विवरणम्) गजमिथुनानां चक्रवाकमिथुनानां च प्रवृत्तिमाह – ददाविति। करेणुः गजाय गण्डूषजलं ददौ। करेणुः करिणी। ‘करेणुरिभ्यां स्त्री नेभे’ इत्यमरः। गजाय करिणे गण्डूषजलं सुखान्तर्गतजलं ददौ दत्तवती। गण्डूषजलस्य प्रियतमावदनसम्पर्कव्यतिरिक्तमपि गुणान्तरमाह—सरःपङ्कजरेणुगन्धीति। सरसि यानि पङ्कजानि तेषां रेणुः परागः तस्य गन्धोऽस्त्यस्मिन्निति तथा। यथा कामिनी सुरभिकुसुमादिसंस्कृतं मुखासवं कामिने ददाति तद्वदित्यर्थः। यथाह माघः— “सङ्गितानि सुरभीण्यथ यूनामुल्लसन्नयनवारिरुहाणि। आययुः सुमधुराणि सुरायाः पात्रतां प्रियतमावदनानि॥” (स. १०. श्लो. १) इति। रथाङ्गनामा अर्धोपयुक्तेन बिसेन जायां सम्भावयामास। रथाङ्गनामा चक्रवाकः। ‘कोकश्चक्रश्चक्रवाको रथाङ्गाह्वयनामकः’ इत्यमरः। अर्धोपयुक्तेन अर्धकवलितेन। अत्रार्धोपयुक्तत्वमास्वादपरीक्षार्थम्। तेन च स्वयमेवादौ कि-
 श्चिदास्वाद्य तस्य स्वादिष्ठतामवगम्य प्रियतमायै ददावित्यर्थः प्रदर्शितः । बिसेन मृणालेन जायां प्रियतमां सम्भावयामास सम्मानितवान् । अत्र ‘ताम्बूलीदलमर्दखण्डितमहं वाञ्छामी’त्यादिषु प्रसिद्धं मुखताम्बूलार्पणं प्रतीयते ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+,
+एतावतेति । एतच्छब्देन यच्छब्दं परामृश्योत्तरवाक्यार्थः प्रत्यचमृश्यते । प्रत्ययेन तु वाक्यबलात् परिमितपरिमाणवाचिनानुमितेः सौकर्यगुणो दर्शितः । ननुरवधारणे। तेन शोभावगमे वर्णनानपेक्षोच्यते । अनिन्दिताया अनवद्यायाः, सर्वाङ्गशोभिन्या इत्यर्थः । ततश्च नितम्बशोभायाः सातिशयत्वमनुमीयते न शोभामात्रमित्यवसेयम् । आरोपितं न त्वारूढम् । गिरिशेन, न तु गिरिशस्य । वर्ण्यमानावस्थापेक्षया पश्चाच्छब्दः । अनन्यनारीकमनीयम्, अत्यन्तदुरवापत्वात्। तथाविधपरमेश्वराङ्कारोपणेनैव नितम्बस्य सर्वातिशायिशोभत्वमनुमेयं, न त्वितरावयवद् वर्णनापेक्षीत्यर्थः । नन्वनेकस्यैकत्र विकल्पेन प्राप्तौ नियमः । ततश्चानेकसाधारणेन विषयेण भवितव्यम् । तदत्र लिङ्गवर्णनयोः साधारणं मेयत्वमेवोपादेयं, न तद्विशेषोऽनुमेयत्वं, तस्यामसाधारणत्वात्। सत्यम्। किन्तु मेयत्वमेवात्र विवक्षितम्। न चात्र सामान्यपरिवृत्तिर्दोषः, यतोऽनेनानुमितेरर्थाव्यभिचारित्वाद् वर्णनात् उत्कर्षो द्योत्यते । तस्मादत्र दोषस्यापि गुणत्वम् ॥ ३६ ॥
+नितम्बप्रदेशं वर्णयति-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याः **प्रविष्टा** नत-नाभि-रन्ध्रं  
 **रराज** तन्वी **नव-लोम-राजिः** ।  
-नीवीम्+++(=वस्त्रग्रन्थिम्)+++ **अतिक्रम्य** सितेतरस्य  
-तन्-मेखला-मध्य-मणेर् इवार्चिः ॥ 1. 38 ॥  
+नीवीम् +++(=वस्त्रग्रन्थिम्)+++ **अतिक्रम्य** सितेतरस्य  
+तन्-मेखला-मध्य-मणेर् इवार्चिः ॥ 1. 38 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1917,17 +2684,22 @@ Her hidden beauties though no tongue may tell,
 Yet Siva's love will aid the fancy well;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(38.) The delicate line of down which entered her deep navel after passing the knot of her garment (at the waist), appeared like the shooting ray of the central gem of her zone which was other than white (a sapphire).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्याः प्रविष्टा नतनाभिरन्ध्रं रराज तन्वी नवलोमराजिः ।  
-नीवीमतिक्रम्य सितेतरस्य तन्मेखलामध्यमणेरिवार्चिः ॥ 1. 38 ॥  
+नीवीमतिक्रम्य सितेतरस्य तन्मेखलामध्यमणेरिवार्चिः ॥ 1. 38 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
 नीवीम् अतिक्रम्य नतनाभिरन्ध्रं प्रविष्टा तन्वी  
 तस्या नवलोमराजिः  
-सितेतरस्य तन्मेखलामध्यमणेः अर्चिः इव रराज ।  
+सितेतरस्य तन्मेखलामध्यमणेः अर्चिः इव रराज ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1945,22 +2717,44 @@ Yet Siva's love will aid the fancy well;
 (विवरणम् ) एवं हिमवच्छिखरवर्तिनां मृगपक्षिणां कामविकारमुक्त्वा किम्पुरुषादीनामप्याहगीतान्तरेष्विति । किम्पुरुषः गीतान्तरेषु प्रियामुखं चुचुम्ब । किम्पुरुषः किन्नरः गीतान्तरेषु अतीतानागतयोर्गानयोरन्तरालेषु । अतीते कस्मिंश्चिद्गाने गानान्तरे चानागते सतीत्यर्थः । अनेनोद्दीपनविभाव उक्तः । अवसरज्ञत्वं च तस्य द्योत्यते । प्रियाया मुखं प्रियामुखं चुचुम्ब चुम्बितवान् । अत्र हि भावपरिपोषार्थं मुखस्य विशेषणद्वयम् । तत्राद्यमाह - श्रमवारिलेशैः किञ्चित्समुच्छ्वासितपत्रलेखमिति । श्रमवारीणां गानश्रमसञ्जातानां स्वेदजलानां लेशैः कणैः । किञ्चित्समुच्छ्वासितपत्रलेखं किञ्चित्समुच्छ्वासिता स्वेदजलसं-
 सर्गादी पदुच्छ्वासिता उच्छूनतां प्रापिता पत्रलेखा पत्रभङ्गो यस्मिंस्तत् तथा । द्वितीयं विशेषणमाह — पुप्पासवाघूर्णितनेत्रशोभमिति । पुष्पासवेन माध्वीमुरया । ऽगौली माध्वी च पैष्टी च विज्ञेया त्रिविधा सुराऽ इत्यादिसमृतिप्रसिद्धयेत्यर्थः । आघूर्णितयोः कलुषीकृतयोः नेत्रयोः शोभा यस्मिंस्तत्तथोक्तम् । अत्र माध्व्यास्तद्देशसुलभत्वात् सौरभ्यादिगुणविशिष्टत्वाच्च पुष्पशब्दस्योपयोगः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तस्या इति । नतनाभिरन्ध्रं प्रविष्टेति रोमावल्यास्तदवधिकप्रसरत्ववचनेन नवत्वं तेन च नवयौवनस्यावस्थाविशेष प्रकाश्यते । सम्भावनाभागेऽपि नतनाभिरन्ध्रं प्रविष्टेत्यनुषज्ञ्जनीयम् । अन्यथा अतिक्रमस्य पौर्वकाल्यं किमपेक्षं स्यात् । तन्वीति प्रशस्तलक्षणार्थम् । नीवी वस्त्रग्रथनम् । 'स्त्रीकटीवस्त्रबन्धे स्यान्नीवी' इत्यादि केशवः। तदतिक्रमणमर्चिषोऽसम्भवदुत्प्रेक्षाङ्गम्॥ ३७॥
+रोमराजिं वर्णयति-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 38. नतनाभिः ० This is considered a mark of beauty; of. गावर्तसनाभिर्नाभि: D. K. नाभिदेः परिगृहीतरयाणि निम्नैः S'is. V. 29. प्रजापतेः स्पृशतः सौकुमायांबङ्गालमुद्रामिव निमग्नां नाभिमण्डलीमावर्तिनी मुद्वहन्ती; त्रिभुवनप्रशस्तिवर्णावलीमिव लिखितां मन्मथेन रोमराजी बिभ्राणाम् । Kad, रोमावली विलासिन्याः प्रविष्टा नाभिमण्डलम् । कियद्वाम्भीर्यमत्रेति तात्पर्यमिव बिभ्रती || Vik. ch. VIII. 28. 
+गम्भीरवासी नाभिहृदश्व the deep pool-like navel मुखेन्दु० --88 if dropped down from the beak of the Chakraváka in the form 
+( 20 ) 
+of her breast, afraid of the moon in the form of her face. The Chakravâka is soparated from his mate during the night and hence he is afraid of the moon (thinking of the night). 
+See S'ák. IV. 15.
+
+Sl. 30. विविलग्न०- वेद्याः इव विलग्नः मध्यः यस्या; the two boundary lines of a Vedi come close in contact with each other in the centre. Hence the comparison. Some propose to take Vedi hero in the sense of a seal ring' (see Apte's Dic. ), but this will be carrying the comparison too far. maiAlso one of the items in the description of a beautiful lady by Bans. poots; of सोधारोहणपरिपाट्या बलित्रयं D. K. वित्तत्तवलिविभाव्य पाण्डुलेखा &c. Sis. VII. 33. बाला - बाला षोडशवार्षिकी। Cf. मध्ये व तस्याविली रराज सा कामोत्सवार्थ नवयौवनोद्भवा । S. P.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मध्येन सा +++(ऽऽकृत्या अन्तर्-)+++वेदि-विलग्न-मध्या  
+मध्येन सा +++(ऽऽकृत्या अन्तर्-)+++ वेदि-विलग्न-मध्या  
 **वलि-त्रयं** चारु **बभार** बाला ।  
 आरोहणार्थं नव-यौवनेन  
-कामस्य सोपानम् इव प्रयुक्तम् ॥ 1. 39 ॥  
+कामस्य सोपानम् इव प्रयुक्तम् ॥ 1. 39 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(39.) She, with a slender waist resembling the middle of an altar, had three charming folds of skin (on her waist) as if they were a flight of stairs raised there by blooming youth for the God of love to ascend.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मध्येन सा वेदिविलग्नमध्या वलित्रयं चारु बभार बाला ।  
-आरोहणार्थं नवयौवनेन कामस्य सोपानमिव प्रयुक्तम् ॥ 1. 39 ॥  
+आरोहणार्थं नवयौवनेन कामस्य सोपानमिव प्रयुक्तम् ॥ 1. 39 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
@@ -1968,7 +2762,7 @@ Yet Siva's love will aid the fancy well;
 वेदिविलग्नमध्या सा बाला  
 मध्येन चारु वलित्रयं  
 कामस्य आरोहणार्थं  
-नवयौवनेन प्रयुक्तं सोपानम् इव बभार ।  
+नवयौवनेन प्रयुक्तं सोपानम् इव बभार ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -1987,6 +2781,12 @@ Yet Siva's love will aid the fancy well;
 अथ स्थावराणामपि मदनोन्मादं दर्शयति -
 पर्याप्तेति । तरवः अपि लतावधूम्यः विनम्रशाखाभुजबन्धनानि अवापुः । तरवोऽपि स्थावरात्मका वृक्षा अपि । अन्ये तिष्ठन्त्वित्यर्थः । लतावधूम्यः लताभ्य एव वधूम्यः स्त्रीभ्यः सकाशाद् विनम्रशाखाभुजबन्धनानि विनम्रैः विशेषेण नम्रैः अस्तब्धैः । द्विविधा हि लतानां शाखाः स्तब्धाः सन्नताश्च । तत्र स्तब्धैरालिङ्गनानुपपत्तेरेवमुक्तम् । तरुषु तरुषु लीनैरित्यर्थः । नायिकापक्षे तु अनेनालिङ्ग(ने?न)स्वभावोक्तिः । शाखाभिरेव भुजैः यानि बन्धनानि आ-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+मध्येनेति । वेद्या विलयं मध्यमिव मध्यं यस्या इति विगृह्णानो दक्षिणावर्त 'सप्तम्युपमाने' त्यादिना समासममंस्त । वयं तु वेदिरिव विलग्नमध्येति विगृह्य 'उपमानाति — ' (२.१.५५ ) इति समासं मन्यामहे विलगति हसतीति विलग्नं कृशमित्यर्थः । ननु 'अवलग्नं विलग्नं च मध्यो मध्यम इत्यपी'ति हलायुधवचनाद् वेदिविलग्नं वेदिमध्यमिव मध्यं यस्या इति विग्रहः किं नाश्रितः । तदाश्रयणे वेदिविलग्नेति वेदिमध्येति वा रूपं स्यात् । उत्तरपदलोपात् । अत्राकारसाम्याद् बलित्रये विशिष्टसोपानोत्प्रेक्षायां कामेनेति कर्तृविशेषवाचिना शब्दोपात्तस्य चारुत्वस्य लोकोत्तरता ध्वन्यते। सोपानौचित्याद् आरोहणस्य प्रयोजनत्वेन कल्पनम् । नवयौवनस्येति तत्कर्तृविशेषवाचिना प्रागेव तदागमनप्रतीक्षता कामस्य ध्वन्यते । दक्षिणावर्तस्तु — कालेनेति पठित्वा यौवनोत्पादकालेनेति कर्तृविशेषस्यानुपयोगः । कर्तृमात्रस्यान्यथापि सिद्धिः ॥ ३८ ॥
+वलित्रयं वर्णयति -
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1994,7 +2794,7 @@ Yet Siva's love will aid the fancy well;
 अन्योन्यम् उत्पीडयद् उत्पलाक्ष्याः  
 **स्तन-द्वयं** पाण्डु तथा **प्रवृद्धम्** ।  
 मध्यं यथा श्याम-मुखस्य तस्य  
-मृणाल-सूत्रान्तरम् अप्य् अलभ्यम् ॥ 1.40 ॥+++(5)+++   
+मृणाल-सूत्रान्तरम् अप्य् अलभ्यम् ॥ 1.40 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2014,10 +2814,16 @@ And if her loosened zone e'er slipped below,
 All was so bright beneath the mantle's flow.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(40.) Of her, the lily-eyed one, the two breasts, yellowish white, having black nipples and pressing against each other, were so rounded that as much space as could be occupied even by a lotus fibre was impossible to be found between them. 
+3་,!
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्योन्यमुत्पीडयदुत्पलाक्ष्याः स्तनद्वयं पाण्डु तथा प्रवृद्धम् ।  
-मध्यं यथा श्याममुखस्य तस्य मृणालसूत्रान्तरमप्यलभ्यम् ॥ 1.40 ॥   
+मध्यं यथा श्याममुखस्य तस्य मृणालसूत्रान्तरमप्यलभ्यम् ॥ 1.40 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
@@ -2025,7 +2831,7 @@ All was so bright beneath the mantle's flow.
 अन्योन्यम् उत्पीडयत् पाणडु उत्पलाक्ष्याः स्तनद्वयं  
 तथा प्रवृद्धं,  
 श्याममुखस्य तस्य मध्ये  
-यथा मृणालसूत्रान्तरम् अपि अलभ्यम् ।  
+यथा मृणालसूत्रान्तरम् अपि अलभ्यम् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2045,6 +2851,17 @@ All was so bright beneath the mantle's flow.
 (विवरणम्) इत्यमुपवर्णितं मधुमदनवृत्तं प्रकृते योजयति —
 श्रुतेति । हरः अस्मिन् क्षणेऽपि प्रसङ्ख्यानपरः बभूव । हरः परमेश्वरः अस्मिन् क्षणे एवंविधसकलचेतनवर्गमनःक्षोभकरे समयेऽपि प्रसङ्ख्यानपरः । प्रसङ्ख्यानं परमात्मानुसन्धानम् । ऽपरमात्मानुसन्धानप्रसङ्ख्यानसमाधयऽ इति भोजः। एवंविधे वसन्तकोलाहले मन्मथे च स्वयमेवागते सति हरः किञ्चिदप्यस्खलितचित्तवृत्तिः परमात्मानुसन्धानान्न विररामेत्यर्थः । सेवार्थमागतानामप्सरसां स्तुतिमात्रमेव तदा हरेण भक्तानुकम्पया श्रुतमित्याह — श्रुताप्तस्रोगीतितिरिति । श्रुताः (आकर्णिताः) अप्सरसां सेवार्थमागतानाम् अप्सरःस्त्रीणां गीतयो गानानि येन । अत्राप्सरसां सेवार्थमेवागमनं नान्यमुनिसन्निधाविव चित्तक्षोभविधानार्थम् । भगवत्सेवा याः सर्वसुरसाधारणत्वादप्सरसामुपस्थानम् । अत एव ऽअप्सरसां मुखेभ्यः श्रुतमिऽति पूर्वमुक्तम् । उक्तमर्थमर्थान्तरन्यासेन समर्थयते— विघ्नाः जातु आत्मेश्वराणां समाधिभेदप्रभवो न भवन्ति हि इति । विघ्नाः विघ्नकारिणो रम्यपदार्थाः जातु कदाचिदपि आत्मेश्वराणां आत्मनः मनसः ईश्वराणां स्वामिनां, स्ववशमनसामित्यर्थः । समाधिभेदे चित्तैकाग्र्यभञ्जने प्रभवः समर्थाः न भवन्ति । हिशब्दः प्रसिद्धौ । सकलचित्तक्षोभविधायिनोऽपि पदार्थाः कदाचिदपि न धीराणां मनसः क्षोभमापादयन्तीति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+अन्योन्यमिति । उत्पीडयदुत्थाय पीडयत्। पाण्डुत्वं श्याममुखत्वं च यौवनप्रौढिकृतम्। मृणालसूत्रस्यान्तरमवकाशः | अलब्धं परीक्षकलोकेनेति शेषः । 'मृणालसूत्रेण पदं न लब्धमिति केचित् पठन्ति । तदानीत्यर्थः सुगमः । किन्त्वपेरपेक्षितत्वान्यूनपदत्वम् । ननु उत्पीडनकर्तृभूतस्तनसमुदायरूपैकार्थवाचिस्तनद्वयशब्दसमभिव्याहारेणान्योन्यशब्दः कथं प्रयुज्यते, तस्यानेकविषयकर्मव्यतीहारवाचित्वात्। नैवम् । स हि न कर्मव्यतीहारवाची । किन्तु कर्मव्यतीहारविषयभूतसमकक्ष्यानेकपदार्थसमुदायवाची । तत्स्मात् कर्तृद्वयवाचिना स्तनद्वयशब्देन कर्मद्वयवाचिनोऽन्योन्यशब्दस्य समभिव्याहारो घटत एव ॥ ३९ ॥
+स्तनद्वयं वर्णयति—
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 40. gedigag-Pressing hard (against each other ). As the word - is used here, zqizga is Pars. otherwise it should have been Atm by the rule कर्तरि कर्मव्यतिहारे . ०when there is mutual exchange of action and the agent is to be denoted (i. e. is used actively) the Atm. is used. at-room covered hy; cf. स्तनद्वयं वे ववृध तथा मुने यथा न सूत्रं किल मध्यगं भवेत् । S. P.
+</details>
 </details>
 
 
@@ -2056,7 +2873,7 @@ All was so bright beneath the mantle's flow.
 शिरीष-पुष्पाधिक-सौकुमार्यौ  
 **बाहू** तदीयाव् इति मे वितर्कः ।  
 पराजितेनापि **कृतौ** हरस्य  
-यौ **कण्ठ-पाशौ** मकर-ध्वजेन ॥ 1. 41 ॥ +++(4)+++   
+यौ **कण्ठ-पाशौ** मकर-ध्वजेन ॥ 1. 41 ॥ +++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2082,16 +2899,21 @@ And brighter than Asoka's rich leaves threw
 A glory round, like summer's evening hue.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(41.) I fancy her arms were more delicate than even the S'irfsha flower, since they were thrown as chains round the neck of Hara by the fish-bannered God, although vanquished.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लोके सुकुमारत्वमेव कुसुमास्त्रस्य साधकत्वमिति स्थिते सत्याह --  
 शिरीषपुष्पाधिकसौकुमार्यौ बाहू तदीयाविति मे वितर्कः ।  
-पराजितेनापि कृतौ हरस्य यौ कण्ठपाशौ मकरध्वजेन ॥ 1. 41 ॥   
+पराजितेनापि कृतौ हरस्य यौ कण्ठपाशौ मकरध्वजेन ॥ 1. 41 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-यौ (बाहू) पराजितेन अपि मकरध्वजेन हरस्य कण्ठपाशौ कृतौ, (अतः) तदीयौ बाहू शिरीपुष्पाऽधिकसौकुमार्यौ इति मे वितर्कः ।  
+यौ (बाहू) पराजितेन अपि मकरध्वजेन हरस्य कण्ठपाशौ कृतौ, (अतः) तदीयौ बाहू शिरीपुष्पाऽधिकसौकुमार्यौ इति मे वितर्कः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2109,27 +2931,53 @@ A glory round, like summer's evening hue.
 (विवरणम्) एवं मधुमदनवृत्तसम्भ्रान्तचित्तेषु जरायुजादिषु चतुर्विधेषु शरीरिवर्गेषु भगवत्प्रतिहारपदे वर्तमानस्य देवामात्यस्य नन्दिकेश्वरस्य तत्कालोचितां प्रवृत्तिमाह -
 लतेति । अथ नन्दी लतागृहद्वारगतः गणान् चापलाय मा इति मुखार्पितैकाङ्गुलिसंज्ञया एव व्यनैषीत् । अथ सर्वभूतानामविनयवर्धनानन्तरं नन्दी नन्दिकेश्वरः लतैव गृहं लतागृहं तस्य द्वारं गतः सन् गणान् भूतगणान् चापलाय चापलं कर्तुं मा भूत इति शेषः । इतिशब्दो विनयप्रकारवचनः । मुखार्पितैकाङ्गुलिसंज्ञया मुखे वदने अर्पितया न्यस्तया एकयैवाङ्गुल्या, तर्जन्येल्यर्थः । तया या संज्ञा अर्थसूचना । ‘संज्ञा स्याच्चेतना नाम हस्ताद्यैरर्थसूचना’ इति सिंहः । तयैव । एवकारो वचनादिव्यावृत्त्यर्थः । तेन चास्य प्रभावातिशयः सूचितः । व्यनैषीत् शिक्षितवान् । सर्वेऽपि काममविनयमाचरन्तु, वयं तु भगवत्परिचारकाः, ततो नास्माकमुचितोऽयमविनय इतीममर्थं स नासारोपितया तर्जन्यैव सूचितवानित्यर्थः। अथ नन्दिनस्तत्कालविशेषणमाह - वामप्रकोष्ठार्पितहेमवेत्र इति । वामे दक्षिणेत(रे ?रस्मिन्) प्रकोष्ठे मणिवन्धकूर्परमध्ये अर्पितं न्यस्तं हेमवेत्रं सुवर्णमयं वेत्रं यष्टियेन स तथा । अत्र दक्षिणहस्तस्य गणविनयव्यापृतत्वात् सुवर्णवेत्रस्य वामप्रकोष्ठार्पणमित्यवसेयम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+शिरीषेति । प्रतर्क ऊहः । विजितविश्वो मकरध्वजो दर्पाद् देवमासादयन् पराजितो विफलीभूतसुकुमारतरपूर्वोपकरणजातः सन्नप्याभ्यामुपकरणभावमुपयद्भयां पशुमिव रज्ज्वा कण्ठे गृहीत्वा तमेव देवं यदात्मविधेयं चकार, तदनयोर्बाह्वोः सौकुमार्यं शिरीषादिना नोपमातुं शक्यमिति भावः ॥ ४० ॥
+बाहुद्वयं वर्णयति—
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 41. शिरीषपुष्पा० - Cf. 
+-C). Fardiagoanfaresårgará : ; Rag. XVIII. 45. The S'irisha is mentioned as one of the arrows of Káma. See supra. notes on 31. Now the poet's idea is thisKama who always uses delicate weapons tried his arrow S'irishs but failed; and finding nothing softer than that had to yield; but now that he used Párvati's arms as his weapons, they must have been softer than the S'irisha flower even. According to those who do not include. S'irisha among the arrows 
+of Cupid the idea is this-Káma is called Kusumástra; and as such he ought to have used S'irisha, the softest of flowers, as his weapon against B'iva. But since he did not do that but used Pârvati's arms as his weapon, they must have been considered by him, thinks the poet, as softer than the S'irisha flower. 
+निर्भर्टिसत &o - ( Sl. in the foot-note) निर्भासिता तिरस्कृता thrown into the back ground (by its redness) Myra vafa: production i. e. the tender leaves àæ : qài #81 989 8W1GARE | नवोदितः - newly risen य इन्दुत्तस्य प्रतिमा ( form ) यस्मिन् । विफलीचMTY—i, s, surpassed. The idea is this-Her palms were red 
+I 
+(21) 
+and so they resembled red evening sky; but they displayed ten lunar curves in the form of the nails and thus surpassed the beauty of the evening sky which had but one lunar curve displayed in it. (प्रदोषेकचन्द्रोदयाद् व्योम्नां दशनख चन्द्रोदयस्य पाणि34€¶ Å×Í¶#4 Com. Vg. 
+1 
+81, 42. a-yr-bulged out at the base and tapering (like 
+· a conch ); (7. जयशही बन्धुरा लावण्यधरा कन्धरा. स्तन०-The propriety of the epithet is this-Her neck was flattened at ita base on account of her elevated breasts so that the pearl necklace remained close fitting round it and did not slip down on the bosom. The idea-Generally it is a pearl-necklace that adds beauty to the neck; but in Párvati's case the necklace too was set off by her neck; so they helped to enhance each other's beauty. 
+<
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **कण्ठस्य** तस्याः स्तन-बन्धुरस्य  
-**मुक्ता-कलापस्य** च निस्तलस्य+++(=वर्तुलस्य)+++ ।  
+**मुक्ता-कलापस्य** च निस्तलस्य +++(=वर्तुलस्य)+++ ।  
 अन्योन्य-शोभा-जननाद् बभूव  
-साधारणो+++(=समानो)+++ **भूषण-भूष्यभावः** ॥ 1. 42 ॥   
+साधारणो +++(=समानो)+++ **भूषण-भूष्यभावः** ॥ 1. 42 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(42.) In the case of her neck gracefully elevated over her breasts and her encircling pearl-necklace, the condition of being the adorned and the adorner was indifferently exchangeable owing to each bringing beauty to the other.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कण्ठस्य तस्याः स्तनबन्धुरस्य मुक्ताकलापस्य च निस्तलस्य ।  
-अन्योन्यशोभाजननाद्वभूव साधारणो भूषणभूष्यभावः ॥ 1. 42 ॥   
+अन्योन्यशोभाजननाद्वभूव साधारणो भूषणभूष्यभावः ॥ 1. 42 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-स्तनबन्धुरस्य तस्याः कण्ठस्य निस्तलस्य (तस्याः) मुक्ताकलापस्य च अन्योन्यशोभाजननात् भूषणभूष्यभावः साधारणो बभूव ।  
+स्तनबन्धुरस्य तस्याः कण्ठस्य निस्तलस्य (तस्याः) मुक्ताकलापस्य च अन्योन्यशोभाजननात् भूषणभूष्यभावः साधारणो बभूव ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2149,6 +2997,14 @@ A glory round, like summer's evening hue.
 
 (विवरणम्) एवं गणविनयनादेव चतुर्विधस्यापि भूतग्रामस्य विनयो जात इति परमेश्वरद्वारपालस्य नन्दिनः प्रभावातिशयमाह — निष्कम्पोति । तच्छासनात् काननं सर्वमेव चित्रार्पितारण्यमिव अवतस्थे । तच्छासनात् तस्य नन्दिनः शासनात् काननं वनम् । सर्वमेव, न तु भूतगणमात्रं, नापि काननावस्थितजनमात्रमित्यर्थः । चित्रार्पितारण्यं चित्रे अर्पितं लिखितम् अरण्यं वनमिवावतस्थे अवस्थितमासीत् । अत्र जरायुजाण्डजस्वेदजोद्भिज्जभेदेन चतुर्विधेषु भूतग्रामेषु उद्भिन्नादीनां तच्छासनानुष्ठानस्य विस्मयकरत्वात् प्रथमं तत्प्रकारमाह — निष्कम्पवृक्षमिति । निष्कम्पा निश्चला वृक्षा यस्मिंस्तत्तथा । वृक्षा अपि तदानीमचञ्चला जाता इत्यर्थः । अथ वृक्षाद्यपेक्षया किञ्चिदधिकज्ञानानां स्वेदजानां तच्छासनानुष्ठानप्रकारमाह — निभृतद्विरेफमिति । निभृता निश्चलाः द्विरेफा भ्रमराः यस्मिंस्तत्तथा । भ्रमरा अपि तदा स्वाभाविकं भ्रमणशीलत्वं तत्यजुरित्यर्थः । अत्र द्विरेफानां स्वेदजत्वं ऽस्वेदजाः क्रिमिरंशाद्याःऽ इत्यमरसिंहवचनाद् द्रष्टव्यम् । स्वेदजापेक्षया अण्डजानां ज्ञानाधिक्यादनन्तरं तेषां नन्दिनियोगाव-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+कण्ठस्येति । 'बन्धुरं तून्नतानतमिति, 'कलापो भूषणे' इति, वर्तुलं निस्तलं वृत्तमिति च सिंहः । अत्र विशेषणयोः शोभाजननं प्रति हेतुत्वम् । तत्रापि यथा निस्तलत्वं शोभाजनने हेतुः, तथा तनुबन्धुरत्वमित्युपमानोपमेयभावोऽपि द्रष्टव्यः, अन्योन्यस्मिन् शोभाप्रादुर्भावात् । अन्योन्येन शोभाजननादिति तु पक्षे भूषणभाव एव साधारणो न भूष्यभाव इति दक्षिणावर्तः ।
+तदयुक्तम्। तथाहि — न
+तावदयमन्योन्यशब्द उभयपर्यायः । स हि कर्मव्यतीहारविषयवाची । तद्योगे च शोभोत्पत्तेरनपेक्षितहेतुत्वं कथं घटते । अन्योन्येनेति विग्रहे भूष्यभावोऽप्यर्थसिद्धः, भूषणभावस्तु शाब्द इत्येतावान् विशेषः । नन्वेवं भूषणभूष्यभावाविति वक्तव्यम्। एकवचनान्तनिर्देशे तु सम्बन्धस्य वाच्यत्वात् तस्य च द्विष्ठत्वात् साधारणत्वं न हेत्वपेक्षं न चातिशयप्रयोजकम् उच्यते, भूषणभूष्ययोर्भाव इति विग्रहे भावशब्दो यद्यपि सामान्यवाची यथा स्त्रीणां चक्षुषा कुवलायितानि वातायनानीत्यत्र चक्षुश्शब्दः, तथापि तस्य व्यक्तिपर्यवसायित्वात् कण्ठमुक्ताकलापविषये व्यक्तिधर्मोऽसाधारणत्वमेवोपपन्नः । तत्र चक्षुश्शब्दस्य व्यक्तिपर्यवसायित्वादनेकवातायनकुवलयनम्। अनुगतरूपाभिधाने हि तस्य सम्बन्धवाचकत्वं मन्तव्यम् ॥ ४१ ॥
+कण्ठं वर्णयति-
+</details>
 </details>
 
 <div class="audioEmbed" caption="वेदभूमिपाठः" src="https://archive.org/download/kuMArasambhava-mUlam-vedabhoomi.org/KumaraSambhava-Sarga01-44-53.mp3"></div>
@@ -2159,7 +3015,7 @@ A glory round, like summer's evening hue.
 चन्द्रं गता पद्म-गुणान् **न भुङ्क्ते**  
 पद्माश्रिता चान्द्रमसीम् अभिख्याम् ।  
 **उमा-मुखं** तु **प्रतिपद्य** लोला  
-द्विसंश्रयां **प्रीतिम् अवाप लक्ष्मीः** ॥ 1. 43 ॥+++(5)+++   
+द्वि-संश्रयां **प्रीतिम् अवाप लक्ष्मीः** ॥ 1. 43 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2176,10 +3032,18 @@ When Beauty gazes on the fair full Moon,
 No Lotus charms her, for it blooms at noon:
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(43.) The unsteady Goddess of beauty, could not enjoy (possess) the charms of the lotus when with the moon, and of the lunar graces when with the lotus ; but when she betook herself to the face of Umá, she enjoyed the pleasure (coming from the charms) peculiar to both.
+
+(6) 
+(44.) If a white flower were laid upon a young tender leaf or a pearl were to rest on the richest (lit. spotless) coral, then only could either vie with the sweet smile that played about (lit. whose lustre was shed over) her rosy lip.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चन्द्रं गता पद्मगुणान्न भुङ्क्ते पद्माश्रिता चान्द्रमसीमभिख्याम् ।  
-उमामुखं तु प्रतिपद्य लोला द्विसंश्रयां प्रीतिमवाप लक्ष्मीः ॥ 1. 43 ॥   
+उमामुखं तु प्रतिपद्य लोला द्विसंश्रयां प्रीतिमवाप लक्ष्मीः ॥ 1. 43 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
@@ -2189,7 +3053,7 @@ No Lotus charms her, for it blooms at noon:
 पद्माश्रिता (सती)  
 चान्द्रमसीम् अभिख्यां न भुङ्क्ते,  
 उमामुखं तु प्रतिपद्य  
-द्विसंश्रयां प्रीतिम् अवाप ।  
+द्विसंश्रयां प्रीतिम् अवाप ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2209,6 +3073,21 @@ No Lotus charms her, for it blooms at noon:
 "आग्नेयाद्यास्तारकाः साभिजित्काः प्रागाद्याशासंस्थिताः सप्त सप्त । यस्यां तिष्ठेद् भार्गवो दिश्यमुष्यां यात्रा पुंसां प्राणमानार्थहन्त्री ॥"
 इति । यथा प्रयाणोद्युक्ता जनाः पुरोभागस्थितं शुक्रं वर्जयित्वैव गच्छन्ति, तथासावपि हरस्य दृष्टिमार्गं परिहृत्यैव गतवान् । यथात्मानं हरो न पश्येत् तथा जगामेत्यर्थः । अनेन दृष्टिमार्गपरिहारकथनेन कामस्य हरसान्निध्यप्रतिहतशक्तित्वं सूचितम् । यथा पुरश्शुक्रपरिहाराभावे विनाशनिश्चयस्तथैवास्याप्येतदभिमुखप्रयाणेऽप्यभूदिति भावः । आत्मनिगूहनोपायोऽपि दैववशात्तत्र तस्यासीदित्याह - प्रान्तेषु संसक्तनमेरुशाखमिति । प्रान्तेषु परिसरेषु संसक्ता संश्लिष्टा नमेरूणां सुरपुन्नागानां शाखा यस्मिंस्तत् । क्षितितलपर्यन्तंनिरन्तराश्लिष्टनमेरुविटपत्वात् तत्प्रदेशस्य दृष्टिमार्गपरिहारसौकर्यमिति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+चन्द्रमिति । भुङ्क्ते अनुभवति । 'भुजोऽनवने' (१.३.६६) इत्यात्मनेपदम्। अभिख्यां शोभाम् । रात्रिसङ्कोचदिवानुदयलक्षणेन प्रसिद्धेन हेतुद्वयेन पद्मचन्द्रगुणान् पर्यायेणानुभवन्ती तत एव च तत्र तत्र भ्रमन्ती लक्ष्मीस्तदुभयगुणविशिष्टं देव्या वदनकमलं दैवादासाद्य तदुभयानुभवजन्यां प्रीतिं प्रापेत्यर्थः ॥ ४२ ॥
+५८
+वदनं वर्णयति-
+कुमारसम्भवे
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+SI. 43. —Enjoys, experiences. g is Atm. except in the sense of protecting (aa).' set-The deity presiding over beauty. Párvati's face combined in itself the spe. cial beauties of both, the lotus and the Moon, such as anfading freshness, fragranco, liveliness &c. and thus excelled both; this is very poetically and strikingly described in this sloka. 
+(Sl.) quoted in the K. P, as au instance of those cases wherein the non-statement of the a when it can be easily known is not a fault. अत्र रात्रौ पद्मस्य संकोचः दिवा चन्द्रमसश्व निष्प्रभत्वं लोकप्रसिद्धमिति न भुंक्त इति हेतु नापेक्षते. Here the causes, vi: the withering of lotuses by night and the paling of the moon by day, of Lakshmi's not obtaining the qualities of the lotus or the moon, are well-known and can be obtained by implication and so there is no fault. चञ्चलायामपि तादृशमीतिदानेन । मामुखस्योत्कर्षः । 
+Udyota.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2216,7 +3095,7 @@ No Lotus charms her, for it blooms at noon:
 पुष्पं प्रवालोपहितं **यदि स्यान्**,  
 मुक्ता-फलं वा स्फुट-विद्रुम-स्थम् ।  
 ततो **ऽनुकुर्याद्** विशदस्य तस्यास्  
-ताम्रौष्ठ-पर्यस्त-रुचः **स्मितस्य** ॥ 1. 44 ॥+++(5)+++  
+ताम्रौष्ठ-पर्यस्त-रुचः **स्मितस्य** ॥ 1. 44 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2229,7 +3108,7 @@ No Lotus charms her, for it blooms at noon:
 
 <details><summary>अन्वयः</summary>
 
-पुष्पं प्रवालोपहितं स्यात् यदि, वा मुक्ताफलं स्फुटविद्रुमस्थ स्यात् यदि, ततः विशदस्य ताम्रौष्ठपर्यस्तरुचः तस्याः स्मितस्य अनुकुर्यात् ।   
+पुष्पं प्रवालोपहितं स्यात् यदि, वा मुक्ताफलं स्फुटविद्रुमस्थ स्यात् यदि, ततः विशदस्य ताम्रौष्ठपर्यस्तरुचः तस्याः स्मितस्य अनुकुर्यात् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2246,14 +3125,28 @@ No Lotus charms her, for it blooms at noon:
 
 (विवरणम्) मदनस्य भगवद्दर्शनप्रकारमाह — स इति । सः त्रियम्बकं ददर्श । सः कामदेवः त्रियम्बकं त्रिनेत्रम् । अम्बकं नेत्रम् । त्रियम्बकमित्यत्र यणादेशे प्राप्ते छन्दोभङ्गप्रसङ्गे सति छन्दोविचितिकारैरियङुवङादेशयोर्विहितत्वादियङादेशः । ‘त्रियम्बकं नान्यमुपस्थितासावि’ति भर्तृहरिप्रयोगाच्च नायं दोषः । ददर्श दृष्टवान् । अत्र त्र्यम्बकशब्दप्रयोगेण ‘तृतीयादक्षणः कृशानुः किल निष्पपात’(श्लो. ७१) इति वक्ष्यमाणोऽर्थः सूचितः । त्र्यम्बकस्य समाधियोग्यमवस्थानप्रकारमाह — देवदारुद्रुमवेदिकायाम् आसीनमिति । देवदारुर्वृक्षविशेषः। देवदारुरेव द्रुमो देवदारुद्रुमः, तस्य वेदिकायाम् । शिलादिभिर्बद्धे मूलप्रदेश इत्यर्थः । आसीनं स्थितम् । ‘ईदासः’(७. २. ८३) इति शानच ईकारादेशः । तस्यां समाधियोग्यमवस्थानमाह — शार्दूलचर्मव्यवधानवत्यामिति । शार्दूलो व्याघ्रः, तस्य चर्मणा व्यवधानवत्याम् आच्छादनसहितायाम् । शार्दूलचर्मास्तृतायामित्यर्थः। अथ कविस्तादृशपरमेश्वराभिभवोद्युक्तं मदनं सोपहासं विशिनष्टि — आसन्नशरीरपात इति । आसन्नः समीपवर्ती शरीरपातः शरीरस्य पातो नाशो यस्य स तथोक्तः । अहो मदनस्यानात्मवेदित्वमिति भावः । आसन्नशरीरपातत्वोप-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+पुष्पमिति । अत्र यद्यर्थबलादसिद्धस्यार्थस्य कल्पनमतिशयोक्तिरलङ्कारः । असिद्धौ च तथाविधावुपमानधर्मिणौ ताभ्यामनुकारश्च॥४३॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 44. ¶¶-A tender leaf (which is red). स्फुट-bright or clean (not soiled with dust). fey fê¤nty-Êaa is defined 88 ईषद्विक सितैर्दन्तैः कटाक्षैः सौष्ठवान्वितम् । अलक्षितद्विजद्वारgamat fixá xà A smile is described, according to poetic convention as white; मालिन्यं व्योष पापे यशसि धवलता वर्ण्यते हासकीयः । S. D. कृ with अनु is generally used by poets with the Gen. ; as पश्र्व मनसि वसता धर्मेण अनुकरोति भगवतो नारायणस्य । Kâd.; sometimes with the Aco.; EN S&fig | लक्ष्मीम् । Bhatti II 8 पर्यस्तरुचः – By the rule नहिवृतिवृषिव्यधिरुचिaibaâg ŵì | Pán, VI, 3. 116, (i. . when derivatives from 
+e. 
+( 22 ) 
+the roots नह, वृत् &c. formed with the aff क्विपू are used as the second members of compounds the final vowel of the ürst member is longthened; eg उपानत्, नीरुकू &e) this should be पर्यस्तारुक् ; but Bhattoji says ( see Bid Kau on the above Satra) this rule applies when पूर्वपद is a गति or कारक word and not when it is s विशेषण; and so we have पर्यस्तरुक. SI, quoted in 8. K, as an instance of fiæ, a kind of 
+हास.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वरेण तस्याम् अमृत-स्रुतेव  
 **प्रजल्पितायाम्** अभिजात-वाचि ।  
-अप्य् **अन्य-पुष्टा**+++(=कोकिला)+++ **प्रति-कूल-शब्दा** -  
-श्रोतुर् वि+++(षम)+++-तन्त्रीर् इव ताड्यमाना ॥ 1. 45 ॥+++(5)+++   
+अप्य् **अन्य-पुष्टा** +++(=कोकिला)+++ **प्रति-कूल-शब्दा** -  
+श्रोतुर् वि +++(षम)+++ -तन्त्रीर् इव ताड्यमाना ॥ 1. 45 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2273,10 +3166,15 @@ In richest coral—with her smile might vie
 Flashing through lips bright with their rosy dye.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(45.) While she, who had a musical sound, spoke in a voice that distilled nectar as it were, even the koil (lit. bred by others), was to the ears of the listeners full of jarring notes, like a harp, out of tune, when played upon.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वरेण तस्याममृतस्रुतेव प्रजल्पितायामभिजातवाचि ।  
-अप्यन्यपुष्टा प्रतिकूलशब्दा श्रोतुर्वितन्त्रीरिव ताड्यमाना ॥ 1. 45 ॥   
+अप्यन्यपुष्टा प्रतिकूलशब्दा श्रोतुर्वितन्त्रीरिव ताड्यमाना ॥ 1. 45 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
@@ -2284,7 +3182,7 @@ Flashing through lips bright with their rosy dye.
 अभिजात-वाचि तस्याम्  
 अमृतस्त्रुता इव स्वरेण प्रजल्पितायां सत्याम्  
 अन्यपुष्टा अपि ताड्यमाना वितन्त्री इव  
-श्रोतुः प्रतिकूलशब्दाः ।  
+श्रोतुः प्रतिकूलशब्दाः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2304,25 +3202,49 @@ Flashing through lips bright with their rosy dye.
 (विवरणम्) अथ मन्मथावसादकरं भगवतस्तपःप्रभावदुष्प्रेक्ष्यत्वमेव विशेषणैः प्रपञ्चयति षड्भिः श्लोकैः। तत्र तपसामासनस्थैर्यमूलत्वादादावासनप्रकारमाह - पर्यङ्केति। पर्यङ्कबन्धस्थिरपूर्वकायं पर्यङ्कस्य वीरासनस्य बन्धेन बन्धनेन स्थिरः निश्चलः पूर्वकायः अधःकायः कायस्याधोभागो यस्य। वीरासनबन्धनेन निश्चलशरीरपूर्वार्ध इत्यर्थः। यथाह वसिष्ठः"एकं पादमथैकस्मिन् विन्यस्योरुणि संस्थितम्। इतरस्मिंस्तथा चोरुं वीरासनमुदाहृतम् ॥"
 इति । तं ददर्शेति पूर्वेणान्वयः । ऊर्ध्वकायावस्थानप्रकारमाह — ऋज्वायतमिति । ऋजु अवक्रम् अत एवायतं दीर्घं च । अवक्रायतमोर्ध्वकायमित्यर्थः । पाणिद्वयावस्थापनप्रकारमाह — उत्तानपाणिद्वयसन्निवेशाद् अङ्कमध्ये प्रफुल्लराजीवमिवेति । उत्तानस्य ऊर्ध्वमुखस्य पाणिद्वयस्य सन्निवेशाद् अवस्थापनाद् । अङ्कस्य मध्ये । प्रफुल्लराजीवं प्रफुल्लं विकसितं राजीवं पङ्कजं यस्य तम् । उत्तानयोः करतलयोरङ्कमध्यावस्थापितत्वाद् अङ्कमध्ये प्ररूढारविन्दमिव दृश्यमानमित्यर्थः । अत्र पाणिद्वयस्याङ्के सन्निवेशादेवांसयोः सन्नमितत्वमपि सम्भवतीति न तस्य शास्त्रीयत्वम् । पाणिद्वयस्याङ्कावस्थापनं तु योगसारवचनसिद्धम् । यथोक्तम्—‘उत्तानते करतले करमुत्तानितं परम् । आधायाङ्कगतं कृत्वा ध्यायेदि’त्यादि ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+स्वरेणेति। सञ्जल्पितायां सञ्जल्पितुमुपक्रान्तायाम् । आदिकर्मणि क्तः । प्रजल्पितायामिति वा पाठः । अभिजातशब्दो लक्षणया सुकुमारार्थः । यथा 'अभून्नवाम्भोजदलाभिजात' इति । अन्यपुष्टेति ताड्यमानेति च पाठः । 'तत्रिकुटुम्बधारण' इति धातोः 'अवितृस्तृतन्त्रिभ्य ईः' ( उणा. ३.१५८) इति ईप्रत्यये तन्त्रीरिति भवति । विरुद्धा तन्त्रीर्वितन्त्रीरिति प्रादिसमासः । या तुत्पाद्यस्य स्वरादेर्विहितताडनक्रमं विना यथासम्भवं ताडिता स्यात्, तां वितन्वीरित्याहुराचार्याः । अमृतस्राविणेव स्वरेण तस्यां संल्लपितुमुपक्रान्तायां तच्छ्रोतुस्ताड्यमाना वितन्त्रीरिव कोकिलाऽप्यरम्यशब्दाऽभवदित्यर्थः । अत्रोपक्रमदशैव तावद् रम्येऽप्यरम्यप्रतिभाकारिणी, किमुत प्रसिद्धस्य तद्धेतोः परिशीलनहेतुरनिवृत्तिदशेत्युपक्रमवाचिना प्रत्ययेन द्योत्यते ।
+६०
+कुमारसम्भवे
+श्रोतुः श्रोतृमात्रस्यैव, न तु तद्विशेषस्य । अत्र माधुर्यसौकुमार्यसाम्ये सत्यमृतस्रुतेवेति
+प्रतिकूलशब्दाभिव्यङ्गयो
+तदतिरेकद्योतिकयोत्प्रेक्षयोपकृतः
+कोकिलारुताद् व्यतिरेकोऽलङ्कारः प्रतीयते ॥ ४४ ॥
+वचनं वर्णयति —
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 45. अमृत - अमृतं स्रवतीति अमृतस्रुत् तच्छीलेन । अभिजात०अभिजात properly means nobly-born speaking like a Indy of family; hence sweet-speaking. Sue 81 26 अन्यपुष्टा - The Indian kokil or suckoo. The female is supposed to deposit her eggs in the nest of some other birds-generally the crowswhich hatch them: heuce such names as परभृता, परपाषिता &c. for the cuckoo. Cf. प्रागन्तरिक्षगमनात्स्वमपत्य जातमन्यद्विजैः परभृताः खलु पोषयन्ति । 8k V. 22. प्रतिकूलशब्दा-प्रतिगतः कूलं or प्रतीपः कूलात् lit. going against the bank or current ; discordsut, adverse, unfavourable; hence harsh. C/ आमत्तकोकिलरुतव्यथिता तु हृयामद्य श्रुतिः पिबतु किन्नरकण्ठि वाचम् | Mal. Mad VIII. 4. ओटone who has an ear for music. वितन्त्री - Mark that the words अवी, लक्ष्मी, तन्त्री ( See com.) do not drop the स of Nom. sing. 
+
+प्र. श्लो. ताटङ्क - A kind of ear-ornament, roundish in shape, made of jewels, sometimes of gold. पुष्पवन्ती - The suu aud tho moon ( used in the dual only) एकयोक्त्या पुष्पवन्ती दिवाकरनिशाकरौ । Amar. The poet says that the two Tátañikas were not Tátankas but the sun and the moon in disguise coming to wait upon her knowing that she was to be the wife of S'iva. Cf for a similar idea मुक्ताफलस्रग्भिरवाप शाभां पतिंवरा विभ्रमवेदिका सा । चन्द्रबहुत्रीक इति प्रवक्त भियेव ताराभिरुपास्यमाना | Vik. cha. IX. 50 (where the pearls of the necklace are said to be stars).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रवातनीलोत्पलनिर्विशेषमधीरविप्रेक्षितमायताक्ष्या ।  
-तया गृहितं नु मृगाङ्गनाभ्यस्ततो गृहीतं नु मृगाङ्गनाभिः ? ॥ 1. 46 ॥   
+प्रवात-नीलोत्पल–निर्विशेषम् अधीर-विप्रेक्षितमायताक्ष्या ।  
+तया गृहितं नु मृगाङ्गनाभ्यस् ततो गृहीतं नु मृगाङ्गनाभिः ? ॥ 1. 46 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(46.) The timid ( unsteady) glances which were not dissimilar to the blue lotus (tremulous) in a strong wind, did the female fawns borrow from her, or she with elongated eyes from them ?
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रवातनीलोत्पलनिर्विशेषमधीरविप्रेक्षितमायताक्ष्या ।  
-तया गृहितं नु मृगाङ्गनाभ्यस्ततो गृहीतं नु मृगाङ्गनाभिः ? ॥ 1. 46 ॥   
+तया गृहितं नु मृगाङ्गनाभ्यस्ततो गृहीतं नु मृगाङ्गनाभिः ? ॥ 1. 46 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-प्रवातनीलोत्पलनीर्विशेषम् अधीरविप्रेक्षितम् आयताक्ष्या तया मृगाऽङ्गनाभ्यो गृहीतं नु ? (वा) मृगाङ्गनाभिः ततो गृहीतं नु ?  
+प्रवातनीलोत्पलनीर्विशेषम् अधीरविप्रेक्षितम् आयताक्ष्या तया मृगाऽङ्गनाभ्यो गृहीतं नु ? (वा) मृगाङ्गनाभिः ततो गृहीतं नु ?
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2340,6 +3262,18 @@ Flashing through lips bright with their rosy dye.
 (विवरणम्) ध्यानाद्योगद्योतकमलङ्कारविशेषमाह— भुजङ्गमेति । भुजङ्गमोन्नद्धजटाकलापं भुजङ्गमेन सर्पेण उन्नद्धः ऊर्ध्वं बद्धः जटाकलापः जटासमूहो येन तम् । योगमात्रव्यापृतस्य जपानपेक्षत्वादक्षमालार्पणप्रकारमाह — कर्णावसक्तद्विगुणाक्षसूत्रमिति । कर्णे अवसक्तं कर्णाव-
 सक्तम् । द्वौ गुणौ परिवृत्ती यस्य तद् द्विगुणम् । कर्णे दक्षिणकर्णे अवसक्तं स्थितं द्विगुणमक्षसूत्रम् अक्षमाला यस्य तम् । अक्षसूत्रस्य कर्णे निधानं कर्णस्य पवित्रतास्मृतेः । द्विगुणत्वं चाञ्चल्यपरिहारार्थम् । कटिप्रदेशस्यापि योगानुगुणं स्थिरत्वापादनप्रकारमाह — ग्रन्थिमतीं मृगत्वचं दधानमिति । ग्रन्थिः ग्रथनमस्या अस्तीति ग्रन्थिमती । अतिशायने मतुप् । तादृशीं मृगत्वचं मृगस्य त्वचं दधानं परिदधानम् । निबिडग्रथितं मृगचर्म वसानमित्यर्थः । अत्र निबिडग्रथनं मध्ये संसपरिहारार्थम् । भगवत्परिधानभूताया मृगत्वचः शोभाधिक्यमाह — कण्ठप्रभाभ्यङ्गविशेषनीलामिति । कण्ठस्य प्रभया अभ्यङ्गेन व्याप्त्या विशेषतो नीलाम् । गलगलितया बहलतरया गरलप्रभया विशेषतोऽपि श्यामलामित्यर्थः । मृगत्वचः स्वतो नीलत्वाद् विशेषनीलोक्तिः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+प्रवातेति। अधैर्यप्रतिवस्तुतया प्रवातसम्बन्ध उपात्तः । ससन्देहोऽत्रालङ्कारः । 'ससन्देहस्तु भेदोक्तौ तदनुक्तौ तु संशय' इति [ काव्यप्रकाशे ] । नन्वत्र नुशब्दो वितर्कद्योतकः । वितर्कश्च भोजराजेन पृथगलङ्कारत्वेनोक्तः । उच्यते । नुशब्दोऽयमुभयं द्योतयति वितर्कं संशयं च । अत्र भोजः - 'कः पुनर्वितर्कसंशययोर्भेदः । उच्यते । निर्णयासन्नो वितर्कः । वितर्कासन्नः संशयः । संशयानो हि वितर्कस्य कोटिमारुह्य ततो विभ्रष्टस्तत्त्वं चाभिनिविशते । शब्दाश्च किंस्विदित्यादयस्तुल्यरूपा एव संशयवितर्कयोरिति दुरवबोधस्तद्विशेष' [ सरस्वतीकण्ठाभरणालङ्कारे ४.४२ वृत्तौ ] इति । अत एवास्मदलङ्कारकृता ससन्देहात् पृथगलङ्कारत्वेन वितर्को नोक्तः । विशेषणानां संशयाङ्गत्वं द्रष्टव्यम्॥४५॥
+कटाक्षं वर्णयति-
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+Sl. 46. प्रवात-कष्टों 
+प्रवातप्रकृष्टो वातो यत्र i hold in play by the wind, नीलोत्पलात् निर्गता विशेषो यस्य । अधीरं च तद्विप्रेक्षितं च । Hrgargar:-Long eyes are considered as a mark of beauty. (f. दतदुन्मीलय चक्षुरायतं Vik. I. 5. सरोषकषायितायताक्षी । Sis. VII. 11. तया गृहीतं नु &c. - The मृगाङ्गनाs meant here as चकितमृ० to whose eyes the eyes of females are often compared; cf. त्रस्तैकहायनविलोलकुरकदृष्टेः । Uttar. III. 28. ) वक्तिहरिणींपेक्षणे दृष्टिपातं, Mog. II. 44; अत्यन्तमात्मसदृशेक्षणवल्लभाभिराहो निवत्स्यति समं हरिणाननाभिः । Sak. I. 24.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2347,7 +3281,7 @@ Flashing through lips bright with their rosy dye.
 तस्याः शलाकाञ्जन-निर्मितेव  
 **कान्तिर् भ्रुवोर्** आयत-लेखयोर् या ।  
 तां **वीक्ष्य** लिला-चतुराम् अनङ्गः  
-स्व-चाप-सौन्दर्य-**मदं मुमोच** ॥ 1. 47 ॥+++(5)+++   
+स्व-चाप-सौन्दर्य-**मदं मुमोच** ॥ 1. 47 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2358,15 +3292,20 @@ And when she spoke—upon the maiden's tongue
 Distilling nectar, such rare accents hung,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(47.) On seeing the beauty, charming in its sportiveness, of her long arching brows, pencilled as it were with black paint, ihe bodiless God gave up all pride in the beauty of his (curved) bow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्याः शलाकाञ्जननिर्मितेव कान्तिर्भ्रुवोरायतलेखयोर्या ।  
-तां वीक्ष्य लिलाचतुरामनङ्गः स्वचापसौन्दर्यमदं मुमोच ॥ 1. 47 ॥   
+तां वीक्ष्य लिलाचतुरामनङ्गः स्वचापसौन्दर्यमदं मुमोच ॥ 1. 47 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-आयतलेखयोः तस्या भ्रुवोः शलाकाऽञ्जननिर्मिता इव या कान्तिः, लीलाचतुरां तां वीक्ष्य अनङ्गः स्वचापसौन्दयंमदं मुमोच ।  
+आयतलेखयोः तस्या भ्रुवोः शलाकाऽञ्जननिर्मिता इव या कान्तिः, लीलाचतुरां तां वीक्ष्य अनङ्गः स्वचापसौन्दयंमदं मुमोच ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2383,6 +3322,32 @@ Distilling nectar, such rare accents hung,
 
 (विवरणम्) नेत्राणामपि योगानुगुणमवस्थानविशेषमाह — किञ्चिदिति । नेत्रैः लक्षीकृतघ्राणम् । नेत्रैः त्रिभिर्लोचनैः । लक्षीकृतघ्राणं लक्षीकृतं लक्षतां प्रापितं घ्राणं नासाग्रं येन तम् । शरादिप्राप्यभूमिर्लक्ष्यपदार्थः । अत्र तु प्राप्यभूमित्वगुणयोगाद् घ्राणे गौणः प्रयोगः । त्रिभि-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तस्या इति । शकालाग्रस्थेन हरितालद्रवादिना निर्मितस्य चित्रादेर्निर्मातमनोनुकूला शोभा भवतीति शलाकाञ्जननिर्मितत्वमुत्प्रेक्ष्यते । आनता कुटिला रेखा सन्निवेशो ययोः। लीलाभिर्विलासैश्चतुराम् । अत्रापि शोभासन्निवेशविशेषाभ्यां साम्ये सत्यनङ्गचापाद् देवीभ्रुवोर्लीलाचतुरत्वेनाधिक्येन तां वीक्ष्येत्यादिना व्यतिरेक उक्तः । अत्र सा यां वीक्ष्येति पठितव्यमिति कश्चित् सुधीः । एवं हि वाक्यस्य प्रकृतपर्यवसायित्वं भवतीति ॥ ४६ ॥
+भ्रुवौ वर्णयति—
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+SI. 47. शलाका ० - शलाकायुक्तमअनं; &comp. of the शाकपार्थिवादि class; soo com. लीलाचतुरां-Attractive, charming by; or clever 
+(28) 
+in amorous or sportive gestures. लीला कंलिविलासश्व शृङ्गारभावजा क्रिया | In this consisted the superiority of her eye-brows. The curved eyebrows of beautiful ladies form the staff of Madana's bow; cf चापयष्टिश्रिया भ्रूलते D. K. कामकार्मुकतया कथयन्ति भ्रूलतां मम पुनर्मतमन्यत् । Sub For the idea in the last two lines ef. ( यत्र ) प्रायश्वापं न वहति भयान्मन्मथः षटपदज्यं । सभ्रभङ्गप्रहितनयनः कामिलक्ष्येष्वमोघेस्तस्यारम्भश्चतुरवनिताविभ्रमेरेव सिद्धः ॥ Meg. II. 14. 
+Sl. 48 तिरवां - तिरः अञ्चताति तिर्यङ्; fr. तिरस् changed to तिरि when the root 345 does not drop its 37. See Pân. VI, 3. 94. तं केश० -तं well known, famous, cf. K. P. प्रकान्तप्रसिद्धानुभूतार्थविषयस्तच्छब्दो यदुपादानं नापेक्षत। बालप्रियत्वं - By the Várt. ' वा प्रियस्य ' the word प्रिय may stand first or second in & Bah. comp. ; cf. प्रियमण्डना Sk. IV. 9: प्रियारामा Uttar II Mallinaths's roference to the आहिताग्न्यादि class soems to be due to oversight His dofence of the पुंवद्भाव: ( ० प्रियत्वं for प्रियात्वं ) by tho Vártika त्वतयोः &c, is inaccurate, ( being against the Bhashya ) if not wrong. For the meaning of गुणवचन in the Vārtika is restricted :--शुक्लादय एव गुणाः इति प्रौढमनोरमा । अत्र संज्ञाजातिकदन्ततद्धितान्त समस्त सर्वनाम संख्याशब्द व्यतिरिक्तः शब्दो गुणवचनशब्देनोच्यते । आकारसूत्रभाष्यतस्तथैव लाभात् । Nageshabhatta in his शब्देन्दुशेखर. Grammarians defend it by the Vārtika ' सामान्ये नपुंसकमिति वाच्यम् । on Pán. II. 4. 17 ननु इह जातिसंज्ञाव्यतिरिक्तं धर्ममात्रं गुण इति यत्प्राचीनैरुक्तं तत्स्वीकर्तव्यम् । अन्यथा निरीक्ष्य मेने शरदः कृतार्थता (Kirat. ); सा मुमांच रतिदुःखशीलताम् Kum, VIII. 13 ) पुंवद्भावामवृत्त्या दीर्घश्रवणं स्यादित्यत आह सामान्ये नपुंसकमिति । एवं चनेष्टं पुरो द्वारवतीवमासीत् ( Shis. III. 69 ) इत्यादिप्रयोगो निर्बाधः । Tatvabodhini. The idea-Pârvatí's hair was more luxuriant and graceful than the tails of the Chamaris, and yet they did not give up their regard for their own hair; hence the conclusion follows that lower animals are incapable of having any sense of shame. 
+(91.) 49. उपमाद्रव्य ० - The Upamanas ( उपमा उपमानं स्यात् Amara ) i. e. the standards of comparison, such as the moon (without the spot), the lotus &c.; cf. the more poetical and felicitous though less forcible description of S'ák.'s beautyचित्रे निवेश्य परिकल्पित सत्वयोगा रूपोश्चयन मनसा विधिना कृता नु । S' 4k. II. 9.; 
+also सा रामणीयकनिधेरधिदेवता वा । सौन्दर्यसारसमुदायनिकेतनं वा । तस्याः सखे नियतमिन्दुसुधामृणालज्योत्स्नादि कारणमभून्मदनश्च वेधाः ॥ MA1. Mad. I.; which is equally vigorous with the description here. यथाप्रदेश -प्रदेश स्थानमनतिक्रम्य यथा तथा । विश्वमा Even the 
+( 24:) 
+Creator of the universe had to make an effort to create a form so exquisitely beautiful प्रकृष्टः यत्नः प्रयत्नः । 
+gl. 
+(60.) नारदः -Son of Brahmá and the most celebrated of the divine sages (as). Though reckoned as 
+one of the ten l'rajâpatis he does not seem to have taken any part in the creation of the world. The name is variously derived.नारं ( नरस्य धर्म्य) तददाति यद्वा नारं नरसमूहं यति कलहेन; अथवा नुरिदं नारमज्ञानं तद् द्यतिः or नारं पानीयमित्युक्तं तत्पितृभ्यः सदा भवान् । ददाति तेन ते नाम नारदेति भविष्यति ॥ इत्यागमः Bhón D. He is a great devotee of Vishnu (परमं भागवत ); s00 नारद Sak. p. 173 and our note ad loc. He is represented as of a bright complexion, wearing gold ornaments, clad in white raiment bright as the moon, wandering, Vina (which instrument he is said to have invented) in hand and singing the praise of God, from world to world, a bearer of news from the gods to men and from unen to the gods &c. Soe Sis. I. 4-10. His Viná is called Mahati* ज्वलितानिप्रतीकाशां बालार्कसदृशेक्षणः । सव्यापवृत्तं विपुलं जटामण्डलमुद्वहन् ॥ चन्द्रांशुशुक्रेक्सने वसाना रूक्म भूषणः । वीणां गृहीत्वा महती कक्षासक्तां सखीमिव । कृष्णाजिनोत्तरासङ्गा हेमयज्ञापवीतवान् । दण्डी कमण्डलुधरः साक्षाच्छक इवापरः । वेत्ता जगति गुद्यानां विग्रहाणां गृहोपमः । महर्षिर्विग्रहारुचिविद्वान् गान्धर्ववेदविद् । देवगन्धर्वलोकानामादिक्क्ता मुनिः परः । गाता चतुर्णा वेदानामुद्राता प्रथमत्विजाम् । स नारदो विपझिलोकपरी व्ययः ॥ Harivamsa कदाचित् - Once, there being an occasion for it ( कस्मिंश्वित्प्रस्तावे ) शरीरार्धहरां - The comp. here is a disputed point. Malli. takes first wúgu as an Upapada Tat, and thon connects it with air. For as the word a here means ' exactly a half ' we cannot got the comp. शरीराधी it will he अर्धशरीर by अर्ध नपुंसकम् । Pán II. 2. ). But the authority of this Sútra is rejected by Patañjali ( see भाग्य on II. 4. 26. अथपुनरयमेकदेशिसमासः आरभ्यमाणः षष्ठीसमासं बाधते । इष्यते च षष्ठीसमा सांपि । &c. ); and Bhattoji Dik, says in his शब्दकौस्तुभ --अर्थपिप्पलीति कर्मधारयेण सिद्धम् । न च समप्रविभांग षष्ठीसमासं बाधितुमिदं सूत्रमिति वाच्यम् । षष्ठीसमासस्येवेष्टत्वादिति । तथा च कालिदासः प्रायुक्त मेम्ण: शरीरार्धहरा हरस्य इति । So we can have शरीरस्यार्थं हरतीति also. किलWe are told; it is known from history (ऐतिह्ये ). Cf. एषा भार्या जगद्भुतुकस्य महीधर । शरीरार्धहरा देवी भविष्यति न संशयः ॥ 
+直 
+81, 51. queûft &c.—Shows that some girls at least were married at an advanced age in those days. कुशानु - कश्यतीति कशानुः | that reduces the mass of things; hence fire. Fire only 
+* ततो विमुक्त संगोऽकरस्वपरिग्रहः । S. P. 
+( 25 ) 
+is इव्यवाहू being the mouth of the gods. हव्य-see Malli; also हूयन्ते देवा अनेन ; an offering made to the gods as opposed to कव्य which is offered to the manes; हव्यकव्ये देवपैत्रे अन्ने इत्यमरः । 81, quoted in Sar. K. as an instance of #grupy.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2390,7 +3355,7 @@ Distilling nectar, such rare accents hung,
 **लज्जा** तिरश्चां यदि चेतसि **स्याद्**  
 असंशयं पर्वत-राज-पुत्र्याः ।  
 तं केश-पाशं प्रसमीक्ष्य ****कुर्युर्**  
-**बाल-प्रियत्वं शिथिलं चमर्यः** ॥ 1. 48 ॥   
+**बाल-प्रियत्वं शिथिलं चमर्यः** ॥ 1. 48 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2402,15 +3367,20 @@ Seemed harsh and tuneless as a jarring chord.
 The melting glance of that soft Hquid eye,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(48.) If there can be a sense of shame in the minds of the lower animals, then the female Chamaras will, undoubtedly, grow cold in their fondness for their hair on seeing the magnificent tresses of the daughter of the Mountain-lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लज्जा तिरश्चां यदि चेतसि स्यादसंशयं पर्वतराजपुत्र्याः ।  
-तं केशपाशं प्रसमीक्ष्य कुर्युर्बालप्रियत्वं शिथिलं चमर्यः ॥ 1. 48 ॥   
+तं केशपाशं प्रसमीक्ष्य कुर्युर्बालप्रियत्वं शिथिलं चमर्यः ॥ 1. 48 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-तिरश्चां चतसि लज्जा स्यात् यदि, असंशयं पर्वतराजपुत्र्याः तं केशपाशं प्रसमीक्ष्य चमर्यः बालप्रियत्वं शिथिलं कुर्युः ।  
+तिरश्चां चतसि लज्जा स्यात् यदि, असंशयं पर्वतराजपुत्र्याः तं केशपाशं प्रसमीक्ष्य चमर्यः बालप्रियत्वं शिथिलं कुर्युः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2427,14 +3397,22 @@ The melting glance of that soft Hquid eye,
 
 (विवरणम्) अथ योगाभ्यासयोग्यं प्राणादिवायूनां विरोधमुपमामुखेन दर्शयति — अवृष्टीति । अन्तश्चराणां मरुतां निरोधाद् अवृष्टिसंरम्भम् अम्बुवाहमिव । अन्तश्चरन्तीत्यन्तश्चराः, तेषाम् । शरीरान्तर्वर्तिनामित्यर्थः । मरुतां प्राणादिवायूनां निरोधाद् नियमनाद्धेतोः । अवृष्टिसंरम्भम् । संरम्भ उद्योगः वृष्टिसंरम्भो यस्य नास्ति सोऽवृष्टिसंरम्भः, (तम्) वर्षोद्योगरहितमम्बुवाहं मेघमिव दृश्यमानम्। अनेनोपमानेन मरुतामधःप्रदेशप्रवृत्त्यभावः सूचितः। ऊर्ध्वप्रवृत्त्यभावमपि दर्शयति—अनुत्तरङ्गम् अपाम् आधारमिवेति । अनुत्तरङ्गम् उद्गतस्तरङ्गो यस्मात् स उत्तरङ्गः, उत्तरङ्गो न भवतीत्यनुत्तरङ्गः, (तम्) अपां जलानाम् आधारमधिष्ठानं जलाशयभिवेत्यर्थः । ऽजलाशयो जलाधारऽ इत्यमरः। अन्तश्चराणां मरुतां निरोधादिति अत्रापि योजनीयम् । तिर्यक्प्रवृत्त्यभावमपि प्रतिपादयति — निवातनिष्कम्पं प्रदीपमिवेति । निवातं वाताभावः। अर्थाभावेऽव्ययीभावः। तेन हेतुना निष्कम्पं निश्चलं प्रदीपमिव । अन्तश्चराणां मरुतां निरोध एवात्रापि हेतुः । कुम्भितपवनत्वेन कुत्रापि पवनप्रवृत्त्यभावान्निश्चलशरीरमित्यर्थः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+६३
+लज्जेति। तत् तस्मात्। अत्राप्यतिशयोक्तिभेदः प्रागुक्तोऽलङ्कारो व्यतिरेकश्च गम्यते । वाक्यार्थयोश्चात्र लोकसिद्धः
+लोकसिद्धः कार्यकारणभावःयोऽधिकगुणदर्शनाल्लज्जितः, स स्वगुणेषु नादरं कुर्वीतेति ॥ ४७ ॥
+केशपाशं वर्णयति-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वोपमा-द्रव्य-समुच्चयेन  
-यथाप्रदेशं विनिवेशितेन ।  
+यथा-प्रदेशं विनिवेशितेन ।  
 सा निर्मिता विश्व-सृजा प्रयत्नाद्  
-एकस्थ-सौन्दर्य-दिदृक्षयेव ॥ 1. 49 ॥ +++(5)+++   
+एकस्थ-सौन्दर्य-दिदृक्षयेव ॥ 1. 49 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2461,15 +3439,20 @@ As if the world's Creator would behold
 All beauty centred in a single mould.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(49.) In short she was created by the Creator of the universe with great effort, as if with a desire to see all beauty combined in one form, by gathering together all the standards of comparison and placing them, each in its place.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वोपमाद्रव्यसमुच्चयेन यथाप्रदेशं विनिवेशितेन ।  
-सा निर्मिता विश्वसृजा प्रयत्नादेकस्थसौन्दर्यदिदृक्षयेव ॥ 1. 49 ॥   
+सा निर्मिता विश्वसृजा प्रयत्नादेकस्थसौन्दर्यदिदृक्षयेव ॥ 1. 49 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सा विश्वसृजा एकस्थसौन्दर्यदिदृक्षया इव प्रयत्नात् यथा प्रदेशं विनिवेशितेन सर्वोपमाद्रव्यसमुच्चयेन निर्मिता ।  
+सा विश्वसृजा एकस्थसौन्दर्यदिदृक्षया इव प्रयत्नात् यथा प्रदेशं विनिवेशितेन सर्वोपमाद्रव्यसमुच्चयेन निर्मिता ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2488,15 +3471,21 @@ All beauty centred in a single mould.
 इत्थं प्रतिपादितस्वालम्बनायादिरूपस्य योगस्य सिद्धिं दर्शयति—
 कपालेति । शिरस्त उदितैः ज्योतिष्प्ररोहैः वालस्य इन्दोः रश्मीन्
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+एवं दिङ्मात्रदर्शनाय कांश्चित् प्रधानावयवानुपवयक्तानुक्तावयवसाधारण्या वर्णनया प्रकरणमुपसंहरति—
+सर्वोपमेति । उपमाद्रव्यं प्रागुक्तं चन्द्रकमलादि, अनुक्तं च नासादिप्रतिवस्तुतिलकुसुमादि, तस्य समुच्चयः समाहारः समूह इत्येकोऽर्थः । तेनयथाप्रदेशं यथाशब्दः पदार्थानतिक्रमे । प्रदेशो विषयः । स्वस्वोचितप्रपदादिविषयानतिक्रमेणेत्यर्थः । विनिवेशितेन तिर्यगूर्ध्वादिविशेषतो निवेशितेन । अन्यथा परस्परसाङ्कर्यानौचित्याभ्यां सौन्दर्यव्यतिरेकाभावः स्यात् । अनेन निर्मातुरवधानातिशयो ध्वन्यते । विश्वसृजेति, तस्य किमशक्यमिति भावः । प्रयत्नात् प्रकृष्टं यत्नमवलम्ब्य । एवं निर्माणे हि तस्यापि महता यत्नेनावश्यं भाव्यमिति भावः । एकस्थस्य एकावयविस्थितस्य सौन्दर्यस्य, अर्थात् सर्वोपमाद्रव्यगतस्य सर्वस्यैव । अन्यथा त्वसमुच्चयेऽप्येकैकस्थस्य सौन्दर्यस्य खण्डशो द्रष्टुमशक्यत्वात् । अत्राखण्डसौन्दर्यदिदृक्षामूलैवंविधिनिर्माणोत्प्रेक्षयां देव्यामखण्डसौन्दर्याध्यासः प्रतीयते ॥४८ ॥
+</details>
 </details>
 
 ## परिणय-चिन्ता
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां **नारदः** कामचरः कदाचित्  
+तां **नारदः** काम-चरः कदाचित्  
 कन्यां किल **प्रेक्ष्य** पितुः समीपे ।  
-**समादिदेशैकवधूं** भवित्रीं  
-प्रेम्णा शरीरार्ध-हरां **हरस्य** ॥ 1. 50 ॥+++(5)+++   
+**समादि-देशैक-वधूं** भवित्रीं  
+प्रेम्णा शरीरार्ध-हरां **हरस्य** ॥ 1. 50 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2522,15 +3511,20 @@ But as a good man fears his earnest prayer
 Should rise unheeded, and with thoughtful care
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(50.) Once, it is said, Nàrada, who roams at will, on seeing that girl near her father, declared that she would be Hara's one bride who would share half of his body through love.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां नारदः कामचरः कदाचित्कन्यां किल प्रेक्ष्य पितुः समीपे ।  
-समादिदेशैकवधूं भवित्रीं प्रेम्णा शरीरार्धहरां हरस्य ॥ 1. 50 ॥   
+समादिदेशैकवधूं भवित्रीं प्रेम्णा शरीरार्धहरां हरस्य ॥ 1. 50 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-कामचरो नारदः कदाचित् पितुः समीपे कन्यां तां प्रेक्ष्य किल प्रेम्णा हरस्य शरीराऽर्द्धहराम् एकवधूं भवित्रीं समादिदेश ।  
+कामचरो नारदः कदाचित् पितुः समीपे कन्यां तां प्रेक्ष्य किल प्रेम्णा हरस्य शरीराऽर्द्धहराम् एकवधूं भवित्रीं समादिदेश ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2550,27 +3544,40 @@ Should rise unheeded, and with thoughtful care
 "यतो निर्याति विषयाद् यस्मिंश्चैव प्रलीयते । हृदयं तद् विजानीयान्मनसः स्थितिरोचरम् ॥"
 इति । व्यवस्थाप्य स्थिरतया स्थापयित्वा । तम् आत्मानं परमात्मानमित्यर्थः । आत्मनि स्वस्मिन्, जीवात्मनीत्यर्थः । अवलोकयन्तं पश्यन्तम् । विषयेभ्यो मनो निवार्य जीवपरयोरैक्यमेवावगच्छन्तमिति भावः । तत्तदिन्द्रियानुसारेण विषयानुधावतो मनसो निरोधप्रकारमाह - नवद्वारनिषिद्धवृत्तीति । शरीरस्य हि नवद्वाराणि सन्ति । यथाहूः -
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+अथैतत्प्रकरणमुपयोजयन् प्रकरणान्तरमारभते-
+तामिति । तामेवंविधगुणविशिष्टाम् । कामचर इति दर्शनस्य यादृच्छिकत्वे हेतुः । कदाचिदिति यादृच्छिकत्वम् । कन्यामिति कन्यानां दर्शने हि तत्पित्रादिप्रीतये तत्प्रवृत्तये वा भाविनमर्थमादिशन्ति सन्तः, लोकदृष्ट्यनुसारेणैव नारदस्य तद्दर्शनादिकमिति च ध्वन्यते । अन्यथा कथं शिवयोरासन्नसेवकः स तयोस्तत्त्वं न विजानीयात्। तौ हि तत्त्वतो नित्यव्यतिशक्तावेवेति सोऽन्य एव परमार्थः । किलशब्दो वार्तायाम् । पितुः समीप इति दर्शनोपपत्त्यर्थम् । आदेशो भाव्यर्थशंसनम्। एकामद्वितीयां वधूं भार्याम् । भवित्रीं भाविनीम् । अयमादेशप्रकारः । इदमेव तावन्मनोरथस्याप्यविषयः । इतोऽप्यपरमस्तीत्याह – प्रेम्णेति । प्रेम्णा, न तु दाक्षिण्यादिना । शरीरस्यार्धहरामिति विग्रहः । अन्यथा अर्धशब्दस्य समप्रविभागवाचित्वे सति 'अर्धं नपुंसकम् (२.२.२) इति समासकरणादर्धशरीरहरामिति स्यात् । हरस्येत्यत्र तु यथाबुद्धि व्यङ्गयोऽर्थोऽनुसर्तव्यः, न तु संज्ञिमात्रम् ॥४९ ॥
+६६
+कुमारसम्भवे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-**गुरुः** प्रगल्भेऽपि वयस्य् अतो ऽस्यास्  
+**गुरुः** प्रगल्भे ऽपि वयस्य् अतो ऽस्यास्  
 **तस्थौ** निवृत्तान्य-वराभिलाषः ।  
-ऋते कृशानोर् न हि मन्त्रपूतम्  
-अर्हन्ति तेजांस्य् अपराणि हव्यम् ॥ 1. 51 ॥+++(5)+++   
+ऋते कृशानोर् न हि मन्त्र-पूतम्  
+अर्हन्ति तेजांस्य् अपराणि हव्यम् ॥ 1. 51 ॥ +++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(51.) For this reason her father remained (indifferent), setting aside all thought of another bridegroom for her, although she had reached the age of adolescence: (for) an oblation, sanctified by mantras, lustrous objects other than fire do not deserve.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गुरुः प्रगल्भेऽपि वयस्यतोऽस्यास्तस्थौ निवृत्तान्यवराभिलाषः ।  
-ऋते कृशानोर्न हि मन्त्रपूतमर्हन्ति तेजांस्यपराणि हव्यम् ॥ 1. 51 ॥   
+ऋते कृशानोर्न हि मन्त्रपूतमर्हन्ति तेजांस्यपराणि हव्यम् ॥ 1. 51 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अतः गुरुः अस्याः प्रगल्भे वयसि अपि निवृत्ताऽन्यवराऽभिलाषः तस्थौ । हि मन्त्रपूतं हविः कृशानोः ऋते अपराणि तेजांसि न अर्हन्ति ।  
+अतः गुरुः अस्याः प्रगल्भे वयसि अपि निवृत्ताऽन्यवराऽभिलाषः तस्थौ । हि मन्त्रपूतं हविः कृशानोः ऋते अपराणि तेजांसि न अर्हन्ति ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2590,6 +3597,15 @@ Should rise unheeded, and with thoughtful care
 (विवरणम्) एवं परमेश्वरस्य दुरभिभवत्वं प्रतिपाद्य तमेवमालोकयतो मदनस्य तदनुगुणामवस्थामह-
 स्मर इति । अयुग्मनेत्रम् अदूरात् तथाभूतं पश्यन् स्मरः स्वहस्तात् स्रस्तं शरं चापमपि न अलक्षयत् । अयुग्मनेत्रं त्र्यम्बकम् अदूरात् समीपे इत्यर्थः । ऽदूरान्तिकार्थेभ्यो द्वितीया चऽ (२. ३. ३५) इति पञ्चमी । अनेन सम्यगवलोकनोरपत्तिर्दर्शिता । तथाभूतं पश्यन् अत्यन्तदुर्निरीक्षतया साक्षात्कुर्वन् । पूर्वं दाक्षायणीसाहचर्ये समग्रशृङ्गारास्पदत्वात् तथाभूतत्वेनानुभूतस्य भगवतस्तथाभावो मनसापि न स्मरेण सम्भावित इति भावः । स्मरः मदनः स्वहस्ताद् आत्मनः करात् । स्रस्तं गलितं शरं चापमपि । अपिशब्दः समुच्चये । नालक्षयत् न ज्ञातवान् । अत्र स्वहस्तस्रस्तस्याप्यज्ञातत्ववचनेन साध्वसस्योत्कर्ष उक्तः । तथाभूतत्वमेवोपपादयति - मनसाप्यधृष्यमिति । सङ्कल्पेनाप्यनभिभवनीयम् । अहमेन मभिभविष्यामीति सङ्कल्पयितुमप्यशक्यमित्यर्थः । स्वहस्ताच्छरचापस्रंसे हेतुमाह - साध्वससन्नहस्त इति । साध्वसेन भयेन। ऽभीतिर्भीः साध्वसं भयमिऽत्यमरः । सन्नौ क्षीणौ हस्तौ यस्य स तथा । अत्र साध्वसस्यालम्बनं तथाभूतत्वम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+ततः किमित्याह-
+गुरुरिति । प्रगल्भे प्रौढे वयसि प्रकृते यौवने । अतो नारदवचनात्। तस्थौ व्याकुलतामत्यजत् । निवृत्तोऽन्यस्मिन् देवव्यतिरिक्ते वरे वोढर्यभिलाषो यस्य । अयमर्थः प्रथमं प्रौढयौवनां तां दृष्ट्वानुरूपस्य कस्यचिद्वरस्याभिलषितत्वान्निरूप्य-
+प्रथमः सर्गः
+६७
+माणस्यापि तस्यान्यस्य लोकेऽनुपलम्भादनुरूपस्य च देवस्य मनोरथानामप्यविषयत्वादसौ व्याकुलोऽभूत् । पश्चान्नारदवचनाद् देवे भाविनि वर उपलब्धे निवृत्तान्यवराभिलाष एव भूत्वा निर्व्याकुलोऽभूदिति । युक्तञ्चैतदित्याह — ऋत इति । हविषि मन्त्रपूतत्वमपरानर्हत्वे हेतुः । प्रकृते तु प्रकरणप्रतिपादितो विश्वातिशायी गुणग्रामः ॥ ५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2597,7 +3613,7 @@ Should rise unheeded, and with thoughtful care
 अयाचितारं **न** हि देव-देवम्  
 अद्रिः सुतां **ग्राहयितुं शशाक** ।  
 अभ्यर्थना-भङ्ग-भयेन साधुर्  
-**माध्यस्थ्यम्** इष्टे ऽप्य् **अवलम्बते** ऽर्थे ॥ 1. 52 ॥   
+**माध्यस्थ्यम्** इष्टे ऽप्य् **अवलम्बते** ऽर्थे ॥ 1. 52 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2614,15 +3630,21 @@ The mournful Siva in the holy grove
 Had dwelt in solitude, and known not love:
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(52.) 
+The Mountain could not offer his child to the God of gods unsolicited: a wise man resorts to neutrality even in the matter of his desired object through fear of his request being refused.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयाचितारं न हि देवदेवमद्रिः सुतां ग्राहयितुं शशाक ।  
-अभ्यर्थनाभङ्गभयेन साधुर्माध्यस्थ्यमिष्टेऽप्यवलम्बतेऽर्थे ॥ 1. 52 ॥   
+अभ्यर्थनाभङ्गभयेन साधुर्माध्यस्थ्यमिष्टेऽप्यवलम्बतेऽर्थे ॥ 1. 52 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अद्रिः अयाचितारं देवदेवं सुतां ग्रहयितुं न शशाक । हि साधुः अभ्यर्थनाभङ्गभयेन इष्टे अर्थे अपि माध्यस्थ्यम् अवलम्बते ।  
+अद्रिः अयाचितारं देवदेवं सुतां ग्रहयितुं न शशाक । हि साधुः अभ्यर्थनाभङ्गभयेन इष्टे अर्थे अपि माध्यस्थ्यम् अवलम्बते ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2642,14 +3664,35 @@ Had dwelt in solitude, and known not love:
 (विवरणम्) अथ प्रथमसर्गे प्रतिपादितं शुश्रूषादिलक्षणं प्रयोज्योष्यावर्त्तनं स्वावसरेऽवतारयति —
 निर्वाणेति । अथ स्थावरराजकन्या अदृश्यत । अथ साध्वसप्राप्त्यनन्तरम् । स्थावरराजकन्या स्थावराणां राजा हिमवान्, तस्य कन्या पार्वती । अदृश्यत दृष्टाभूत् । तद्दर्शनस्य मन्मथोद्दीपकत्वप्रदर्शनार्थमदृश्यतेत्युक्तं, नत्वभ्याययाविति । दर्शनं हि मन्मथकर्तृकं, तेन च तस्य कृता(र्था? र्थता)भिमानः, तेन च तस्य वीर्यसन्धुक्षणमिति क्रमः । अत एवोत्प्रेक्षते — निर्वाणभूयिष्ठमस्य वीर्यं वपुर्गुणेन सन्धुक्षयन्तीवेति । निर्वाणभूयिष्ठं नष्टप्रायम् । आहिताग्न्यादिषु पाठात् पूर्वनिपातनियमाभावः । कर्तरि निष्ठान्तश्चायं निर्वाणशब्दो ऽनिर्वाणोऽवातेऽ (८. २. ५०) इति निपातितः । अस्य कामदेवस्य वीर्यं बलम् । ऽवीर्यं बले प्रभावे चऽ इत्यमरः । वपुषो गुणेन सौन्दर्यातिशयेन सन्धुक्षयन्तीव वर्धयन्तीव । अत्र निर्वाणसन्धुक्षणशब्दाभ्यां मन्मथवीर्यस्याग्निसाम्यं प्रतीयते । तेन चात्यन्तदुस्सहत्वम् । ऽसखीसमग्रां समादिदेशेऽति पूर्वोक्तमर्थमनुसन्दधान आह — वनदेवताभ्यामनुप्रयातेति । तत्रत्यानां योषितां वनदेवतात्वाद् वनदेवताभ्यामित्युक्तम् । वक्ष्यति च ऽयोषितो वनदेवताःऽ (स. ६. श्लो. ३९) इति । एते च विजया मालिनी चेति प्रसिद्धे देवीसख्यौ । अनुप्रयाता अनुगता ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तर्हि किमसौ स्वयं कन्यया देवं नोपस्थितवानित्याह-
+अयाचितारमिति । अभ्यर्थनाभङ्ग, प्रत्याख्यानम् । साधुर्मानी। माध्यस्थ्यम-
+६८
+कुमारसम्भवे
+प्रवृत्तिम्। अत्र देवगतस्यायाचनस्य अद्रिगतस्य कन्याग्राहणाशक्तत्वस्य च कार्यकारणभावः
+अयाचितानि देयानि सर्वद्रव्याणि भारत ! |
+अन्नं विद्या तथा कन्या अनर्थिभ्यो न दीयते ॥
+इत्यागमसिद्धः । अत्र प्रत्युपसृष्टस्य गृह्णातेः प्राप्त्यर्थत्वाद् 'गतिबुद्धि' (१.४.५२) इत्यादिसूत्रेण कर्मसंज्ञायां देवमिति द्वितीयेति दक्षिणावर्तः । वयं त्वनुपसृष्टस्यापि प्राप्त्यर्थत्वं मन्यामहे । तथा च 'देवदेवमद्रिः सुतां ग्राहयितुमिति महिमा पपाठ ।
+एवञ्च-
+तमादौ कुलविद्यानामर्थमर्थविदां वरः ।
+पश्चात् पार्थिवकन्यानां पाणिमग्राहयत् पिता ॥
+इत्यत्रोत्तरवाक्ये दक्षिणावर्तदर्शितो विभक्तिविपरिणामो न कार्यः ॥ ५१ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 52. देवदेव --Gives the reason why Himalaya could not offer, unasked, his daughter to S'iva, the most High, fearing a refusal, surfaart gat &c. The commentary Avachûri quotesअयाचितानि दीयन्ते सर्वदानानि भारत । भन्ने कन्या तथा विद्या अर्थिभ्यः सम्प्रदीयते ॥ सुतां ग्राहयितुं -Some grammarians take प्रह् Cau, as a fete root, on the authority of Patañjali's Kárikâ नोरतेश्वापि गत्यर्थानां तथैव च । द्विकर्मकेषु ग्रहणं कर्तव्यमिति निश्वयः ॥ By a in the कारिका, Sudhakara, Madhava and others include such roots as a Cau. ( Meg. II, 33 ̧ ), ¿q¤ Cau. ( Meg. II 36 ), ग्रह Can and some others. The grammarian हरदस is against the inclusion of ग्रह; of. Madhava जयतेः कर्षतेर्मन्येर्मुषेर्दण्डयतेः पचेः । तारग्री हस्तथा मोचेस्त्याजेदीपेश्व संग्रहः ॥ कारिकार्या च शब्देन सुधाकरमुखैः कृतः । ग्रहेरिह ग्रहो नैव हरदत्तस्य संमतः ॥ Malli commenting on Rag. XV. 88 says ग्रहित्यज्योर्ण्यन्तयोदिकर्मकत्वम् । Cf. अजिग्रहतं जनको धनुस्तत् । Bhatti II. 42. Those who do not accept this view explain away the difficulty either by saying स्वतन्त्राः कवयः, or by taking प्राहयितुं in the sense of बोधयितुम् साधु : - This word is emphatic; when & man is off the poet has a different defence to give ; ९. . याच्या मोघा वरमधिगुणे नाधमे लब्धकामा । Meg. I. 6. माध्यस्थ्यं - मध्यस्थस्य भावः । Cf एवं सर्वगुणापेतामुमामालोक्य भूधरः । क्रमेण योजयामासतां हराचनकर्मणि । हिमवानुवाच शृणु गौरि वचोस्माकं शङ्करो वर्तते मयि । इहामुत्र फलार्थं च तं पूजय समाहिता ॥ 8. P.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदैव पूर्वे जनने **शरीरं**  
-सा दक्ष-रोषात् सु-दती+++(=दन्ता)+++ +++(वि-)+++**ससर्ज** ।  
+सा दक्ष-रोषात् सु-दती +++(=दन्ता)+++ +++(वि-)+++ **ससर्ज** ।  
 तदा-प्रभृत्य् एव विमुक्त-सङ्गः  
-**पतिः** पशूनाम् **अपरिग्रहो ऽभूत्** ॥ 1. 53 ॥  
+**पतिः** पशूनाम् **अपरिग्रहो ऽभूत्** ॥ 1. 53 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2667,15 +3710,23 @@ High on that hill where musky breezes throw
 Their balmy odours o'er eternal snow,
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(53.) When that lady, of pearly teeth, abandoned her body through resentment against Daksha in her former birth,
+
+(7) 
+just from that time the Lord of beings (S'iva), giving up all attachment (to worldly pleasures) lived without a wife.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदैव पूर्वे जनने शरीरं सा दक्षरोषात् सुदती ससर्ज ।  
-तदाप्रभृत्येव विमुक्तसङ्गः पतिः पशूनामपरिग्रहोऽभूत् ॥ 1. 53 ॥  
+तदाप्रभृत्येव विमुक्तसङ्गः पतिः पशूनामपरिग्रहोऽभूत् ॥ 1. 53 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सुदती सा पूर्वे जनने यदा दक्षरोषात् शरीरं ससर्ज, तदा प्रभृति एव पशूनां पतिः विमुक्तसङ्गः सन् अपरिग्रहः अभूत् ।  
+सुदती सा पूर्वे जनने यदा दक्षरोषात् शरीरं ससर्ज, तदा प्रभृति एव पशूनां पतिः विमुक्तसङ्गः सन् अपरिग्रहः अभूत् ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2693,16 +3744,47 @@ Their balmy odours o'er eternal snow,
 (विवरणम्) अथ देवीदर्शनस्य मन्मथवीर्यसन्धुक्षणसामर्थ्यं प्रतिपादयितुं देवीविशेषणभूताश्चत्वारः श्लोकाः । तत्रादौ दूरतो दृश्यमानाया अपि देव्या वसन्तपुष्पाभरणानामुज्ज्वलतरत्वाद् दूरतोऽपि दर्शनोपपत्तेर्वसन्तपुष्पाभरणरमणीयत्वमाह — अशोकेति । वसन्तपुष्पाभरणं वहन्ती । वसन्तपुष्पाभरणमिति जातावेकवचनम् । वसन्तपुष्पमयान्यभरणानि दधानेत्यर्थः । वसन्तपुष्पाभरणानामितराभरणव्यतिरेकं प्रतिपादयितुं वसन्तपुष्पाभरणं विशिनष्टि—अशोकेत्यादिना । तत्रादावशोककुसुमानामौज्ज्वल्यातिरेकात् तद्दर्शनं जातमिति पूर्वंमशोकपुष्पाभरणं वर्णयति — अशोकनिर्भर्त्सितपद्मरागामति । अशोकैः अशोककुसुमैः निर्भर्त्सिता निन्दिताः पद्मरागाः पद्मरागमणयो येन तत् । अनेन देव्याः काञ्चीनूपुरादिप्रत्युप्तानामुत्तमतराणां पद्मरागाणामशोककुसुमेभ्यो न्यूनताप्रतीतिः प्रतिपादिता । काञ्चीनूपुरादीनामपि कर्णिकारकुसुमापेक्षया न्यूनतां प्रतिपादयति — आकृष्टहेमद्युतिकर्णिकारमिति । आकृष्टा निन्दिता हेम्नः सुवर्णस्य द्युतिः कान्तिर्यैस्तादृशाः कर्णिकाराः कर्णिकारपुष्पाणि यस्मिंस्तत् । अनेनाशोककुसुमापेक्षया कर्णिकारकुसुमानां न्यूनप्रभावत्त्वादशोकपुष्पदर्शनानन्तरमेव कर्णिकारपुष्पदर्शनमिति च प्रतिपादितम् । अत एवानन्तरमेव तदुपादानम् । अथ पुनरपि प्रत्यासत्तिबलात् सिन्दुवारकुसुमानामपि दर्शनं जातमिति
 त्याह - मुक्ताकलापीकृतसिन्दुवारमिति । मुक्ताकलापो हारः, मुक्ताकलापीकृतानि मुक्ताकलापतां प्रापितानि सिन्दुवारकुसुमानि यस्मिन् । अत्राभूततद्भावप्रयोगेण सिन्दुवारपुष्पाणां मुक्ताकलापापेक्षया बहुगुणत्वाद् मुक्ताकलापमपहाय तत्स्थानप्रापणमुक्तमिति व्यतिरेकोपपत्तिः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+F
+६९
+इत्थं सकलजगदेकनायिकायाः प्रबन्धनायिकायाश्चरितमुपवर्ण्य तत्प्रसङ्गेन नायकस्य वृत्तान्तमवतारयति। तत्र चायं प्रसङ्गः - एवंविधां पूर्वपत्नीं किमयं देवः स्वयं भूधरेन्द्र न याचितवानिति ।
+यदैवेति। दक्षिणावर्तेनोक्तं 'दक्षरोषात्तु सतीति पाठः । तुशब्दोऽवधारणे । सतीति तादात्विकं नामेति । तत्पाठे तुशब्दः प्रकरणान्तरोपक्रमद्योतको युक्तः । यथा महाभारते 'कृत्वा विवाहं तु कुरुप्रवीरा' इति, 'कृतशौचं तु राजानं धर्मात्मानमि' ति च। रामायणेऽपि ' प्रविश्य तु महारण्यं दण्डकारण्यमिति । सती सेत्यन्वयः । सुदतीति पाठे सुदतीशब्दस्य वयोवस्थाविशेषवाचित्वान्निरुपयोगता । देवतानां वयोवस्थाया अविशेषात् । यद्वा वयोवस्थया देवं प्रति देव्या अपर्याप्तभुक्तत्वं लक्ष्यते । तच्च निर्वेदकारणम् । अपर्याप्तभुक्तस्येष्टस्य वस्तुनो झटित्यत्यन्तनाशः सत्त्ववतां सर्वतो निर्वेदाय हि भवति । सङ्गत्यागश्च निर्वेदः । अपरिग्रहो ममत्वरहितः । ममत्वं हि सङ्गस्य कार्यम् । पशूनां पतिरित्यनेन सकलचेतनप्रवृत्तिनिवृत्तिकर्णधारस्यास्य कथमपरिग्रहत्वमिति कथं वास्य मायाकार्यं परिग्रह इति वा सोत्प्राशोक्तिर्व्यज्यते। अत्र देवीदेहत्यागो देवस्य सङ्गत्यागे कारणम् । तथा हिप्रकृष्टशोकाभिभूताः सन्तः सत्त्ववन्तः प्रत्यवमर्शिकया सत्त्वात्मिकया दृष्ट्या विपयेषु दोषान् पश्यन्तः सर्वतो निर्विद्यन्ते । किञ्च जनयिता च विप्रियाचरणेन देहत्यागहेतुर्जातः । तस्मात्—
+यावतः कुरुते जन्तुः सम्बन्धान् मनसः प्रियान् ।
+तावन्तोऽस्य निखन्यन्ते हृदये शोकशङ्कवः ।
+इति न्यायेन सम्बन्धः सर्वतो दुःखावह इति देहत्यागस्य सङ्गत्यागहेतुत्वं समर्थयितुं प्रकरणसिद्धोऽपि दक्षरोषो हेतुरुपात्तः । तर्हि तद्देहत्यागस्य हेतुत्वमात्रे वक्तव्ये तदैव प्रभृतीति कालनियमोपक्रमवाचीनि पदानि किमर्थमुपात्तानि । उच्यते। अत्र तदेति निर्दिष्टस्य कालविशेषस्यैव शाब्दं हेतुत्वम् । अव्ययत्वात्तु विभक्त्यश्रवणम् । कालो हि सकलभावानां प्रवृत्तिनिवृत्तिहेतुत्वेनेष्टः । अत एव तस्य नैमित्तिकाधिकरणत्वं 'मधौ माद्यन्ति कोकिला' इत्यादाविच्छन्ति शाब्दिकाः । देहत्यागस्य
+७०
+कुमारसम्भवे
+कालविशेषणत्वादार्थं हेतुत्वम् । विशेषणे हि तात्पर्यं भवति । एवशब्दस्तु तस्यैव कालस्य हेतुत्वमिति द्योतनाय । यद्यपि सर्ववाक्यानां सावधारणत्वं, तथापि व्यवच्छेद्यस्योत्कटत्वेन प्राप्ताववधारणस्य विवक्षितत्वद्योतनाय तद्वाचि पदं प्रयुज्यते। अत्र देहत्यागस्य परम्परया सङ्गत्यागं प्रति हेतुत्वे कालान्तरस्य हेतुत्वं, साक्षात्तु हेतुत्वे तद्विशिष्टस्यैव कालस्य हेतुत्वमिति विकल्पेन कालद्वयप्राप्ताववधारणस्य विवक्षितत्वम् । नन्वेवमेक एव तच्छब्दनिकटस्थ एवशब्द उपादेयः, न त्वाद्यः। अर्थाविशेषाभावात् । नैवम्। अनुवाददशायामपि कालविशेषधर्मस्यावधारणस्य वक्तृबुद्धावुद्रेकेणावभासमानत्वात्। तथा च शिष्टप्रयोगः - ‘यैव त्वं हि पुरा जाता सैव त्वं हि शिखण्डिनी 'ति । प्रभृतिशब्दस्याभावे तु सङ्गत्यागस्याऽनुवृत्तिर्न प्रतीयेत । तस्मात् त्रितयमप्युपादेयम् । इतः प्रभृति स्वेच्छापरिगृहीतधीरोदात्तावस्थस्य देवस्य लोकानुग्रहहेतावितिवृत्त आधिकारिकतया वर्ण्यमाने दयावीरो रसोऽङ्गी । तदन्येषामङ्गत्वम्। अत्र पूर्वप्रवृत्तत्वेन सूचितस्य शृङ्गारस्य विरोधी तपश्चर्यानुभावकः शान्तो रसस्तृतीयसर्गान्तं यावदनुवर्तते । तयोश्च विरोधस्तदुभयाविरुद्धेन देवीदेहत्यागसूचितेन मध्ये पतता करुणेन प्रशमितः । तदुक्तं ध्वनिकृता-
+रसान्तरान्तरितयोरेकवाक्यस्थयोरपि ।
+निवर्तते हि रसयोः समावेशे विरोधिता ॥
+[ध्वन्यालोके ३.२७] इति ॥ ५२ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+S1. 53. यदेव पूर्वे -Cf. Supra s1. 21. सुदती - To get this form there must be indication of age; otherwise we shall have सुदन्ती or सुदन्ता. This form is, therefore, justified by supposing that the poet here adds an epithet which, expressing her beauty, also indicates that stage of her age when the teeth are fully grown. Cf. कथं तर्हि सा दक्षरोषात्सुदती ससर्ज इति । न ह्यत्र वयो गम्यते । अतः सुदन्तीति भाव्यम् । अत आहुः-शोभना दन्ता अस्याः समस्ता जाता न तु न्यूना इति कथंचिदिहापि वयो गम्यते एव । Praudhamanoramß. परिग्रहःपरिगृह्यते what is entirely taken possession of a wife. सङ्ग-attachment to worldly objects. Cf. यदा देहं सती देवी दक्षरोषात्ससर्ज ह। ततो विमुक्तसङ्गोऽभूच्छङ्करस्वपरिग्रह: S' P. 
+• 
+1 
+81 54 कृत्तिवासम् —कत्तिः चर्म वासो यस्य When Siva killed the elephant-demon ( Gajásura ) the son of Mahishasura, the 
+K. N. 3 
+। 
+( 26 ) 
+... 
+latter begged of him as a boon that he should wear on his person his (the demon's) hide and should thenceforward be known by the name of Krittivasas. महिषासुरपुत्रोसो समायाति गजासुरः । प्रमथ्नन् प्रमथान्सर्वान् निजवीर्यमदोद्धतः ॥ गजासुर उवाचत्रिशूलपाणे देवेश जाने स्वां स्मरहारिणम् । तब हस्ते मम वधः श्रेयानेव पुरांतक ॥। यदि प्रसन्नो दिग्वासस्तदा नित्यं वसान मे । इमां कृतिं विरूपाक्ष त्वत्रिशूलानियाविताम् । नामास्तु कृत्रिवासास्ते प्रारभ्याद्यतन दिनम् || Kasikhanda. तपसे - The Dat may be तादर्थ्ये as Malli has it, or it may mean तपश्वरितुं by क्रियार्थोपपदस्य च कर्मणि स्थानिनः । गङ्गाप्रवro implies its purity of गङ्गाम्बुसंपर्क विशुद्धिभाजः | Bhatti III. 39. मृगनाभिगन्धि -मृगनाभेर्गन्धः मृगनाभिगन्धः स विद्यते अस्य; not & Bah. Comp., as the smell is not inseparably connected with the peak. See Gr. $ 256. (c). Cf. स कृत्तिवासास्तपसे यतात्मा वर्तते मम । पस्थं चालकनन्दायां सदाशीकरशीतलम् ॥ S . P . 
+1
+</details>
 </details>
 
 <div class="audioEmbed" caption="वेदभूमिपाठः" src="https://archive.org/download/kuMArasambhava-mUlam-vedabhoomi.org/KumaraSambhava-Sarga01-54-60.mp3"></div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स कृत्तिवासास् **तपसे** यतात्मा  
+स कृत्ति-वासास् **तपसे** यतात्मा  
 गङ्गा-प्रवाहोक्षित-देवदारु ।  
 **प्रस्थं** हिमाद्रेर् मृगनाभि-गन्धि  
-किंचित् क्वणत्-किन्नरम् **अध्युवास** ॥ 1. 54 ॥  
+किंचित् क्वणत्-किन्नरम् **अध्युवास** ॥ 1. 54 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2713,15 +3795,20 @@ Where Heavenly Minstrels pour their notes divine
 And rippling Ganga laves the mountain pine.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(54.) He, with a skin for his garment, and with his mind controlled, dwelt, for the purpose of practising austerities, on some peak of the Snow-mansion, where the sacred fir trees were laved by the current of the Ganges, which was odoriferous with the fragrance of musk, and where there was the music of heavenly minstrels (Kinnaras).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स कृत्तिवासास्तपसे यतात्मा गङ्गाप्रवाहोक्षितदेवदारु ।  
-प्रस्थं हिमाद्रेर्मृगनाभिगन्धि किंचित् क्वणत्किन्नरमध्युवास ॥ 1. 54 ॥  
+प्रस्थं हिमाद्रेर्मृगनाभिगन्धि किंचित् क्वणत्किन्नरमध्युवास ॥ 1. 54 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-कृत्तिवासाः यतात्मा स तपसे गङ्गाप्रवाहोक्षितदेवदारु मृगानाभिगन्धि क्वणत्किन्नरं किञ्चित् हिमाद्रेः प्रस्थम् अध्युवास ।  
+कृत्तिवासाः यतात्मा स तपसे गङ्गाप्रवाहोक्षितदेवदारु मृगानाभिगन्धि क्वणत्किन्नरं किञ्चित् हिमाद्रेः प्रस्थम् अध्युवास ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2739,27 +3826,43 @@ And rippling Ganga laves the mountain pine.
 (विवरणम्) अथ क्रमेण किञ्चिदासन्नत्वाद् विभाव्यमानस्तनजघनावयवविभागां देवीं विशिनष्टि - आवर्जितेति । स्तनाभ्यां किञ्चिदिव आवर्जिता इति । स्तनाभ्यामावर्जनकर्तृभूताभ्यां स्तनभाराभ्यां किञ्चिद् ईषदिव । इवशब्दो वाक्यालङ्कारे । आवर्जिता आनमिता । स्तनभारगौरवादवनमितशरीरेत्यर्थः । पुनश्च क्रमेण वसनवर्णस्यापि विशेषावगमो जात इत्याह - तरुणार्करागं वासो वसाना इति । तरुणस्य अचिरोदितस्य अर्कस्य सूर्यस्य राग इव रागो यस्य तादृशं वासो वसाना परिदधाना । अत्रारुणाम्बरधारणं वसन्तोचितम् । यथोक्तं रघुवंशे - ऽअरुणरागनिषेधिभिरंशुकैःऽ (स. ९. श्लो. ४३) इति । अत्रोत्प्रेक्षते - सुजात पुष्पस्तवकावनम्रा पल्लविता लता सञ्चारिणीवेति । सुजातेन मनोहरेण पुष्पस्तवकेन मञ्जर्या । अत्र स्तवकशब्देनैव विवक्षितार्थसिद्धावपि मनोहरित्वातिशयप्रदर्शनार्थं पुष्पशब्दप्रयोगः । यदुक्तं काव्यप्रकाशकृता - ऽकर्णावतंसा-
 दिपदे कर्णादिध्वनिनिर्मितिः । सन्निधानादिबोधार्थमिऽति । अवनम्रा अवनमिता । पल्लविता सञ्जातपल्लवा । तारकादित्वादितच् । सञ्चारिणी सञ्चरणशीला लतेव । अत्र गौरीलतयोः स्तनस्तबकयो रक्तवासःपल्लवयोश्च परस्परसाम्यमुत्प्रेक्षाबीजम् ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+स इति । यतात्मा हिंसादिभ्यो निवृत्तचित्तः । प्रपतत्यस्मिन्निति प्रपातः । मृगनाभि कस्तूरी। क्वणत्किन्नरं किञ्चित् प्रस्थमिति विशेषानादरं द्योतयति । परमेश्वरपरिगृहीतस्यैव क्षेत्रत्वात् । अत्राद्येन विशेषणत्रयेण तपसः परिकर उक्तः । अन्त्येन विशेषणद्वयेन रमणीयत्वप्रतिपादकेन विरोधिसन्निधावप्यतिधीरत्वाद् देवस्य धैर्यलोपशङ्का नास्तीति द्योत्यते । यथा शाकुन्तले -
+७२
+कुमारसम्भवे
+प्राणानामनिलेन वृत्तिरुचिता सत्कल्पवृक्षे वने
+तोये काञ्चनपद्मरेणुकपिशे धर्माभिषेकक्रिया । ध्यानं रत्नशिलातलेषु विबुधस्त्रीसन्निधौ संयमो
+यत् काङ्क्षन्ति तपोभिरन्यमुनयस्तस्मिस्तपस्यन्त्यमी ॥
+[ ७.१२] इति ॥ ५३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-**गणा** नमेरु+++(=रुद्राक्ष)+++-प्रसवावतंसा  
+**गणा** नमेरु +++(=रुद्राक्ष)+++ -प्रसवावतंसा  
 भूर्ज-त्वचः स्पर्शवतीर् दधानाः ।  
-मनः-शिला-विच्छुरिता+++(=अनुलिप्ता)+++ **निषेदुः**  
-शैलेय+++(औषध्यादि)+++-नद्धेषु+++(=व्याप्तेषु)+++ शिलातलेषु ॥ 1. 55 ॥  
+मनः-शिला-विच्छुरिता +++(=अनुलिप्ता)+++ **निषेदुः**  
+शैलेय +++(औषध्यादि)+++ -नद्धेषु +++(=व्याप्तेषु)+++ शिलातलेषु ॥ 1. 55 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(55.) And his attendant troops, with the flowers of the Nameru trees for their ear-ornaments, clad in the barks of the birch trees soft to touch and annointed with mineral (red arsenic) dyes, sat on the rocks coated with fragrant resin.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गणा नमेरुप्रसवावतंसा भूर्जत्वचः स्पर्शवतीर्दधानाः ।  
-मनःशिलाविच्छुरिता निषेदुः शैलेयनद्धेषु शिलातलेषु ॥ 1. 55 ॥  
+मनःशिलाविच्छुरिता निषेदुः शैलेयनद्धेषु शिलातलेषु ॥ 1. 55 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-गणा नमेरुप्रसवाऽवतंसाः स्पर्शवतीः भीर्जत्वचो दधानाः मनःशिलाविच्छुरिताः (सन्तः) शैलेयनद्धेषु शिलातलेषु निषेदुः ।  
+गणा नमेरुप्रसवाऽवतंसाः स्पर्शवतीः भीर्जत्वचो दधानाः मनःशिलाविच्छुरिताः (सन्तः) शैलेयनद्धेषु शिलातलेषु निषेदुः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2778,14 +3881,28 @@ And rippling Ganga laves the mountain pine.
 स्रस्तामिति । नितम्बात् स्रस्तां केसरदामकाञ्चीं पुनः पुनः अवलम्बमाना । नितम्बाद् जघनप्रदेशात् स्रस्तां गमनवशाद् गलिताम् । केसरदामकाञ्चीं केसरमालामयीं काञ्चीं रशनाकलापम् । केसरो वकुलः । पुनश्शब्द उभयशेषः । गमनवशात् पुनः पुनर्गालितां केसरदामकाञ्चीं पुनः पुनरवलम्बमानेत्यर्थः । गमनप्रतिबन्धनिरासाय स्वयमेव स्वस्थानं नीत्वा करेण गृह्णातीति भावः । काञ्चीमुत्प्रेक्षते-स्थानविदा स्मरेण न्यासीकृतां कार्मुकस्य द्वितीयमौर्वीमिवेति । स्थानविदा स्थानं वेत्तीति स्थानवित् तेन । अत्र निक्षिप्तमापदि मया सुलभं भवेदिति निक्षेपस्थानज्ञेनेत्यर्थः । स्मरेण मन्दनेन न्यासीकृतां निक्षेपतां प्रापितां कार्मुकस्य चापस्य द्वितीयां
 मौर्वी शिञ्जिनीमिव । चापभृतो हि युद्धमध्ये मौर्वीभङ्गमाशङ्क्य द्वितीयां कामपि मौर्वीमासजने निक्षिपन्ति । अत्र द्वितीयमौर्वीमित्यत्रोत्प्रेक्षाविषयभूतस्य द्वितीयात्वस्य समासान्तर्गतत्वमयुक्तम् । तस्मान्‘मौर्वी द्वितीयामि’त्येव युक्तः पाठ इति कैश्चिदुक्तम् । तदयुक्तम् । समासान्तर्गतत्वेऽपि कविशक्त्या द्वितीयात्वप्रतिपत्तेः सुलभत्वात् । न चात्र द्वितीयात्वमात्रमुत्प्रेक्ष्यम्, अपि तु स्मरेण न्यासीकृतत्वं द्वितीयात्वं मौर्वीत्वं च । तत्र मौर्वीत्वोत्प्रेक्ष्यैव तदितरोत्प्रेक्षासिद्धिरिति मौर्वीत्वमेवात्र विधेयांश इति नाविमृष्टविधेयांशत्वदोषः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+गणा इति । नमेरुः सुरपुन्नागः । मनःशिलया विच्छुरितास्तदङ्गरागाः । शैलेयं गन्धौषधिविशेषः शिलाजतु वा । अत्र परमेश्वरोपासकानां मायागर्भनिष्क्रान्तानां सर्वज्ञत्वादिगुणयुक्तानामपि गणेश्वराणां लीलावलम्बितलोकवृत्तत्वात् तद्देशोचितोपभोगवर्णनमुपपद्यत एव। एवमुत्तरश्लोकेऽप्यवसेयम् ॥ ५४ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 55. गणाः -Inferior deities or & troop of demi-gods called Pramathas, who attend on S'iva and are under the superintendence of Ganesha, one of the demi-gods. विचित्ररूपाभरणा जटाचन्द्रार्धमण्डिताः । आकाशमार्गे गच्छन्तमनुगच्छन्ति नित्यशः ॥ ध्यानस्थं परिचर्यन्ति सलिलादिभिरीश्वरम् । नानाशस्त्रधराः शंभोगणास्तु प्रमथाः स्मृताः ॥ अपरे गायनास्तालमृदङ्गपणवादिभिः । नृत्यन्ति वाद्यं कुर्वन्तो गायन्ति मधुरस्वरम् | षटूत्रिंशत्कोटयश्चैते हरस्य सकला गणाः || Kalika P. शैलेय-& kind of fragrant resin. -over-grown. With the description hero of विशश्रमुर्नमेरूणां छायास्वध्यास्य सैनिकाः । हृषदो वासितोत्सङ्गा निषण्णमृगनाभिभिः ॥ Rag. IV. 74. शैलेयगन्धीनि शिलातलानि Ibid. VI. 51; आसीनानां सुरभिततलं नाभिगन्धैर्मृगाणां तस्या एव प्रभवमचलं प्राप्य गौरं तुषारैः || Meg. I. 54. 
+(56.) 
+(Sl.) 
+of तुषारसङ्घात---masses 
+snow closely adhering together ( सङ्घात close union ). समुल्लिखन - दर्पकल -Some take कल to mean मनोज्ञ charming. This explains why he did not bear the roar of the lions Cf. प्रकृतिः खलु सा महीयसः सहते नान्यसमुन्नतिं यया । of कचित् त्र्यम्बकवृष भविषाणकोटि खण्डित तटशिलाखण्ड Kad.; शैलादाशु त्रिनयनवृषोत्खातकूटानिवृत्तः । Mog. II. 53. गवय - A species of the goyal, erroneously classed by Hindu writers as a species of deer. M.-W. (But the term чr is not restricted to the deer but means a beast in general).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुषार-संघात-शिलाः खुराग्रैः  
-समुल्लिखन् दर्प-कलः+++(=चारुः)+++ **ककुद्मान्** ।  
-दृष्टः कथंचिद् गवयैर् विविग्नैर्+++(=भीतैर्)+++  
-असोढ-सिंह-ध्वनिर् **उन्ननाद** ॥ 1. 56 ॥   
+समुल्लिखन् दर्प-कलः +++(=चारुः)+++ **ककुद्मान्** ।  
+दृष्टः कथंचिद् गवयैर् विविग्नैर् +++(=भीतैर्)+++  
+असोढ-सिंह-ध्वनिर् **उन्ननाद** ॥ 1. 56 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2805,15 +3922,20 @@ Their garb, rude mantles of the birch-tree's rind,
 With bright red garlands was their hair entwined;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(56.) His bull (having a prominent hump) uttering a pleasing bellow of pride, digging with his hoofs the rocks of collected snow, and looked at with great difficulty by the terrified gayals, bellowed aloud there, intolerant of the roar of the lions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुषारसंघातशिलाः खुराग्रैः समुल्लिखन्दर्पकलः ककुद्मान् ।  
-दृष्टः कथंचिद्गवयैर्विविग्नैरसोढसिंहध्वनिरुन्ननाद ॥ 1. 56 ॥   
+दृष्टः कथंचिद्गवयैर्विविग्नैरसोढसिंहध्वनिरुन्ननाद ॥ 1. 56 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-तुषारसङ्घातशिलाः खुराऽग्रैः समुल्लिखन् दर्पकलः विविग्नैः गवयैः कथंचित् दृष्टः ककुद्मान् असोढसिंहध्वनिः (सन्) उन्ननाद ।  
+तुषारसङ्घातशिलाः खुराऽग्रैः समुल्लिखन् दर्पकलः विविग्नैः गवयैः कथंचित् दृष्टः ककुद्मान् असोढसिंहध्वनिः (सन्) उन्ननाद ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2833,14 +3955,19 @@ With bright red garlands was their hair entwined;
 अथ देवीगतानां सूक्ष्मतराणां व्यापाराणामपि विभाव्यमानत्वात् तद्विशिष्टां देवीं विशिनष्टि--
 सुगन्धीति । बिम्बाधरासन्नचरं द्विरेफं प्रतिक्षणं लीलारविन्देन निवारयन्ती । बिम्बाधरासन्नचरम् । बिम्बाकारोऽधरो बिम्बाधरः। शाकपार्थिवादित्वात् समासः । तस्यासन्ने चरतीति तथा । द्विरेफं भ्रमरं प्रतिक्षणं क्षणे क्षणे । लीलारविन्देन लीलार्थमेव हस्ते गृहीतेन पद्मेन निवारयन्ती नितरां वारयन्ती । लीलारविन्दगन्धानुभवस्य प्रतिक्षणं विद्यमानत्वेऽपि भ्रमरस्य तत्परित्यागपूर्वकस्य बिम्बाधरसञ्चारस्य हेतुमाह — सुगन्धिनिःश्वासविवृद्धतृष्णमिति । शोभनो गन्धो यस्य सः सुगन्धिः । ‘गन्धस्येदुत्पूतिसुसुरभिभ्यः(५. ४. १३५)इतीत् । तादृशे निःश्वासे विवृद्धा तृष्णा यस्य तम् । भ्रमरबाधानुभावमाह — संभ्रमलोलदृष्टिरिति । संभ्रमेण लोला चञ्चला दृष्टिर्यस्याः सा तथा । अत्र किल कुलके महाकविः प्रतिभामय्या स्वदृष्ट्या लोकोत्तरसौन्दर्यसौकुमार्यादिभिः स्वत एव रमणीयं तत्कालोचितभूषांविलासादिभिश्च नितरां हृदयङ्गमं देवीशरीरं साक्षात्कृत्य स्वशक्त्या सहृदयानामपि साक्षात्कारपदवीं नीतवानिति भाविकमलङ्कारः । अत्रापि पूर्ववद्देवानुसन्धातॄणामखिलक्लेशनाश एव महाकारुणिकस्य कवेरभिप्रायः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तुषारेति। तुषारसङ्घातश्चासौ शिला चेति विग्रहः । दर्पकलः दर्पेण कलः सुन्दरः । विविग्नैर्भीतैः । गवयाः गोसदृशाकृतयो मृगाः । नित्यदृप्तत्वात् तद्देशसम्भविनं धीरधीरं सकलसत्त्वभीषणं सिंहध्वानमसहमानस्तत एव खुरविलिखिततुहिनशिलः कैलासकूटप्रख्यवपुष्मत्तया प्रलयमेघगर्जितप्रतिमध्वानतया च चकितैः सजातीयशङ्कया गवयैर्विलोक्यमानो देवस्योपवाह्यो वृषो जगर्जेत्यर्थः ॥ ५५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **तत्राग्निम् आधाय** समित्-समिद्धं  
-स्वम् एव मूर्त्यन्तरम् अष्टमूर्तिः ।  
+स्वम् एव मूर्त्य्-अन्तरम् अष्टमूर्तिः ।  
 स्वयं विधाता तपसः फलानां  
-केनापि कामेन तपश्चचार ॥ 1. 57 ॥+++(र5)+++   
+केनापि कामेन तपश्चचार ॥ 1. 57 ॥ +++(र5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2851,15 +3978,20 @@ The holy Bull before his master's feet
 Shook the hard-frozen earth with echoing feet.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(57.) He, of eight forms, himself the giver of the fruit of penance, having set up a fire there, kindled with sacrificial wood and another manifestation of himself, practised austerities with some unknown object.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्राग्निमाधाय समित्समिद्धं स्वमेव मूर्त्यन्तरमष्टमूर्तिः ।  
-स्वयं विधाता तपसः फलानां केनापि कामेन तपश्चचार ॥ 1. 57 ॥   
+स्वयं विधाता तपसः फलानां केनापि कामेन तपश्चचार ॥ 1. 57 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-तपसः फलानां स्वयं विधाताः अष्टमूर्तिः तत्र स्वम् एव मूर्त्यन्तरं समित्समिद्धम् अग्निम् आधाय केन अपि कामेन तपः चचार ।  
+तपसः फलानां स्वयं विधाताः अष्टमूर्तिः तत्र स्वम् एव मूर्त्यन्तरं समित्समिद्धम् अग्निम् आधाय केन अपि कामेन तपः चचार ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2876,6 +4008,18 @@ Shook the hard-frozen earth with echoing feet.
 
 (विवरणम्) अथ तादृशदेवीदर्शनलब्धबलस्य कामस्यावस्थामाह — तामिति । पुष्पकेतुः तां वीक्ष्य जितेन्द्रिये शूलिनि पुनः स्वकर्मसिद्धिम् आशशंस । पुष्पकेतुः पुष्पमेव केतुर्यस्य सः कामदेवः । अनेनात्मनः सुकुमारसाधनत्वमुक्तम् । तां पार्वतीं वीक्ष्य सम्यगवलोक्य । जितेन्द्रिये जितानीन्द्रियाणि येन तस्मिन् । उपरतेन्द्रियव्यापारेऽपीत्यर्थः । शूलिनीत्यनेन तीक्ष्णदण्डत्वादनभिभवनीयत्वं द्योत्यते । पुनश्शब्देनाशंसायाः पूर्व भग्नत्वमनुसंहितम् । स्वकर्मसिद्धिं स्वस्य कर्मणः हरचित्तवशीकरणव्यापारस्य सिद्धिं फलप्राप्तिम् आशशंस श्रद्दधे । अत्र परस्मैपदित्वं चिन्त्यम् । तद्दर्शनेन स्वकर्मलाभाशंसायां हेतुमाह — सर्वावयवानवद्यामिति । सर्वेष्ववयवेष्वनवद्यामवद्यरहिताम् । निर्दोषामिति यावत् । अत एवोत्प्रेक्षते — रतेरपि ह्रीतिमादधानाभिवेति । रतेः कामदेवेन सह तत्रागतायाः कामपत्न्याः । अपिशब्देनान्यासां का गति(रिति) द्योत्यते । ह्रीतिं लज्जाम् । ‘ह्री लज्जायामि’ति धातोः स्त्रियां क्तिन् । आदधानां विरचयन्तीमिव । रतिरपि तामवलोक्य किमपि व्रीलाकुला नूनं जातैवेत्यर्थः । तस्या रूपाभिमानदर्पं हरन्तीमिति भावः । शूलिनस्तीक्ष्णदण्डत्वेऽपि पुष्पकेतुः सुकुमारसाधनस्यात्मनस्तज्जयो नूनमनया भविष्यतीति कल्पितवानिति भावः ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+तत्रेति । अग्नेः सकलवैदिकानुष्ठाने प्राधान्येन तदाधानस्य पौर्वकाल्यम् । अग्निश्चायं तपोर्थः न गार्हपत्यादिः, अपत्नीकत्वात् । समित्समिद्धमिति तत्परिचर्यायामविकलत्वं द्योत्यते । स्वमेव मूर्त्यन्तरमिति तत्स्वरूपविशेषाभिज्ञत्वम्। तपसः फलानां स्वयं विधातेति परमपरिपूर्णत्वेन स्वतन्त्रत्वेन च स्वर्गादिप्रसिद्धफलापेक्षाविरहं द्योतयता विशेषणेन केनापीति निर्दिष्टं कामस्याचिन्तनीयत्वमुपपादितम्। तपसः कामनापूर्वकत्वाद् निष्कामानामपि वा तपस्यतामन्तःकरणशुद्धेः कर्मपरिक्षयस्य वा समभिहितत्वात् फलभावानुमितिः । फलस्य चोक्तप्रकारेणाचिन्तनीयत्वम् । अभिसन्धिविशेषश्च फलं कामः । तस्मात् केनापि कामेनेत्युक्तम्। अतिशयार्थं चाचिन्तनीयत्वं कामस्योक्तम् । वस्तुतस्तु लोकानुग्रहाय कारुणिकस्य तस्य तप इति पुराणादिप्रसिद्धम्॥ ५६ ॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 57. आधाय - Having duly consecrated (for continued worship); of Uttar. I. 8. समित्-अकंपलाशखदिरन्यग्रोधपिप्पलोदुम्बरशमीवकृशाः समिधः क्रमात् । Ava. स्वमेव मूर्त्यन्तरं - Fire is one of the forms of S'iva. See Malli. që i̟c., the five elements, which 
+(27) 
+include तेजम् or fire. अष्टमूर्ति - For the eight forms see Malli. Also, वसुधागन्धवाहश्व यजमानजलाग्नयः । सूर्यश्चन्द्रो नभश्चैता अष्टौ शङ्करमूर्तयः || See our notes on S' ák. I. 1. केनापि कामेन - with some object in view which none could divine; of हृदयस्थमनासन्नमकामं त्वां तपस्विनम् | Rag. X. 19. Mark the alliterations in this and the next two s’lokas,
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2883,7 +4027,7 @@ Shook the hard-frozen earth with echoing feet.
 अनर्घ्यम् अर्घ्येण तम् **अद्रिनाथः**  
 स्वर्गौकसाम् अर्चितम् **अर्चयित्वा** ।  
 आराधनायस्य सखी-समेतां  
-**समादिदेश** प्रयतां **तनूजाम्** ॥ 1. 58 ॥   
+**समादि-देश** प्रयतां **तनूजाम्** ॥ 1. 58 ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2924,15 +4068,20 @@ Calm and unmoved he dewed the wondrous maid,
 And bade her all his pious duties aid;
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(58.) The mountain-lord having worshipped him of inestimable worth and adored by the gods ( lit, the denizens of heaven), with the customary offerings, directed his daughter of restrained soul, together with her (two) female friends, to wait upon (or propitiate) him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनर्घ्यमर्घ्येण तमद्रिनाथः स्वर्गौकसामर्चितमर्चयित्वा ।  
-आराधनायस्य सखीसमेतां समादिदेश प्रयतां तनूजाम् ॥ 1. 58 ॥   
+आराधनायस्य सखीसमेतां समादिदेश प्रयतां तनूजाम् ॥ 1. 58 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-अद्रिनाथः अनर्ध्यं स्वर्गौकसाम् अर्चितं तम् अर्ध्येण अर्चयित्वा अस्य आराधनाय सखीसमेतां प्रयतां तनूजां समादिदेश ।  
+अद्रिनाथः अनर्ध्यं स्वर्गौकसाम् अर्चितं तम् अर्ध्येण अर्चयित्वा अस्य आराधनाय सखीसमेतां प्रयतां तनूजां समादिदेश ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2951,27 +4100,49 @@ And bade her all his pious duties aid;
 अथ कथामेवानुसन्दधान आह —
 भविष्यत इति । उमा शम्भोः प्रतिहारभूमिं समाससाद च । सः परमात्मसंज्ञं परं ज्योतिः अन्तर्दृष्ट्वा योगादुपरराम च । उमा पार्वती शम्भोः शिवस्य प्रतिहारभूमिं द्वारप्रदेशं समाससाद प्राप्तवती । सः शम्भुः । परमात्मसंज्ञं परमात्मेति संज्ञा यस्य तादृशम् । परं ज्योतिः दृश्यप्रपञ्चोत्तीर्णं स्वयम्प्रकाशस्वरूपम् अन्तः हृदयकुहरे दृष्ट्वा साक्षात्कृत्य योगात् समाधेः उपारराम उपरतोऽभूत् । ‘व्याङ्परिभ्यो रमः’ (१. ३. ८३) इति परस्मैपदम् । परमात्मसाक्षात्कारपर्यन्तो हि योगः । अत्र चशब्दद्वयेन दैवादागतं यौगपद्यं द्योत्यते, प्रयोज्यस्योपावर्तनमित्यत्रोक्तमवसरोपस्थानं च । ‘ननु ‘अव्याक्षेपो भविष्यन्त्याः कार्यसिद्धेर्हि लक्षणम्’ (स. १०. श्लो. ६.) इति रघुवंश उक्तम् । अत्र पुनः कामदहनाद्यनर्थप्राप्तिरेव भाविनी । अत आह — पत्युः भविष्यत इति । भर्तृत्वेन भविष्यत इत्यर्थः । अनेन देवीप्राप्तेर्लब्धावसरत्वं द्योत्यते । अपिच मुखदर्शनमात्रं तदानीमेव भविष्यति । ‘उमामुखे बिम्बफलाधरोष्ठे व्यापारयामास विलोचनानि’ (श्लो. ६७) इति वक्ष्यमाणत्वात् । समुच्चयोऽत्रालङ्कारः । गुणक्रियायौगपद्यं समुच्चय इति ।
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+अथ वक्ष्यमाणाधिकारिकवृत्तभागसङ्घटनाय स्वावसरे पताकादिवृत्तं किञ्चिदनुसन्धत्ते-
+प्रथमः सर्गः
+७७
+अनर्धमिति । अर्घः पूजा, तद्रहितोऽनर्घः । दवीयस्तया तदगोचरमित्यर्थः । स्वर्गीकसामर्चितं देवैरर्च्यमानम् । 'मतिबुद्धि – ' ( ३.२.१८८) इत्यादिना वर्तमाने क्तः । 'क्तस्य च वर्तमाने (२.३.६७ ) इति षष्ठी। प्रयतां शुद्धाम् । तनूजामिति गृहमेधिनो ह्यतिथीनां सत्काराय कन्यका नियुञ्जन्ति । यथा दुर्वाससः कुन्तीं कुन्तिभोजः । यथा वा बलभद्रः सुभद्रां यतिवेषस्य किरीटिनः । अयमर्थःयदनुग्रहविशेषलब्धतत्तदैश्वर्या ब्रह्मादयः पुनरनावृत्ति यत्पदमावाप्तुं यमेव करणग्रामागोचरं नानाद्रव्यमयेषु लिङ्गेष्वर्चयन्तीति श्रूयते तं देवं केनापि पुण्यपरिपाकेनोपस्थितमुपलभ्य भूधरेन्द्रोऽर्ध्यादिभिरभ्यर्च्य तदविच्छेदाय श्रद्धादिगुणसमन्वितां देवीमेव तत्र नियुक्तवानिति ॥५७॥
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 58. अर्घ्य - See Malli; similarly दण्डमर्हतीति दण्ड्यः, वध्यः, युग्यः &c. अर्येण - An arghya is a respectful offering offered to a deity or a distinguished guest and generally consists of sight ingredients: --आपः क्षीरं कुशाग्रं च दधि सर्पिः सप्तण्डुलम् | यवः सिद्धार्थकश्चैव अष्टाङ्गोर्घः प्रकीर्तितः ॥ See also our note on the word st Rag. V. 2. अद्रिनाथ :Here the न should be changed to r by the rule पूर्वपदात्संज्ञायामगः । Pán. VIII. 4. 3 (i 0 न् is changed to when the letter occasioning the change occurs in the first member and the whole is a name, except when a intervenes), but it is not changed to a here as the term 31 is not limited to one mountain and is not therefore a ; similar instances are रघुनाथ, रघुनन्दन, वृषवाहन &c. (एकाधिकवस्तुनिष्ठशकिमहत्वादत्र असंज्ञात्वम् ) प्रयतां - solf-restrained and therefore pure and capable of enduring trouble; this shows that she was the fit person to wait on S'iva, Mark the alliterations in the first two lines. Cf. ईश्वराणां सदा सेवा जायते सर्वमङ्गलम् । तस्मात्तदर्चनासक्ता भव त्वं भवभाविनि ॥ पितर्वाक्यमिदं श्रुत्वा जहास मनसा तदा । तथेत्युक्त्वा स्वपितरं परिचर्या पराभवत् ॥ जया च विजया तस्याः सख्यौ द्वे परिचारिके । ताम्यां साकं चन्द्रमुखी चन्द्रशेखरमार्चयत् ॥ 
+soo
+
+(Sl.) 50. प्रत्यर्थि - प्रतिकूलमर्थयते तच्छीला; प्रस्यर्थिनी भूता प्रत्य० : See Malli. The masculization ( पुंवद्भाव ) of प्रत्यर्थिनी is due to स्त्रियाः पुंवत् &c. Pán. VI. 3. 34. Some take it as & Tat., under श्रेण्यादयः कृतादिभिः । ( तत्र कृतादिषु भूतशब्दपठितः । श्रेण्यादिः आकृतिगणः इति च शाकटायनः । 800 Malli on एकधभूते Kir. III. 35 ). समाधे:--has not its technical meaning in the Yoga Philosophy here, but simply means contemplation, penance, ascetic practices. शुश्रूषमाणां - Because she desired to serve him. श्रु is Atm in the Desiderative. fatura-Malli. takes this as Pass. Pres., तेन हेतुना being understood. Cf. एवमुक्त्वा तु तां देवीं सेवाये जगृहे हरः । इदमेव महर्य यद्विघ्नो न हि विघ्नयेत् | Kalika P; समाधेरनुमेने तां गिरिशः परिपन्थिनीम् । प्राप्योहं तपसा सत्यमिति लोकांश्च दर्शयन् ॥ 8. P. 
+विक्रियन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यर्थि-भूताम्+++(→समाधेः)+++ अपि तां समाधेः   
+प्रत्यर्थि-भूताम् +++(→समाधेः)+++ अपि तां समाधेः  
 शुश्रूषमाणां **गिरिशो ऽनुमेने** ।  
 विकार-हेतौ सति विक्रियन्ते  
-येषां न चेतांसि त एव धीराः ॥ 1. 59 ॥+++(4)+++   
+येषां न चेतांसि त एव धीराः ॥ 1. 59 ॥ +++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(59.) S'iva (lit. the Mountain-dweller) allowed her to serve him according to her desire although an obstruction to contemplation; for they alone are steady whose minds are not affected in the presence of the cause of perturbation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यर्थिभूतामपि तां समाधेः शुश्रूषमाणां गिरिशोऽनुमेने ।  
-विकारहेतौ सति विक्रियन्ते येषां न चेतांसि त एव धीराः ॥ 1. 59 ॥   
+विकारहेतौ सति विक्रियन्ते येषां न चेतांसि त एव धीराः ॥ 1. 59 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-गिरिशः समाधेः प्रत्यर्थिभूताम् अपि शुश्रूषमाणां ताम् अनुमेने । विकारहेतो सति येषां चेतांसि न विक्रियन्ते, ते एव धीराः ।  
+गिरिशः समाधेः प्रत्यर्थिभूताम् अपि शुश्रूषमाणां ताम् अनुमेने । विकारहेतो सति येषां चेतांसि न विक्रियन्ते, ते एव धीराः ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -2990,6 +4161,12 @@ And bade her all his pious duties aid;
 
 (विवरणम्) अथ योगादुपरतस्य भगवतस्तदवसानकर्तव्यं विधिमाह — तत इति । तत ईशः पर्यङ्कबन्धं बिभेद । ततः योगविरामानन्तरम् ईशः परमेश्वरः पर्यङ्कबन्धं . वीरासनं बिभेद विसृष्टवान् । योगादुपरते त्रैलोक्यात्मके भगवति तच्छरीरगौरवमप्यनन्तेन कथमपि सोढमित्याह — भुजङ्गाधिपतेः फणाभिः अधः कथञ्चिद् धृतभूमिभाग इति । भुजङ्गानां नागानाम् अधिपतेः अनन्तस्य । फणाभिरिति बहुवचनेन सर्वासामपि स्वशक्तीनां तत्रैवोपयोगविधानमुक्तम् । अधः क्षितितलस्याधोभागे कथञ्चिद् यथाकथञ्चित् । धृतभूमिभागः, धृतः स्वावस्थानभूमिभागो यस्य स तथोक्तः । भगवति योगादुपरते तद्भारमसहमानेनानन्तेन सर्वा अपि फणास्तदधोभाग एवाधाय भूमिर्धृताभूदिति भावः । कुम्भेने क्रमेण पूरितानां प्राणवायूनां योगशास्त्रोक्तेरेचनक्रमेण विमुक्तिमाह —शनैः कृतप्राणविमुक्तिरिति । शनैः योगशास्त्रोक्त-
 </details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+प्रत्यर्थीति । प्रत्यर्थिभूतामिति वर्णितां रूपसंपदमनुस्मारयति । शुश्रूषमाणां परिचरन्तीम्। ‘ज्ञाश्रुस्मृदृशां सनः ' (१.३.५७) इत्यात्मनेपदम् । शुश्रूषाशब्दश्च कार्यलक्षणया परिचर्यायां रूढः । एतच्च वाक्यं वक्ष्यमाणकामदहनपर्यन्त-प्रकरणावसेयस्य परमेश्वरगतस्यारूपहार्यत्वस्य बीजम् ॥ ५८ ॥
+तस्यां भगवतः प्रतिपत्तिमाह-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2997,7 +4174,7 @@ And bade her all his pious duties aid;
 अवचित-बलिपुष्पा वेदि-संमार्ग-दक्षा  
 नियम-विधि-जलानां बर्हिषां चोपनेत्री ।  
 **गिरिशम् उपचचार** प्रत्यहं सा सुकेशी,  
-नियमित-परि-खेदा तच्-छिरश्-चन्द्र-पादैः ॥ 1. 60 ॥ +++(4)+++  
+नियमित-परि-खेदा तच्-छिरश्-चन्द्र-पादैः ॥ 1. 60 ॥ +++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3017,17 +4194,22 @@ Where the pale Moon on Siva's forehead gleamed.
 And swift through all her frame returninig vigour streamed.
 </details>
 
+<details><summary>M. R. Kale (Translation)</summary>
+
+(60.) Culling flowers for offerings, assiduous in cleaning the altar and bringing water for the performance of holy rites and the Kus'a grass-thus did she, having lovely tresses, attend upon S'iva every day, her fatigue being allayed by the rays of the lunar digit on his head.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवचितबलिपुष्पा वेदिसंमार्गदक्षा  
 नियमविधिजलानां बर्हिषां चोपनेत्री ।  
 गिरिशमुपचचार प्रत्यहं सा सुकेशी  
-नियमितपरिखेदा तच्छिरश्चन्द्रपादैः ॥ 1. 60 ॥   
+नियमितपरिखेदा तच्छिरश्चन्द्रपादैः ॥ 1. 60 ॥
 </details>
 
 <details><summary>अन्वयः</summary>
 
-सुकेशी सा अवचितबलिपुष्पा वेदिसंमार्गदक्षा नियमविधिजलानां बर्हिषां च उपनेत्री (सती) तच्छिरश्चन्द्रपादैः नियमितपरिखेदा (सती) प्रत्यहं मिरिशम् उपचचार ।  
+सुकेशी सा अवचितबलिपुष्पा वेदिसंमार्गदक्षा नियमविधिजलानां बर्हिषां च उपनेत्री (सती) तच्छिरश्चन्द्रपादैः नियमितपरिखेदा (सती) प्रत्यहं मिरिशम् उपचचार ।
 </details>
 
 <details><summary>मल्लिनाथः</summary>
@@ -3108,6 +4290,30 @@ And swift through all her frame returninig vigour streamed.
 सपदीति । अद्रिः दोर्भ्यां दुहितरं संपदि आदाय प्रतिपथगतिः आसीत् । अद्रिः हिमवान् दोर्भ्यां स्वहस्ताभ्यां दुहितरं पुत्रीम् । अनेन निसर्गवात्सल्यास्पदत्वमुक्तम् । एतच्च सपद्यादानप्रयोजकम् । दोर्भ्यामादानं वात्सल्यस्यानुभावः । प्रतिपथगतिः पन्थानं प्रतिगता प्रतिपथा । ऽअत्यादयः क्रान्ताद्यर्थे द्वितीययाऽ इति समासः । ऽऋक्पूरब्धूः -ऽ इत्यादिना समासान्तः । प्रतिपथा गतिर्यस्य स प्रतिपथगतिः । येन पथा पूर्वमागतस्तेनैव गतवानित्यर्थः । एतच्च वेगेन प्रतिपथगमनं वैलक्ष्यद्योतकम् । अत्रोपमामाह - सुरगजः पद्मिनीं दन्तलग्नां बिभ्रदिवेति । सुरगज ऐरावतः पद्मिनीं पद्मम् । दन्तलग्नां दन्तयोर्लग्नां सतीम् । बिभ्रद् दधानः सन्निव । यथा सुरगजः पद्मिनीं दन्ताभ्यां बिभ्रद् यथागतं गच्छति, तथा हिमवान् पुत्रीं दोर्भ्यामादायेत्यर्थः । अनेनोपमानेनानुरूपता द्योत्यते । देव्याः पारवश्यमाह - रुद्रसंरम्भभीत्या मुकुलिताक्षीमिति । रुद्रस्य संरम्भो रुद्रसंरम्भः । संरम्भः क्रोधः । ऽसंरम्भौ क्रोधसम्भ्रमौऽ इति भोजः। तस्माद् भीत्या भयेन हेतुना । मुकुलिताक्षीं मुकुऌइते निमीलिते अक्षिणी नेत्रे यस्याः सा तथा। ऽबहुव्रीहौ सक्थ्यक्ष्णोः स्वाङ्गात् षच्ऽ ऽषिद्गौरादिभ्यश्चऽ इति ङीष् । पद्मिन्यपि जलाशयादुद्धृता मुकुलिता भवति । देव्यास्तादृशलालनयोग्यत्वमाह-अनुकम्प्यामिति । दयनीयाम् । गमनप्रकारमाह - वेगदीर्घीकृताभ्र इति । वेगेन सत्वरप्रयाणेनेन दीर्घीकृतमभ्रं मेघो येन स तथा । अभ्युन्नताङ्गसङ्घनाद् दीर्घीकृतगगनासक्तमेघमण्डल इत्यर्थः । एतच्च विशेषणं सुरगजेऽपि योजनीयम् । अनेन विशेषणेन महाबलत्वं महाशरीरत्वं च द्योत्यते । अथ देवगता दाक्षायणीविषया वा रतिस्तद्देहत्यागेन रूपेण विच्छिन्ना तत्त्वज्ञानोपबृंहिता शान्तरसे विश्रान्तिमुपयाता, सैवात्र देहान्तरमवलम्ब्योपगताया देव्या दर्शनादिभिः समुन्मिषिता । ऽहरस्तु किञ्चित् परिवृत्तधैर्यऽ इत्यादिना तदुन्मेषो दर्शितश्च । ततः सापि चिरकालपरिचितेन शान्तेनाभिभूता । ऽअथेन्द्रियक्षोभम्ऽ इत्यादिना तदभिभवावस्थैव दर्शिता च । पुनश्च तस्यापि रौद्ररसेनाभिभवः । तस्य तु मदने दग्धे दाह्याभावात् पुनरपि शान्ते विश्रान्तिः । ऽतमाशुविघ्नं तपसऽ इत्यादिना तस्य शान्ते विश्रान्तिर्दर्शिता च । पुनश्च देव्यास्तपश्चरणानन्तरं प्राचीना रतिरेवोन्मेषमुपयास्यतीत्यवसेयम् ।
 ऽश्रीमासोत्सवचम्पूऽकाव्यरचनादक्षस्य नारायणक्ष्मादेवस्य कृतौ गिरीशगिरिजाभक्तिप्रवृद्धोदये । व्याख्यानेऽत्र कुमारसम्भवपदार्थालोचनप्रक्रियानिष्णात स्मरणं तृतीय एति विरतिं सर्गो निसर्गोज्ज्वलः ॥
 इति श्रीकृष्णशिष्यस्य नारायणस्य कृतौ कुमारसम्भवविवरणे तृतीयः सर्गः ।
+</details>
+
+<details><summary>अरुणगिरिनाथः (प्रकाशिका)</summary>
+
+अथोत्तरसर्गार्थप्रस्तावाय प्रस्तुतां शुश्रूषामाह-
+अवचितेति । वेदिरुपवेशनार्था । सम्मार्गः शोधनम्। नियमस्याचमनादेः विधिरनुष्ठानं, तदर्थानि जलानि । 'नियमस्तु स यत् कर्म नित्यमागन्तुसाधनमिति सिंहः । अवचयादीनां शुश्रूषाप्रकारत्वादियमुक्तिः । प्रत्यहमित्यतन्द्रीकत्वमुक्तम्। तच्छिरश्शब्देन चन्द्रपादानां नित्यसुलक्षत्वमुक्तम्। कूपखनकवद् वृत्तिरिति च ध्वन्यते, सेवया जनितः श्रमस्तयैवापनुद्यत इति । अत्र परिखेदसुकेशीशब्दाभ्यां-
+स्रस्तांसावतिमात्रलोहिततलौ बाहू घटोत्क्षेपणा-
+दद्यापि स्तनवेपथुं न जहति श्वासाः प्रमाणाधिकाः । बद्धं कर्णशिरीषरोधि वदने घर्माम्भसां जालकं
+बन्धे स्रंसिनि चैकहस्तयमिताः पर्याकुला मूर्धजाः ॥ [ शाकु. १.२७] इत्युक्तः श्रमावस्थासुलभः शोभाविशेषः प्रत्याय्यते। अत्र प्रकरणे कविकुलपरमेश्वरेण कामतन्त्रे कन्यासम्प्रयुक्तकाधिकरणे 'प्रयोज्यस्योपावर्तनमिति यत् प्रकरणं तदर्थोऽनुसंहितः । तथापि — प्रयोज्यस्य प्रवर्तनीयस्योपावर्तनमभिमुखीकरणमिति सूत्रार्थः । तत्र प्रथमं भाष्यं - मन्दोपदेशा गुणवत्यपि कन्यका धनहीना मातापितृवियुक्ता वा ज्ञातिकुलवर्तिनी समानैरयाच्यमाना प्राप्तयौवना स्वयमेव पाणिग्रहणं लिप्सेतेति । तत्र पाणिग्रहणस्वयंलिप्सायां प्राप्तयौवनत्वे सत्यनुरूपवरायाच्यमानत्वं नियतो हेतुः । मन्दाभिज्ञधनहीनपितृवियुक्तत्वानां चायाचनहेतूनां प्रायिकत्वम् । ते हि प्रायो लोके हेतवो भवन्ति । तस्मादिह परमेश्वरस्वभावो लोकविलक्षणो हेतुरयाचने । अयाचनं चोक्तम् 'अयाचितारम् ' (१.५१ ) इति । अनुरूपवरान्तराभावश्चोक्तो 'निवृत्तान्यवराभिलाषः ' (१.५० ) इत्यनेन । न चात्र देव्यास्तद्विषया लिप्सा नोक्तेति मन्तव्यम् । 'भवपूर्वपत्नी' (१.२० ) इति प्रतिपादिताया नैसर्गिक्या रतेर्यौवनेनाविस्पष्टमुद्बोधितायाः पुनर्नारदवचसा स्पष्टोद्बोधात् । प्रौढयौवनायाः स्वयंवरश्चानुमतो धर्मशास्त्रे-
+त्रीणि वर्षाण्युदासीत कुमार्यतुमती सती।
+ऊर्ध्वं तु कालादेतस्ताद् विन्देत सदृशं पतिम् ॥ इति ।
+सदृशश्च देव एवेत्युक्तम्। माता चैनां सखीभिर्धात्रेयिकाभिश्च सह तदभिमुखी कुर्यादिति चतुर्थं भाष्यम् । तत्र सखीभिः सहेति लज्जापनयनार्थम्। मातेति गुरुपलक्षणत्वात् तद्विहितमनुष्ठानं 'सखीसमग्रां समादिदेश' (१.५७) इत्युक्तम्। पञ्चमे च गत्वा गन्धपुष्पताम्बूलहस्ताया विजने काले च तदुपस्थानमित्या-
+८०
+कुमारसम्भवे
+दिनोक्तमनुष्ठानम् 'अवचितबलिपुष्पे ' त्यादिना दर्शितम् । दर्शयिष्यते च परस्ताद् 'अथोपनिन्ये गिरिशाय गौरी' (३.६५ ) इत्यादिना ॥ ५९ ।
+॥ इत्यरुणगिरिनाथविरचितायां कुमारसम्भवप्रकाशिकायां
+प्रथमः सर्गः ॥ | १ |
+</details>
+
+<details><summary>M. R. Kale (Notes)</summary>
+
+(Sl.) 60. बलि० -बल्यर्थ पुष्पाणि बलि०, नियमविधि - The fixed rites S'iva had to perform as required by the particular form of 
+( 28 ) 
+penance he had been practising. fates or religious observances are of two sorts. Some are नियत or नित्य ( as सन्ध्योपासनं in the case of a Brahmana) the performance of which cannot be neglected and अनित्य or काम्य those recurring at particular times or performed with a view to gain some end (as स्वर्गकामो यजेत ) गिरिशं-Mulli commenting on the word at Rag. XVI. 51 says - गिरिरस्त्यस्य निवासत्वेन गिरिशः । लोमादित्वात् शमत्ययः । (the mat, aff. being added ) and remarks - गिरौ शेते इति विप्रहे तु गिरी शेतेई इति छन्दसि विधानात् लोके प्रयोगानुपपत्तिः स्यात् । तस्मात्पूर्वोक्तमेव विग्रहवाक्यं न्याय्यम् । सुकेशी - also मुकेशा of गिरिशमुपचचार प्रत्यहं सा सुकेशी स्वजनकवचनाज्ञापालनायेशभयक्ता । सकलभुवननाथः शङ्करश्चन्द्रमौलिर्भवत मम हि भर्ता भावयन्तीति लाभम् ॥8. P.
 </details>
 </details>
 

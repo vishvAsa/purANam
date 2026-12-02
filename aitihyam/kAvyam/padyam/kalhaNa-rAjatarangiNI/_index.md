@@ -18,3 +18,8 @@ title = "+कल्हण-राजतरङ्गिणी"
   - रामतेजः
     - [१९६०](https://archive.org/details/rajatarangini-shri-ramtej-shastri-pandey/page/n149/mode/2up)
     - [१९६०](https://archive.org/details/in.ernet.dli.2015.318732/page/n13/mode/2up)
+
+<details><summary>Sir Aurel Stein (English Translation) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+M. A. Stein (tr.), Kalhaṇa's Rājataraṅgiṇī, 2 vols., Westminster: Archibald Constable, 1900 ([Pramāṇa (`in.lit.historical.kashmir.rajatarangini~en-stein`)](https://indike.org/pramana/in.lit.historical.kashmir.rajatarangini~en-stein), Public domain (translation first published before 1931); scan hosted by the Internet Archive, transcribed for Pramāṇa by Gemini 3.8 Flash).
+</details>

@@ -1,0 +1,4 @@
++++
+title = "+करतोयामाहात्म्य"
+unicode_script = "devanagari"
++++

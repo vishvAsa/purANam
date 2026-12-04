@@ -1,0 +1,10 @@
++++
+title = "+Animal Remains from Harappa (MASI 51)"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Animal Remains from Harappa (MASI 51) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+scan on archive.org, OCR Gemini 3.8 Flash; structure (chapters, sections) by Gemini 3.8 Flash ([Pramāṇa (`inp.archaeology.masi.51`)](https://indike.org/pramana/inp.archaeology.masi.51), Memoirs of the Archaeological Survey of India (Government of India), 1936: public domain in India; scan of the ASI's facsimile reprint 1999).
+</details>

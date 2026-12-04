@@ -1,0 +1,10 @@
++++
+title = "+Lists of the Antiquarian Remains in the Bombay Presidency, with an appendix of inscriptions from Gujarat"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Lists of the Antiquarian Remains in the Bombay Presidency, with an appendix of inscriptions from Gujarat - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+scan on archive.org, OCR Gemini 3.8 Flash; structure (chapters, sections) by Gemini 3.8 Flash ([Pramāṇa (`inp.archaeology.survey.burgess-1885`)](https://indike.org/pramana/inp.archaeology.survey.burgess-1885), Government of India / state publication, 1885: public domain in India (60 years after publication); author died 1916; published before 1931: public domain in the US).
+</details>

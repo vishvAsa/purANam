@@ -19,7 +19,7 @@ Chapters 52-56 of the kAlikA purANa are termed vaiShNavI tantra or mahAmAyA-kalp
   
 <details><summary>LLM-muse-spark - indike interleaving</summary>
 
-2026-12-10 — Vangavasi Press 1909 Kālikāpurāṇa (ed. Pañcānana Tarkavāgīśa; indike pramāṇa `in.purana.upa.sakta.kalika`) interleaved as alternate mūlam blocks. Method: monotonic word-level alignment of variant verses to canonical mūlam blocks (tolerant of sandhi/orthographic differences and merged-vs-split verse segmentation; length-mismatched anchors broken and re-solved with local span DP). Variant-only speaker/chapter-header lines carried into the alternate block. Of 8,620 mūlams (8,580 + 40 wrapped bare verses, see below), 8,524 paired (99.1%).
+2026-12-10 — Vangavasi Press 1909 Kālikāpurāṇa (ed. Pañcānana Tarkavāgīśa; indike [Pramāṇa (`in.purana.upa.sakta.kalika`)](https://indike.org/pramana/in.purana.upa.sakta.kalika)) interleaved as alternate mūlam blocks. Method: monotonic word-level alignment of variant verses to canonical mūlam blocks (tolerant of sandhi/orthographic differences and merged-vs-split verse segmentation; length-mismatched anchors broken and re-solved with local span DP). Variant-only speaker/chapter-header lines carried into the alternate block. Of 8,620 mūlams (8,580 + 40 wrapped bare verses, see below), 8,524 paired (99.1%).
 
 - 1,359 `मूलम् (इण्डिक-पाठः)` blocks inserted inside `सर्वाष् टीकाः`, only where the variant genuinely differs; identical verses left solo. Clusters wrapped in `सर्वाष् टीकाः` only where a variant block was added.
 - Variant-only verse (no canonical counterpart) made into a full cluster (`विश्वास-प्रस्तुतिः` + `सर्वाष् टीकाः` holding only the variant mūlam): 37.16 (जहार नरको भौमो निर्भीतो मुनिशापतः ।) placed after 40.md#13. Never silently dropped.

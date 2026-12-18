@@ -19,4 +19,7 @@ with the prescribed rites, one should worship the goddess kAmAkhyA and vaiShNavI
 I am unaware of any survival of this text termed the vaiShNavI tantra, which might have given us a picture of early shAkta traditions of the Eastern locus.
 
 Chapters 52-56 of the kAlikA purANa are termed vaiShNavI tantra or mahAmAyA-kalpa. We believe this internal preservation does not account for the entire tantra and originally there seems to have been a larger standalone text.
+
+
+एकानांशा-सम्बन्धो [ऽन्यत्र](/devaH/content/AryaH/hindukaH/nIlA_ekAnaMshA/articles/MT/ekAnaMshA_kAlI) । 
 </details>
